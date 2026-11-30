@@ -1,0 +1,6 @@
+Sentinel-1 images : 
+------------------------------------------------- 
+Product ID|Cyclone Name|Date|Basin|Eye position (from BT)|Max Wind Speed (m/s)|Category (Saffir-Simpson scale)|Min Pressure (Pa)|RMW (km)|R34 (km)|Translation Speed (m/s)|Max Wind Speed slope (m/s)|Min Pressure slope (Pa)|Tr. Speed slope (m/s)|Eye position (from image)|Max Wind Speed from image (m/s)|Radius of Maximum Wind (km, radius method)|Radius of Maximum Wind (km, azimuth method)|R34, LF|R34, LB|R34, RB|R34, RF|Max. Wind, LF|Max. Wind, LB|Max. Wind, RB|Max. Wind, RF|Heterogeneity Ratio|Asymmetry Coef. (main)|Asymmetry Coef. (Secondary)|High Wind ratio, LF|High Wind ratio, LB|High Wind ratio, RB|High Wind ratio, RF|Quadrant containing max.wind(1=LF,2=LB,3=RB,4=RF)|Azimuthal main Wavenumbers|Azimuthal main energy peaks|Spectral Total Energy|Main peak energyratio|Secondary peaks energy ratio|90% of Total Energy frequency|90% of Total Energy lower bound|Error Message
+------------------------------------------------- 
+ 
+s1a-ew-owi-cc-20180803t022503-20180803t022707-023076-02815F.nc|HECTOR_EP_2018|2018/08/03, 02:25:03|Eastern Pacific|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|Unknown|cyclone eye is masked

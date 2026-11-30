@@ -1,0 +1,59 @@
+Warning: no access to tty (Bad file descriptor).
+Thus no job control in this shell.
+usage: conda [-h] [-V] command ...
+
+conda is a tool for managing and deploying applications, environments and packages.
+
+Options:
+
+positional arguments:
+  command
+    clean        Remove unused packages and caches.
+    compare      Compare packages between conda environments.
+    config       Modify configuration values in .condarc. This is modeled
+                 after the git config command. Writes to the user .condarc
+                 file (/home1/datahome/lvinour/.condarc) by default. Use the
+                 --show-sources flag to display all identified configuration
+                 locations on your computer.
+    create       Create a new conda environment from a list of specified
+                 packages.
+    info         Display information about current conda install.
+    init         Initialize conda for shell interaction.
+    install      Installs a list of packages into a specified conda
+                 environment.
+    list         List installed packages in a conda environment.
+    package      Low-level conda package utility. (EXPERIMENTAL)
+    remove       Remove a list of packages from a specified conda environment.
+    rename       Renames an existing environment.
+    run          Run an executable in a conda environment.
+    search       Search for packages and display associated information.The
+                 input is a MatchSpec, a query language for conda packages.
+                 See examples below.
+    uninstall    Alias for conda remove.
+    update       Updates conda packages to the latest compatible version.
+    upgrade      Alias for conda update.
+    notices      Retrieves latest channel notifications.
+
+optional arguments:
+  -h, --help     Show this help message and exit.
+  -V, --version  Show the conda version number and exit.
+
+conda commands available from other packages:
+  build
+  content-trust
+  convert
+  debug
+  develop
+  env
+  index
+  inspect
+  metapackage
+  pack
+  render
+  repo
+  server
+  skeleton
+  token
+  verify
+/home1/datahome/lvinour/conda-env/hwrf/bin/python
+end of python script exe

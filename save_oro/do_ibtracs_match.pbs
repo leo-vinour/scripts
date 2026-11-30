@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+#PBS -l walltime=01:00:00
+#PBS -l mem=5g
+#PBS -N HWRF_IBTRACS_MATCH
+#PBS -m n
+echo "Hello ${1}"
+
+pybin=/home1/datahome/lvinour/conda-env/hwrf/bin/python 
+pyexe=/home1/datahome/lvinour/Documents/scripts/OROWSHI/do_ibtracs_match.py
+
+$pybin $pyexe --input ${1} >& ibtracs_match.log
+echo end of python script exe
+exit 0
+
+### prun --split-max-jobs=1000 --background -e do_ibtracs_match.pbs /home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/listings/list_groups.txt ###
+
+#### /home1/datahome/lvinour/conda-env/hwrf/bin/python /home1/datahome/lvinour/Documents/scripts/OROWSHI/do_ibtracs_match.py --input '/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/27/20201027_180000_zeta28l_20201027_120000_f006_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/27/20201027_030000_zeta28l_20201027_000000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/27/20201027_090000_zeta28l_20201027_060000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/27/20201027_000000_zeta28l_20201026_180000_f006_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/27/20201027_150000_zeta28l_20201027_120000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/27/20201027_120000_zeta28l_20201027_060000_f006_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/27/20201027_210000_zeta28l_20201027_180000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/26/20201026_060000_zeta28l_20201026_000000_f006_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/26/20201026_030000_zeta28l_20201026_000000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/26/20201026_090000_zeta28l_20201026_060000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/26/20201026_210000_zeta28l_20201026_180000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/26/20201026_150000_zeta28l_20201026_120000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/28/20201028_180000_zeta28l_20201028_120000_f006_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/28/20201028_150000_zeta28l_20201028_120000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/28/20201028_090000_zeta28l_20201028_060000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/28/20201028_030000_zeta28l_20201028_000000_f003_param_profiles.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES/2020/10/28/20201028_000000_zeta28l_20201027_180000_f006_param_profiles.nc' ###

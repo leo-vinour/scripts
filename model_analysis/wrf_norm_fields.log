@@ -1,0 +1,33 @@
+IMPORT OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/CEBILE/outputs_frc_wrf/wrfout_d03_concat_CEBILE_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/FANI/outputs_frc_wrf/wrfout_d03_concat_FANI_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/IRMA/outputs_frc_wrf/wrfout_d03_concat_IRMA_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/JOANINHA/outputs_frc_wrf/wrfout_d03_concat_JOANINHA_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/LANE/outputs_frc_wrf_test_2_moving_nests_more_procs/wrfout_d03_concat_LANE_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/MANGKHUT/outputs_frc_wrf/wrfout_d03_concat_MANGKHUT_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TRAMI/outputs_frc_wrf/wrfout_d03_concat_TRAMI_all.nc
+1/1205
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:609: RuntimeWarning: invalid value encountered in greater_equal
+  i_hwind,j_hwind = np.ma.where((var_no_outl >= np.nanquantile(var_no_outl[haversine(lon,lat,lon_eye_bt,lat_eye_bt)<=dist_search_1],0.9)) & \
+Traceback (most recent call last):
+  File "/home/datawork-cersat-public/project/shoc/scripts/model_analysis/extract_wrf_norm_fields.py", line 106, in <module>
+    extract_WRF_main_props(model_files,time_steps,cycnames,basins,outpath_gen,process_name,redos,do_steps,ii_beg=ii_beg,ii_end='end')
+  File "/home/datawork-cersat-public/project/shoc/scripts/model_analysis/extract_model_info.py", line 239, in extract_WRF_main_props
+    lon_eye_old,lat_eye_old = track_eye_sar(lon,lat,lon_eye_fg,lat_eye_fg,windspd,100,outpath_gen_loc,outdir_name,redo=1,plot=True)
+  File "/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py", line 641, in track_eye_sar
+    fig,ax = plt.subplots(figsize=(10,10))
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/matplotlib/pyplot.py", line 1184, in subplots
+    fig = figure(**fig_kw)
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/matplotlib/pyplot.py", line 533, in figure
+    **kwargs)
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/matplotlib/backend_bases.py", line 161, in new_figure_manager
+    return cls.new_figure_manager_given_figure(num, fig)
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/matplotlib/backend_bases.py", line 167, in new_figure_manager_given_figure
+    canvas = cls.FigureCanvas(figure)
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/matplotlib/backends/backend_qt5agg.py", line 24, in __init__
+    super(FigureCanvasQTAgg, self).__init__(figure=figure)
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/matplotlib/backends/backend_qt5.py", line 234, in __init__
+    _create_qApp()
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/matplotlib/backends/backend_qt5.py", line 125, in _create_qApp
+    raise RuntimeError('Invalid DISPLAY variable')
+RuntimeError: Invalid DISPLAY variable

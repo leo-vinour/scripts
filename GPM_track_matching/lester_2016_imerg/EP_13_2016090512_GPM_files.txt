@@ -1,0 +1,12 @@
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S113000-E115959.0690.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S110000-E112959.0660.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S103000-E105959.0630.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S100000-E102959.0600.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S093000-E095959.0570.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S090000-E092959.0540.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S083000-E085959.0510.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S080000-E082959.0480.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S073000-E075959.0450.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S070000-E072959.0420.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S063000-E065959.0390.V03E.RT-H5
+/home/cercache/users/fpaul/downloads/gpm/imerg/3B-30min/late/201609/3B-HHR-L.MS.MRG.3IMERG.20160905-S060000-E062959.0360.V03E.RT-H5

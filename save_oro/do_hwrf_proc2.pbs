@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+#PBS -l walltime=00:30:00
+#PBS -l mem=10g
+#PBS -N HWRF_ToNetCDF
+#PBS -m n
+
+pybin=/home1/datahome/lvinour/conda-env/hwrf/bin/python 
+pyexe=/home1/datahome/lvinour/Documents/scripts/OROWSHI/do_hwrf_proc.py
+echo Hello
+$pybin $pyexe --input "/home/datawork-cersat-public/provider/noaa/model/hwrf/from_noaa_hwrf/2023/03/freddy11s.2023031400.hwrfprs.storm.0p015.f000.grb2" &> complete_proc2.log
+echo end of python script exe
+exit 0

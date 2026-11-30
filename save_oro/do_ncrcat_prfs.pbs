@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+#PBS -l walltime=10:00:00
+#PBS -l mem=16g
+#PBS -N concat_profiles
+#PBS -m n
+
+cd $PBS_O_WORKDIR
+
+. /appli/anaconda/latest/etc/profile.d/conda.sh
+
+conda activate hwrf
+
+which python
+
+python /home1/datahome/lvinour/Documents/scripts/OROWSHI/ncrcat_profiles_btref.py >& profiles.log
+#python /home1/datahome/lvinour/Documents/scripts/OROWSHI/ncrcat_profiles.py >& ncrcat.log
+
+echo end of python script exe
+exit 0
+

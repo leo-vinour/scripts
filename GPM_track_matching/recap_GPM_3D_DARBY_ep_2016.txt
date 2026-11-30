@@ -1,0 +1,12 @@
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160713-S212621-E225855.013493.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160714-S111940-E125215.013502.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160714-S220748-E234023.013509.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160716-S110957-E124232.013533.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160716-S215804-E233039.013540.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160718-S110011-E123246.013564.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160720-S213829-E231103.013602.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160721-S113145-E130419.013611.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160721-S113145-E130419.013611.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160723-S112151-E125425.013642.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160724-S211841-E225115.013664.V05A.HDF5 DARBY_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160725-S111156-E124429.013673.V05A.HDF5 DARBY_ep_2016

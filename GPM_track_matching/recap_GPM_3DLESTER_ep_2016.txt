@@ -1,0 +1,10 @@
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160827-S091119-E104353.014185.V05A.HDF5 LESTER_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160827-S230431-E003704.014194.V05A.HDF5 LESTER_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160829-S090111-E103345.014216.V05A.HDF5 LESTER_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160829-S225422-E002655.014225.V05A.HDF5 LESTER_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160831-S085100-E102333.014247.V05A.HDF5 LESTER_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160831-S224409-E001643.014256.V05A.HDF5 LESTER_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160901-S093210-E110443.014263.V05A.HDF5 LESTER_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160903-S092150-E105424.014294.V05A.HDF5 LESTER_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160903-S231457-E004730.014303.V05A.HDF5 LESTER_ep_2016
+/export/home_leo/leo_data/these/GPM_track_matching/downloads/2B.GPM.DPRGMI.CORRA2016.20160905-S091125-E104358.014325.V05A.HDF5 LESTER_ep_2016

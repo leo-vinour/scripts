@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+#PBS -l walltime=10:00:00
+#PBS -l mem=1g
+#PBS -N HWRF_ToNetCDF
+#PBS -m n
+
+pybin=/home1/datahome/lvinour/conda-env/hwrf/bin/python 
+pyexe=/home1/datahome/lvinour/Documents/scripts/OROWSHI/hwrf_conversion/processing-hwrf-grib-to-netcdf/do_hwrf_proc.py
+
+$pybin $pyexe --input ${1} >& complete_proc.log
+echo end of python script exe
+exit 0
+
+### prun --split-max-jobs=1000 --background -e do_hwrf_proc.pbs /home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/listings/list_core_grib_files.txt ###
+

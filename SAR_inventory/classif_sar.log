@@ -1,0 +1,138 @@
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/ma/core.py:1018: RuntimeWarning: overflow encountered in multiply
+  result = self.f(da, db, *args, **kwargs)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/basic_functions.py:59: RuntimeWarning: invalid value encountered in sqrt
+  c = 2 * np.arcsin(np.sqrt(a))
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/basic_functions.py:130: UserWarning: Warning: converting a masked element to nan.
+  s = difference / float(median_difference)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:307: RuntimeWarning: invalid value encountered in greater
+  wns_sums = [len(np.where((np.cumsum(wns_sorted[ii,::-1])>80)==False)[0]) for ii in range(0,np.shape(wns_sorted)[0])]
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:386: RuntimeWarning: Mean of empty slice
+  dt_wn1 = [np.nanmean(np.diff(np.array(sig),axis=0),axis=0)[1] for sig in [expvar_shp_dh,expvar_mw_dh,expvar_rmw_dh,expvar_yslp_dh]]
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:387: RuntimeWarning: Mean of empty slice
+  dt_wn2 = [np.nanmean(np.diff(np.array(sig),axis=0),axis=0)[2] for sig in [expvar_shp_dh,expvar_mw_dh,expvar_rmw_dh,expvar_yslp_dh]]
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:388: RuntimeWarning: Mean of empty slice
+  dt_wn3 = [np.nanmean(np.diff(np.array(sig),axis=0),axis=0)[3] for sig in [expvar_shp_dh,expvar_mw_dh,expvar_rmw_dh,expvar_yslp_dh]]
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:389: RuntimeWarning: Mean of empty slice
+  dt_wn4 = [np.nanmean(np.diff(np.array(sig),axis=0),axis=0)[4] for sig in [expvar_shp_dh,expvar_mw_dh,expvar_rmw_dh,expvar_yslp_dh]]
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:390: RuntimeWarning: Mean of empty slice
+  dt_wn5 = [np.nanmean(np.diff(np.array(sig),axis=0),axis=0)[5] for sig in [expvar_shp_dh,expvar_mw_dh,expvar_rmw_dh,expvar_yslp_dh]]
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:445: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<0]=True
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:446: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<np.ma.min(np.gradient(radial_prof_ic))+0.2*(np.ma.max(np.gradient(radial_prof_ic))-np.ma.min(np.gradient(radial_prof_ic)))]=True
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:455: RuntimeWarning: invalid value encountered in greater
+  radial_prof_nc.mask[np.gradient(radial_prof_nc)>0]=True
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:456: RuntimeWarning: invalid value encountered in greater
+  radial_prof_nc.mask[radius_vectors_km_scaled[i]>3*radius_vectors_km_scaled[i][radial_profiles_scaled[i].argmax()]]=True
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:526: UserWarning: Warning: converting a masked element to nan.
+  radial_prof_grads = np.array(radial_prof_grads)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:527: RuntimeWarning: invalid value encountered in divide
+  grad_eyewall = (V_eye_1-V_eye_0)/(r_eye_1-r_eye_0)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:618: RuntimeWarning: invalid value encountered in log
+  rmws_bt,np.log(rmws_bt),trspds,
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:633: UserWarning: Warning: converting a masked element to nan.
+  resiliency,mean_grad_nc_2,mean_grad_nc_3,mean_grad_nc_2/windmaxs,mean_grad_nc_3/windmaxs,mean_secder_nc_2,mean_secder_nc_3,
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/core/numeric.py:538: UserWarning: Warning: converting a masked element to nan.
+  return array(a, dtype, copy=False, order=order)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:644: RuntimeWarning: divide by zero encountered in log
+  std_wn_2D,angles_2rmw_wn1,perturb_angle_wn1,np.log(perturb_angle_wn1),
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/ma/core.py:4004: FutureWarning: elementwise comparison failed; returning scalar instead, but in the future will perform elementwise comparison
+  check = compare(sdata, odata)
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/lib/function_base.py:792: UserWarning: Warning: converting a masked element to nan.
+  return array(a, order=order, copy=True)
+INT_RATE_D3H
+vortex_params
+1/5
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/sklearn/neural_network/multilayer_perceptron.py:562: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  % self.max_iter, ConvergenceWarning)
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_shp
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_rmw
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_mw
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_yslp
+1/5
+2/5
+3/5
+4/5
+5/5
+INT_RATE_D6H
+vortex_params
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_shp
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_rmw
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_mw
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_yslp
+1/5
+2/5
+3/5
+4/5
+5/5
+INT_RATE_D12H
+vortex_params
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_shp
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_rmw
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_mw
+1/5
+2/5
+3/5
+4/5
+5/5
+random_combinations_5vars_yslp
+1/5
+2/5
+3/5
+4/5
+5/5
+plots generated, stats OK !

@@ -1,0 +1,123 @@
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/ma/core.py:1018: RuntimeWarning: overflow encountered in multiply
+  result = self.f(da, db, *args, **kwargs)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/basic_functions.py:58: RuntimeWarning: invalid value encountered in sqrt
+  c = 2 * np.arcsin(np.sqrt(a))
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:250: RuntimeWarning: invalid value encountered in greater
+  wns_sums = [len(np.where((np.cumsum(wns_sorted[::-1,ii])>80)==False)[0]) for ii in range(0,np.shape(wns_sorted)[1])]
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:386: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<0]=True
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:387: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<np.ma.min(np.gradient(radial_prof_ic))+0.2*(np.ma.max(np.gradient(radial_prof_ic))-np.ma.min(np.gradient(radial_prof_ic)))]=True
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:396: RuntimeWarning: invalid value encountered in greater
+  radial_prof_nc.mask[np.gradient(radial_prof_nc)>0]=True
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:397: RuntimeWarning: invalid value encountered in greater
+  radial_prof_nc.mask[radius_vectors_km_scaled[i]>3*radius_vectors_km_scaled[i][radial_profiles_scaled[i].argmax()]]=True
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:467: UserWarning: Warning: converting a masked element to nan.
+  radial_prof_grads = np.array(radial_prof_grads)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:468: RuntimeWarning: invalid value encountered in divide
+  grad_eyewall = (V_eye_1-V_eye_0)/(r_eye_1-r_eye_0)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:525: RuntimeWarning: invalid value encountered in log
+  rmws_bt,np.log(rmws_bt),trspds,
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py:538: UserWarning: Warning: converting a masked element to nan.
+  resiliency,mean_grad_nc_2,mean_grad_nc_3,mean_grad_nc_2/windmaxs,mean_grad_nc_3/windmaxs,mean_secder_nc_2,mean_secder_nc_3,
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/core/numeric.py:538: UserWarning: Warning: converting a masked element to nan.
+  return array(a, dtype, copy=False, order=order)
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/ma/core.py:4004: FutureWarning: elementwise comparison failed; returning scalar instead, but in the future will perform elementwise comparison
+  check = compare(sdata, odata)
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/ma/core.py:2788: UserWarning: Warning: converting a masked element to nan.
+  order=order, subok=True, ndmin=ndmin)
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py:437: RuntimeWarning: Mean of empty slice
+  mean_profiles_cats = [np.nanmean(radial_prof_scaled[inds],axis=0) for inds in inds_cat if len(inds)>0]
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:770: RuntimeWarning: divide by zero encountered in divide
+  V_chav = 1/rad*(Mm*(2*(r_rm)**2/(2-ck_cd+ck_cd*(r_rm)**2))**(1/(2-ck_cd))-1./2*f*rad**2)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:770: RuntimeWarning: invalid value encountered in multiply
+  V_chav = 1/rad*(Mm*(2*(r_rm)**2/(2-ck_cd+ck_cd*(r_rm)**2))**(1/(2-ck_cd))-1./2*f*rad**2)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:775: RuntimeWarning: invalid value encountered in less
+  V_chav[V_chav<0] = np.nan
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/lib/nanfunctions.py:1354: RuntimeWarning: All-NaN slice encountered
+  overwrite_input, interpolation)
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/lib/nanfunctions.py:1628: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  keepdims=keepdims)
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py:466: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<0]=True
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py:467: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<np.ma.min(np.gradient(radial_prof_ic))+0.2*(np.ma.max(np.gradient(radial_prof_ic))-np.ma.min(np.gradient(radial_prof_ic)))]=True
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py:485: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<0]=True
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py:486: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<np.ma.min(np.gradient(radial_prof_ic))+0.2*(np.ma.max(np.gradient(radial_prof_ic))-np.ma.min(np.gradient(radial_prof_ic)))]=True
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py:528: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<0]=True
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py:529: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<np.ma.min(np.gradient(radial_prof_ic))+0.2*(np.ma.max(np.gradient(radial_prof_ic))-np.ma.min(np.gradient(radial_prof_ic)))]=True
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py:675: RuntimeWarning: Mean of empty slice
+  mean_profiles_cats = [np.nanmean(radial_prof_scaled_radius_wind[inds],axis=0) for inds in inds_sec if len(inds)>0]
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py:704: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<0]=True
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py:705: RuntimeWarning: invalid value encountered in less
+  radial_prof_ic.mask[np.gradient(radial_prof_ic)<np.ma.min(np.gradient(radial_prof_ic))+0.2*(np.ma.max(np.gradient(radial_prof_ic))-np.ma.min(np.gradient(radial_prof_ic)))]=True
+0
+1/10
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/sklearn/neural_network/multilayer_perceptron.py:562: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  % self.max_iter, ConvergenceWarning)
+2/10
+3/10
+4/10
+5/10
+6/10
+7/10
+8/10
+9/10
+10/10
+1
+1/10
+2/10
+3/10
+4/10
+5/10
+6/10
+7/10
+8/10
+9/10
+10/10
+2
+1/10
+2/10
+3/10
+4/10
+5/10
+6/10
+7/10
+8/10
+9/10
+10/10
+3
+1/10
+2/10
+3/10
+4/10
+5/10
+6/10
+7/10
+8/10
+9/10
+10/10
+4
+1/10
+2/10
+3/10
+4/10
+5/10
+6/10
+7/10
+8/10
+9/10
+10/10
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/matplotlib/pyplot.py:522: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`).
+  max_open_warning, RuntimeWarning)
+Traceback (most recent call last):
+  File "/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/statistics_SAR.py", line 1808, in <module>
+    avg_score_0 = np.array([total_avg_scores[np.where(total_labels==var_grps[i]+'_WN'+str(ii+1))] for ii in range(0,5)])[:,0]
+IndexError: index 0 is out of bounds for axis 1 with size 0

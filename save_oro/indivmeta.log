@@ -1,0 +1,18 @@
+/home1/datahome/lvinour/Documents/scripts/OROWSHI/do_indiv_metadata_grib.py:48: FutureWarning: elementwise comparison failed; returning scalar instead, but in the future will perform elementwise comparison
+  i_id = np.where(ids_trak==dsk['id_core'].data)[0]
+Can't create file '/home/datawork-cersat-public/provider/noaa/model/hwrf/from_noaa_hwrf/2019/09/eighteen18w.2019091900.hwrfprs.core.0p015.f006.grb2.923a8.idx'
+Traceback (most recent call last):
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py", line 534, in from_indexpath_or_filestream
+    with compat_create_exclusive(indexpath) as new_index_file:
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/contextlib.py", line 135, in __enter__
+    return next(self.gen)
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py", line 500, in compat_create_exclusive
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL)
+PermissionError: [Errno 13] Permission denied: '/home/datawork-cersat-public/provider/noaa/model/hwrf/from_noaa_hwrf/2019/09/eighteen18w.2019091900.hwrfprs.core.0p015.f006.grb2.923CaCan't Can't read index file '/home/datawork-cersat-public/provider/noaa/model/hwrf/from_noaa_hwrf/2019/09/eighteen18w.2019091900.hwrfprs.core.0p015.f006.grb2.923a8.idx'
+Traceback (most recent call last):
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py", line 544, in from_indexpath_or_filestream
+    index_mtime = os.path.getmtime(indexpath)
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/genericpath.py", line 55, in getmtime
+    return os.stat(filename).st_mtime
+FileNotFoundError: [Errno 2] No such file or directory: '/home/datawork-cersat-public/provider/noaa/model/hwrf/from_noaa_hwrf/2019/09/eighteen18w.2019091900.hwrfprs.core.0p015.f006.grb2.923a8.idx'
+dx'

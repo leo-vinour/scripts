@@ -1,0 +1,825 @@
+#!/usr/bin/env python2
+# -*- coding: utf-8 -*-
+"""
+Created on Tue Jun 11 15:38:51 2019
+
+@author: lvinour
+"""
+
+import sys
+import os
+sys.path.append('/home/datawork-cersat-public/project/shoc/scripts/scripts_python/')
+sys.path.append('/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/')
+import numpy as np
+from mpl_toolkits.basemap import Basemap
+import matplotlib as mpl
+import matplotlib.colors as cols
+import matplotlib.pyplot as plt
+from mpl_toolkits.axes_grid1 import make_axes_locatable
+from mpl_toolkits.mplot3d import Axes3D
+from matplotlib.collections import PolyCollection
+#import cmocean
+import matplotlib
+import matplotlib.cm as cm
+import matplotlib.ticker as ticker
+import netCDF4 as nc4
+import manga_cm
+import datetime
+from polylabel import polylabel
+import cmocean
+from basic_functions import *
+from data_process_lib import haversine, open_WRF_file, cmp_WRF_evolution,cmp_props_temp,track_eye_sar, center_eye, mask_outlier_points, mask_hetero, cart2pol_sar, \
+RiMW_SAR, shape_extractions, check_pnt_in_field, extract_ellipses, extract_waveN_fields, secondary_eyewalls,\
+comp_dist_pnt_border,cmp_eye_props,cat_saff_simp,extract_infos_bt,generate_output_file_netcdf,pol2norm,pol2cart,proc_research_eye,\
+maquantile,get_dVdR,comp_rmw_mw,get_avg_azim_wind,extract_wind_contour,gradient_xlen,mask_interp_azim_vect,fft_spec,sig_proc
+from data_plot_lib import def_map,def_map_objects,make_cmap,plot_colourline,make_colorbar
+mangacm = manga_cm.manga_cm()
+import seaborn as sb
+import shapely.geometry as shp
+from matplotlib.patches import Polygon
+from matplotlib.collections import PatchCollection
+import pandas as pd
+
+import sys
+import os
+sys.path.append('/home/datawork-cersat-public/project/shoc/scripts/scripts_python/')
+sys.path.append('/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/')
+from data_process_lib import extract_infos_bt, basin_code_name
+import subprocess
+import numpy as np
+import datetime
+import csv
+#from plot_eye_SAR_carac import plot_eye_SAR_carac
+from check_box import yes_no
+from extract_sst_cw import extract_sst_cw
+#from extract_shear_from_gdas import extract_shear_from_GDAS
+from make_sar_database_recap import plot_recap_sar_database
+import netCDF4 as nc4
+from get_lists_and_bt_infos import get_lists_and_bt_infos
+
+
+import sys
+import os
+sys.path.append('/home/datawork-cersat-public/project/shoc/scripts/scripts_python/')
+sys.path.append('/home/datawork-cersat-public/project/shoc/scripts/model_analysis/')
+from data_process_lib import generate_MP4,comp_wrf_to_bt
+import subprocess
+import numpy as np
+import datetime
+#from plot_eye_SAR_carac import plot_eye_SAR_carac
+from extract_model_info import extract_model_step_info, extract_WRF_main_props
+import netCDF4 as nc4
+import matplotlib
+matplotlib.use('Agg')
+
+print('IMPORT OK')
+path_bt_atcf = '/home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/'
+
+update_ibtracs = False
+if update_ibtracs:
+    """ update IBTRACS file """
+    os.system('rm /home/datawork-cersat-public/project/shoc/best_tracks/IBTrACS.ALL.v04r00.nc*')
+    os.system('wget -q -P /home/datawork-cersat-public/project/shoc/best_tracks/ https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r00/access/netcdf/IBTrACS.ALL.v04r00.nc')
+
+file_bt_ibtracs = '/home/datawork-cersat-public/project/shoc/best_tracks/IBTrACS.ALL.v04r00.nc'
+
+files_output = '/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/'
+files_model_outputs = '/home/datawork-cersat-public/project/shoc/outputs_model/'
+proc_name_all = 'simus_moving_nest'
+fls_model = np.array(subprocess.check_output('ls '+files_output+'*/outputs_frc_wrf*/wrfout_d03_concat_*all.nc',shell=True).split('\n')[0:-1])
+
+time_limits = [[],[],[],[],[],[],[],[],[],[],[]] #[datetime.datetime(2018,8,17,20,0,0),datetime.datetime(2018,8,24,0,0,0)],[],[]]
+
+#%%
+
+generate_video_outputs = False
+
+if generate_video_outputs :
+    for file_wrf in fls_model :
+        output_video = files_model_outputs+file_wrf.split('/')[-3]+'_simu.avi'
+        generate_MP4(file_wrf,output_video)
+
+
+#%%
+
+generate_diag_wrf_best_track = True
+
+basins = []
+cats_bt = []
+if generate_diag_wrf_best_track:
+    for i in range(0,len(fls_model)) :
+        nt(fls_model[i])
+        basin,cat_bt = comp_wrf_to_bt(fls_model[i],file_bt_ibtracs,path_bt_atcf,time_limits[i],files_model_outputs,plot=True)
+        basins.append(basin)
+        cats_bt.append(cat_bt)
+
+#%% 1. make file lists for L2C and L2M modes (L2M = same data at lower resolution used for several processing steps)
+
+cycnames = []
+time_vectors = []
+model_files = []
+for i in range(0,len(fls_model)):
+    ncfl = nc4.Dataset(fls_model[i],'r')
+    time_vect = np.array([datetime.datetime.strptime(''.join(ii),'%Y-%m-%d_%H:%M:%S') for ii in ncfl.variables['Times'][:]])
+    if time_limits[i] != []:
+        inds = np.where((time_vect>=time_limits[i][0]+datetime.timedelta(hours=6))&(time_vect<=time_limits[i][1]-datetime.timedelta(hours=6)))[0]
+    else:
+        inds = np.where((time_vect>time_vect[0]+datetime.timedelta(hours=6))&(time_vect<time_vect[-1]-datetime.timedelta(hours=6)))[0]
+    #inds = inds[::6]
+    time_vectors.extend(time_vect[inds])
+    model_files.extend(np.repeat(fls_model[i],len(time_vect[inds])))
+    cycnames.extend(np.repeat(fls_model[i].split('/')[-3],len(time_vect[inds])))
+    basins.extend(np.repeat(basins[i],len(time_vect[inds])))
+    ncfl.close()
+
+time_steps = time_vectors
+
+
+#%%
+
+outpath_gen = '/home/datawork-cersat-public/project/shoc/model_processing_leo/'
+redo_sort=0
+
+fl_out = '/home/datawork-cersat-public/project/shoc/scripts/model_analysis/recap_WRF_data.txt'
+process_name = proc_name_all+'/WRF'
+
+redo_mask_outliers,redo_track_eye,redo_center_eye,redo_polar_conv,redo_azim_spec,redo_fit_ellipses,redo_2D_asym_field,redo_plot_recap,\
+redo_plot_life_cycle = 0,1,1,1,1,1,1,1,1
+do_steps = 10
+redos = [redo_mask_outliers,redo_track_eye,redo_center_eye,redo_polar_conv,redo_azim_spec,redo_fit_ellipses,redo_2D_asym_field,\
+         redo_plot_recap,redo_plot_life_cycle]
+
+
+#%%
+do_steps = 10
+
+model_files,time_steps,cyc_names,basins,outpath_gen,process_name,redos,dos,ii_beg,ii_end = model_files,time_steps,cycnames,basins,outpath_gen,process_name,redos,do_steps,'beg','end'
+
+safes_plot = np.array(['LANE_20180818_150000'])
+
+if ii_beg=='beg' :
+    ii_beg = 0
+if ii_end=='end' :
+    ii_end = len(model_files)
+outpath_gen_loc = outpath_gen+process_name+'/'
+SAR_infos_dict = pd.DataFrame(data=[{}])
+redos_0 = np.copy(redos)
+
+redos = redos_0
+inds_match = [np.where((np.array([st.split('/')[-1].split('_')[3] for st in model_files])==safes_plot[ii].split('_')[0])\
+                       & (np.array(time_steps)==datetime.datetime.strptime('_'.join(safes_plot[ii].split('_')[1:3]),'%Y%m%d_%H%M%S'))\
+                       )[0][0] for ii in range(0,len(safes_plot))]
+len_x = np.zeros(len(inds_match))+2.
+#len_x = [1.7,0.7]
+#
+#[pos_eye_fx,rmw_fx,rmw_bt_fx,vmax_fx,vmax_bt_fx] = [[[164.18983, -15.164221], [68.46464, -23.48821]],
+# [[70.56571585358584], [90.56389538819175]],
+# [[42.596], [53.708]],
+# [[45.305714], [51.579998]],
+# [[36.008232], [32.92181]]]
+# 
+# [[[53.24882, -12.142135],
+# [-127.63085, 16.477945],
+# [-136.1875, 18.274157],
+# [-108.7483, 22.629494]],
+# [[39.183081394055215],
+# [87.079027360897],
+# [92.77590551982357],
+# [19.670053271545616]],
+# [[38.627575], [92.6], [74.82423], [18.52]],
+# [[39.22286], [43.880005], [28.205715], [29.914288]],
+# [[34.024063], [32.15792], [23.148148], [34.37643]]]
+#
+#[pos_eye_fx,rmw_fx,rmw_bt_fx,vmax_fx,vmax_bt_fx] = [[[130.42671, 29.49225]],
+# [[66.68620810620362]],
+# [[47.97006]],
+# [[41.42857]],
+# [[37.55144]]]
+
+##for i in range(0,len(imlist)):
+pos_eye_fx = [[],[]]
+rmw_fx = [[],[]]
+vmax_fx = [[],[]]
+rmw_bt_fx = [[],[]]
+vmax_bt_fx = [[],[]]
+for ind in range(0,1):
+    i = inds_match[ind]
+    print(str(i+1)+'/'+str(ii_end))
+    ncfl = model_files[i]
+    outdir_name = ncfl.split('/')[-3]+'_'+datetime.datetime.strftime(time_steps[i],format='%Y%m%d_%H%M%S')
+    if not os.path.isdir(outpath_gen_loc+'data/'+outdir_name):
+        os.system('mkdir -p '+outpath_gen_loc+'data/'+outdir_name)
+    if not os.path.isdir(outpath_gen_loc+'plots/'+outdir_name):
+        os.system('mkdir -p '+outpath_gen_loc+'plots/'+outdir_name)
+
+    cycname = cyc_names[i]
+    WRF_info_dict = {'ID':ncfl.split('/')[-1],'CYC_NAME':np.nan,'DATE':np.nan,'BASIN':np.nan,'CAT':np.nan,'T_VECT':np.nan,'LON_VECT':np.nan,'LAT_VECT':np.nan,'SPD_VECT':np.nan,\
+                     'TRSPD':np.nan,'INT_RATE':np.nan,'STORM_DIR':np.nan,'EYE_POS':np.nan,'MAXWIND':np.nan,'RIMW':np.nan,\
+                     'RMW':np.nan,'FFTS':np.nan,'INTEGRALS':np.nan,'R34':np.nan,'RMAXWND':np.nan,'WNDS':np.nan,\
+                     'EYE_SLP_1':np.nan,'EYE_SLP_SMTH_1':np.nan,'EYE_SLP_2':np.nan,'EYE_SLP_SMTH_2':np.nan,'RADIUS':np.nan,\
+                     'AZIM':np.nan,'LON_POL':np.nan,'LAT_POL':np.nan,'LOCS':np.nan,'LOCS_SMTH':np.nan,'EL_SHP':np.nan,\
+                     'EL_MAXWND':np.nan,'EL_WR':np.nan,'FRAC_PTS_WR':np.nan,'ERR_WR_STD':np.nan,'LON_POL_BESS':np.nan,\
+                     'LAT_POL_BESS':np.nan,'POWERS_WN_RADIAL_DISTRIB':np.nan,'ANGLES_WN_RADIAL_DISTRIB':np.nan,\
+                     'WINDSPD_POL_CMPNTS':np.nan,'DIFF_WINDMAX_SIDES':np.nan,'ERROR_MESSAGE':np.nan}
+
+
+    if (cycname != 'no_name'):
+        lon,lat,windspd,winddir,psfc,[vorticity] = open_WRF_file(ncfl,time_steps[i],addvars=['VORTICITY'])
+        t_vect,lon_vect_p,lat_vect_p,lon_vect_v,lat_vect_v,spd_vect,psfc_vect = cmp_WRF_evolution(ncfl,[])
+
+        trspd_wrf,int_rate_wrf,dir_trck_wrf = cmp_props_temp(t_vect,lon_vect_p,lat_vect_p,spd_vect,time_steps[i])
+        trspd_wrf_b,int_rate_wrf_b,dir_trck_wrf_b = cmp_props_temp(t_vect,lon_vect_p,lat_vect_p,spd_vect,time_steps[i-1])
+        trspd_wrf_a,int_rate_wrf_a,dir_trck_wrf_a = cmp_props_temp(t_vect,lon_vect_p,lat_vect_p,spd_vect,time_steps[i+1])
+        
+#        radmax = max(rmw_bt,r34_bt/2)
+
+        inds_near_center = np.where((np.indices(np.shape(lon))[0]>=len(lon)/2-10)&(np.indices(np.shape(lon))[0]<len(lon)/2+10)&
+                                    (np.indices(np.shape(lon))[1]>=len(lon[0])/2-10)&(np.indices(np.shape(lon))[1][0]<len(lon[0])/2+10))
+
+        if (np.ma.max(windspd)*1.944>17.) & (float(len(np.where(windspd.mask)[0]))/np.size(windspd)<0.1) & \
+            (float(len(np.where(windspd[inds_near_center].mask)[0]))/np.size(windspd[inds_near_center])<0.05):
+            lon_eye_fg,lat_eye_fg = lon[len(lon)/2,len(lon[0])/2].squeeze(),lat[len(lon)/2,len(lon[0])/2].squeeze()    #                    try:
+            print('Localizing Cyclone eye...')
+            if dos >= 2:
+                
+
+                lon,lat,lon_eye_fg,lat_eye_fg,spd,rad,outpath,safe,=lon,lat,lon_eye_fg,lat_eye_fg,windspd,100,outpath_gen_loc,outdir_name
+                
+                dist_search_1 = rad
+
+                var = spd
+                i_close,j_close = np.where((haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1))
+                var_no_outl = var.copy()
+                var_no_outl[var_no_outl.mask==True] = np.nan
+                var_no_outl[np.where(var>=np.nanquantile(var_no_outl[i_close,j_close],1.-200./np.size(var_no_outl)))] = np.nan
+        
+                i_hwind,j_hwind = np.ma.where((var_no_outl >= np.nanquantile(var_no_outl[haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1],0.9)) & \
+                                              (haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1))
+                i_eye_h = int(np.floor(np.ma.mean(i_hwind)))
+                j_eye_h = int(np.floor(np.ma.mean(j_hwind)))
+                lon_eye_hwnd = lon[i_eye_h,j_eye_h]
+                lat_eye_hwnd = lat[i_eye_h,j_eye_h]
+        
+                dist_search_2 = max(rad/2,1.5*haversine(lon_eye_hwnd,lat_eye_hwnd,lon_eye_fg,lat_eye_fg))
+        
+                lon_eye,lat_eye,i_lwind,j_lwind,n_iter,lons_eye,lats_eye = proc_research_eye(lon,lat,spd,lon_eye_hwnd,lat_eye_hwnd,dist_search_2)
+                i_iter = 0
+        
+                locs_eye_proc = [[lon_eye,lat_eye,lons_eye,lats_eye,dist_search_2]]
+
+                while(min(haversine(lon_eye,lat_eye,lon_eye_hwnd,lat_eye_hwnd),haversine(lon_eye,lat_eye,lon_eye_fg,lat_eye_fg))>rad/2):
+                    i_iter+=1
+                    if i_iter > 10:
+                        lon_eye,lat_eye = lon_eye_fg,lat_eye_fg
+                        break
+                    dist_search_2 = dist_search_2*0.8
+                    lon_eye,lat_eye,i_lwind,j_lwind,n_iter,lons_eye,lats_eye = proc_research_eye(lon,lat,spd,lon_eye_hwnd,lat_eye_hwnd,dist_search_2)
+                    locs_eye_proc.append([lon_eye,lat_eye,lons_eye_sch,lats_eye_sch,dist_search_2])
+                msk_hwind = spd*0
+                msk_lwind = spd*0
+                msk_hwind[np.ma.where(haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1)]=1
+                msk_lwind[np.ma.where(haversine(lon,lat,lon_eye_hwnd,lat_eye_hwnd)<=dist_search_2)]=1
+
+                lon_eye_old,lat_eye_old,error_tracking = track_eye_sar(lon,lat,lon_eye_fg,lat_eye_fg,windspd,100,outpath_gen_loc,outdir_name,redo=1,plot=True)
+
+            print('Re-centering eye...')
+            if dos >= 3:
+                    lon_eye,lat_eye,rmw_raw = center_eye(lon,lat,lon_eye_old,lat_eye_old,windspd,outpath_gen_loc,\
+                                                 ncfl.split('/')[-1],redo=redos[2],plot=True)
+                    if pos_eye_fx[ind]!=[]:
+                        [lon_eye,lat_eye] = pos_eye_fx[ind]
+                    #lon_eye_l2m,lat_eye_l2m = center_eye(lon_l2m,lat_l2m,lon_eye_l2m,lat_eye_l2m,windspd_l2m,max(rmw_bt,r34_bt/3),\
+                    #outpath_gen_loc,ncfl_l2m.split('/')[-1],redo=redos[5])                
+                #lon_eye_shape,lat_eye_shape = eye_shaping(lon,lat,windspd_near_bt)
+            dist_eye_border = comp_dist_pnt_border(lon,lat,windspd,lon_eye,lat_eye)
+            len1 = np.shape(lon)[0]
+            len2 = np.shape(lon)[1]
+            p=2               
+            step_grid_center = dist_deg(lon[len1/p,len2/p],\
+                               lat[len1/p,len2/p],lon[len1/p+1,len2/p+1],lat[len1/p+1,len2/p+1])/np.sqrt(2)
+            while windspd.mask[len1/p,len2/p] :
+                p *= 2
+                step_grid_center = dist_deg(lon[len1/p,len2/p],\
+                                   lat[len1/p,len2/p],lon[len1/p+1,len2/p+1],lat[len1/p+1,len2/p+1])/np.sqrt(2)
+
+
+            i_eye,j_eye = np.where(np.sqrt((lon-lon_eye)**2+(lat-lat_eye)**2)==np.min((np.sqrt((lon-lon_eye)**2+(lat-lat_eye)**2))))
+            nb_lines_masked_around_eye = np.array([float(len(np.where(np.mean(windspd.mask,axis=1)[i_eye[0]-30:i_eye[0]]>0.95)[0]))/30,
+                                          float(len(np.where(np.mean(windspd.mask,axis=1)[i_eye[0]:i_eye[0]+30]>0.95)[0]))/30])
+            if ((np.max(windspd)*1.944 >= 17.) & (dist_eye_border >= 5*step_grid_center) & (len(np.where(nb_lines_masked_around_eye>0.5)[0])==0)):
+                if dos >= 4:
+                    eye_pos = np.array([lon_eye,lat_eye])
+
+                    rmw_raw = haversine(lon_eye,lat_eye,lon[np.where(windspd==np.max(windspd))],lat[np.where(windspd==np.max(windspd))])[0]
+                    
+                    radius = np.arange(0,np.max(np.sqrt((lon_eye-lon)**2+(lat_eye-lat)**2)),step_grid_center)
+
+                    azim = np.linspace(0,360,360+1,endpoint=True)
+                    print('Converting to polar coordinates...')
+                    try:
+                        lon_pol,lat_pol,[windspd_pol] = cart2pol_sar(radius,azim,lon_eye,lat_eye,lon,lat,dir_trck_wrf, \
+                                        [windspd],outpath_gen_loc,outdir_name,'nearest',redo=redos[3],plot=True)
+                    except:
+                        lon_pol,lat_pol,[windspd_pol] = cart2pol_sar(radius,azim,lon_eye,lat_eye,lon,lat,dir_trck_wrf, \
+                                        [windspd],outpath_gen_loc,outdir_name,'nearest',redo=1,plot=True)
+                    print('Computing RMW ...')
+                    rimw = RiMW_SAR(lon_eye,lat_eye,radius,azim,windspd_pol)
+                    print('Computing RMW ...')
+                    
+                if dos >=5:
+                    print('Searching for secondary eyewall...')
+
+                    #bool_secondary_eyewall = secondary_eyewalls(radius,azim,lon_pol,lat_pol,windspd_pol,lon_eye,lat_eye,outpath_gen_loc,ncfl,ncfl.split('/')[-1],redo=1)
+                    #print bool_secondary_eyewall
+
+
+                if dos >= 6:
+                    print('Extracting azimuthal shape and properties...')
+                    #r34,rmaxwnd_deg,rmaxwnd_m,wnds,qdt_r34_deg,qdt_r34_m,qdt_maxwind = R34_maxwnd_SAR(radius,azim,lon_eye,\
+                    #lat_eye,lon_pol,lat_pol,windspd_pol,theta,rimw)
+                        
+                    radius,azim,lon_eye,lat_eye,dir_trck,lon_pol,lat_pol,windspd_pol,outpath,safe=radius,azim,lon_eye,lat_eye,dir_trck_wrf,lon_pol, \
+                            lat_pol,windspd_pol,outpath_gen_loc,outdir_name
+                        
+                    r_vect,theta_vect = radius,azim
+                    thetas_hwinds = np.array(list(set(np.ma.where((windspd_pol>=maquantile(windspd_pol,0.995)) & (windspd_pol<=maquantile(windspd_pol,0.999)))[1].tolist())))
+                    az_maxwind = int(np.median(thetas_hwinds))
+                    contour_values = []
+                    inds_maxgrd = []
+                    fig,ax = plt.subplots(figsize=(5,5))
+                    [plt.plot(radius,smth_butter(windspd_pol[:,j],3,0.05),c='grey',alpha=0.5,lw=0.2,zorder=0) for j in range(0,len(windspd_pol[0]))]
+                    for theta_vmax in thetas_hwinds :
+                        windspd_az_vmax = get_avg_azim_wind(windspd_pol.copy(),theta_vmax,3)
+                        windspd_az_vmax_smth = smth_butter(windspd_az_vmax,3,0.05)
+                        windspd_azim_grd = gradient_xlen(windspd_az_vmax_smth,5)
+                        rmaxwnd_vmax = r_vect[np.where(windspd_az_vmax==np.max(windspd_az_vmax))[0][0]]
+                        i_maxgrd = np.where(windspd_azim_grd == np.max(windspd_azim_grd[(r_vect <= rmaxwnd_vmax) & (r_vect >= rmaxwnd_vmax/10.)]))[0][0]
+                        inds_maxgrd.append(i_maxgrd)
+                        wind_value_contour = windspd_az_vmax_smth[i_maxgrd]
+                        contour_values.append(wind_value_contour)
+                        if theta_vmax==thetas_hwinds[0]:
+                            ax.plot(radius,windspd_az_vmax_smth,c='lime',alpha=0.5,lw=0.5,zorder=0,label='smoothed profiles in maximum wind area')
+                            ax.plot(radius[i_maxgrd],windspd_az_vmax_smth[i_maxgrd],'P',mec='k',mfc='w',ms=8,zorder=3,label='location of maximal gradient')
+                        else:
+                            ax.plot(radius,windspd_az_vmax_smth,c='lime',alpha=0.5,lw=0.5,zorder=0)
+                            ax.plot(radius[i_maxgrd],windspd_az_vmax_smth[i_maxgrd],'P',mec='k',mfc='w',ms=8,zorder=3)                            
+                    wind_values_contours = np.linspace(np.quantile(smth_butter(windspd_pol[:,az_maxwind],3,0.02,per_bool=False) \
+                    [0:np.array(inds_maxgrd)[0]],0.1),np.mean(contour_values),10)
+                    ax.hlines(wind_values_contours,0,rmaxwnd_vmax,colors='k',linewidths=0.5,linestyles='--',label='wind values used for shape retrieval')
+                    ax.hlines(wind_values_contours[-1],0,rmaxwnd_vmax,colors='crimson',linewidths=1.,label='selected value')
+                    plt.legend()
+                    plt.xlim((0,rmaxwnd_vmax))
+                    plt.savefig('/home/datawork-cersat-public/project/shoc/plots/plots_articles/profiles_eye_shape.png',dpi=200)
+                    r_vect_refine = np.linspace(0,3,30000)
+                    nb_pnts = []
+                    list_rads_shp = []
+                    variances = []
+                    for windval in wind_values_contours:
+                        rads_shp = extract_wind_contour(windval,windspd_pol,r_vect,theta_vect,r_vect_refine,az_maxwind)
+                        nb_pnts.append(float(len(np.where(rads_shp.mask==False)[0]))/len(rads_shp))
+                        variances.append(np.var(sig_proc(rads_shp,expvar_frac=0.99,t_vect=theta_vect,norm='mean_div',per_bool=True,rm_outl_bool=False,m=20,sliding_bool=True,window_size=20)[0]))
+                        list_rads_shp.append(rads_shp)
+                
+                #    if len(np.where(np.array(nb_pnts)>0.5)[0])<1:
+                #        wind_values_contours = np.linspace(np.quantile(smth_butter(windspd_pol[:,az_maxwind],3,0.02,per_bool=False) \
+                #                            [0:np.array(inds_maxgrd)[0]],0.25),np.quantile(smth_butter(windspd_pol[:,az_maxwind],3,0.02,per_bool=False) \
+                #                            [0:np.array(inds_maxgrd)[0]],0.5),5)
+                #        for windval in wind_values_contours:
+                #            rads_shp = extract_wind_contour(windval,windspd_pol,r_vect,theta_vect,r_vect_refine,az_maxwind)
+                #            nb_pnts.append(float(len(np.where(rads_shp.mask==False)[0]))/len(rads_shp))
+                #            list_rads_shp.append(rads_shp)
+                    for frac in [0.7,0.5]:
+                        if any(np.array(nb_pnts)>frac):
+                            list_rads_shp_frac = [list_rads_shp[ii] for ii in np.where(np.array(nb_pnts)>frac)[0]]
+                            variances_frac = np.array(variances)[np.array(nb_pnts)>frac]
+                            #rads_shp = list_rads_shp_frac[np.array(variances_frac).argmin()]
+                            rads_shp = list_rads_shp[np.where(np.array(nb_pnts)>frac)[0][-1]]
+                            break
+                    
+                    rshp=rads_shp
+                    
+                    lons_shp = [lon_eye+rshp[ii]*np.cos(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))]
+                    lats_shp = [lat_eye+rshp[ii]*np.sin(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))]
+                    
+                    locs_shp = np.array([lons_shp,lats_shp])
+                    rshp_interp = interp.griddata(azim[np.where(np.isnan(rshp)==False)],rshp[np.where(np.isnan(rshp)==False)],azim,'linear')
+                    
+                    rmaxwnd,rmaxwnd_m,maxwnd = comp_rmw_mw(radius,azim,lon_pol,lat_pol,windspd_pol,lon_eye,lat_eye,rshp_interp,m=10)
+                    
+                    r34 = []
+                    yslp_1 = []
+                    yslp_2 = []
+                    radius_refine = np.linspace(np.min(radius),np.max(radius),30000)
+                    area_comp_dvdr = []
+                    for j in range(0,len(azim)):
+                        windspd_azim = get_avg_azim_wind(windspd_pol,j,3)
+                        if len(np.where(windspd_azim.mask==False)[0])>2:
+                            wind_value = 34*0.574
+                            try:
+                                windspd_azim_nomsk = interp.griddata(radius[~windspd_azim.mask],windspd_azim[~windspd_azim.mask],radius,'cubic')
+                            except:
+                                windspd_azim_nomsk = interp.griddata(radius[~windspd_azim.mask],windspd_azim[~windspd_azim.mask],radius,'linear')
+                            windspd_azim_nomsk = interp.griddata(radius[~np.isnan(windspd_azim_nomsk)],windspd_azim[~np.isnan(windspd_azim_nomsk)],radius,'nearest')
+                            windspd_azim_interp = np.ma.array(interp.griddata(radius,windspd_azim_nomsk,radius_refine,'cubic'))
+                            windspd_azim_interp.mask = radius_refine*0
+                            windspd_azim_interp = mask_interp_azim_vect(radius,windspd_azim,radius_refine,windspd_azim_interp)
+                            q_pts_masked_j = float(len(np.where(windspd_azim_interp[windspd_azim_interp.argmax()::].mask==True)[0]))/float(len(windspd_azim_interp[windspd_azim_interp.argmax()::]))
+                            if (q_pts_masked_j < 0.9) & (not np.isnan(rshp_interp[j])):
+                                rmaxwnd_j = rmaxwnd[j]
+                                if not rmaxwnd.mask[j]:
+                                    slp_eyewall_j_1,slp_eyewall_j_2,masked_windrad = get_dVdR(lon_eye,lat_eye,lon_pol,lat_pol,j,radius,windspd_azim,rmaxwnd_j)
+                                else:
+                                    slp_eyewall_j_1,slp_eyewall_j_2,masked_windrad = np.nan,np.nan,radius*np.nan
+                                windspd_azim_interp.mask[np.where(radius_refine<rmaxwnd_j)]=True
+                                i_above_rmaxwnd = np.where(radius_refine > rmaxwnd_j)
+                                if np.size(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp[i_above_rmaxwnd]-(wind_value)))<=1.))>1:
+                                    if windspd_azim_interp[i_above_rmaxwnd].mask[np.where(radius_refine[i_above_rmaxwnd]==np.min(radius_refine[i_above_rmaxwnd][np.ma.where(np.ma.abs(np.ma.array( \
+                                                           windspd_azim_interp[i_above_rmaxwnd]-(wind_value)))<=1.)]))[0]+1]==False:
+                                        r34.append(np.min(radius_refine[i_above_rmaxwnd][np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp[i_above_rmaxwnd]-(wind_value)))<=1.)]))
+                                    else:
+                                        r34.append(np.nan)
+                                else:
+                                    if len(np.where(windspd_azim_interp[i_above_rmaxwnd].mask==False)[0])==0:
+                                        r34.append(np.nan)
+                                    else:
+                                        if ((np.ma.min(np.abs(np.ma.array(windspd_azim_interp[i_above_rmaxwnd]-(wind_value))))<=1.) & (np.abs(np.ma.array(windspd_azim_interp[i_above_rmaxwnd]- \
+                                           (wind_value))).argmin()!=len(radius_refine[i_above_rmaxwnd])-1)):
+                                            if windspd_azim_interp[i_above_rmaxwnd].mask[np.abs(np.ma.array(windspd_azim_interp[i_above_rmaxwnd]-(wind_value))).argmin()+1]==False:
+                                                r34.append(radius_refine[i_above_rmaxwnd][np.abs(np.ma.array(windspd_azim_interp[i_above_rmaxwnd]-(wind_value))).argmin()])
+                                            else:
+                                                r34.append(np.nan)
+                                        else:
+                                            r34.append(np.nan)
+                                area_comp_dvdr.append(masked_windrad)
+                                yslp_1.append(slp_eyewall_j_1)
+                                yslp_2.append(slp_eyewall_j_2)
+                            else:
+                                area_comp_dvdr.append(radius*np.nan)
+                                yslp_1.append(np.nan)
+                                yslp_2.append(np.nan)
+                                r34.append(np.nan)
+                        else:
+                            area_comp_dvdr.append(radius*np.nan)
+                            yslp_1.append(np.nan)
+                            yslp_2.append(np.nan)
+                            r34.append(np.nan)
+            
+                    area_comp_dvdr = np.ma.transpose(np.ma.array(area_comp_dvdr,mask=np.array(area_comp_dvdr)*0))
+                    area_comp_dvdr.mask[np.isnan(area_comp_dvdr)]=True
+                    yslp_1 = np.array(yslp_1)
+                    yslp_2 = np.array(yslp_2)
+                    r34 = tonan_outliers(np.array(r34),m=10)
+            
+                    if len(np.where(np.isnan(r34)==0)[0])==0:
+                        r34=np.ones_like(r34).data
+            
+                    butter0,butter1 = 3,0.05
+                    expvar_frac_smth = 0.4
+                    vars_flt = []
+                    vars_ffts = []
+                    lonlat_smth = []
+                    for var in [rshp,rmaxwnd,r34,maxwnd,yslp_1,yslp_2]:
+                        [var_norm_flt,var_flt] = sig_proc(var,expvar_frac=expvar_frac_smth,t_vect=azim,norm='std_div',per_bool=True,rm_outl_bool=True,m=20,sliding_bool=True,window_size=20)
+                        lons_smth = np.array([lon_eye+var_flt[ii]*np.cos(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))])
+                        lats_smth = np.array([lat_eye+var_flt[ii]*np.sin(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))])
+                        
+                        if (len(np.where(var!=rshp)[0])==0) | (len(np.where(var!=rmaxwnd)[0])==0):
+                            lons = np.array([lon_eye+var[ii]*np.cos(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))])
+                            lats = np.array([lat_eye+var[ii]*np.sin(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))])
+                            poly_shp = shp.Polygon(np.column_stack([lons_smth,lats_smth]))
+                            lon_eye_new = poly_shp.centroid.x
+                            lat_eye_new = poly_shp.centroid.y
+                            if not poly_shp.contains(poly_shp.centroid):
+                                lon_eye_new = polylabel(poly_shp).x
+                                lat_eye_new = polylabel(poly_shp).y
+                            var_centered = np.sqrt((lons-lon_eye_new)**2+(lats-lat_eye_new)**2)
+                            [var_norm_flt_centered,var_flt_centered] = sig_proc(var_centered,expvar_frac=expvar_frac_smth,norm='mean_div',per_bool=True,rm_outl_bool=True,m=20,sliding_bool=True,window_size=20)
+                            
+                            freq,fftransform,azim_pks,azim_pks_energy,integral,f90,e90,i_sec,int_main,int_sec = fft_spec(azim,var_norm_flt_centered)
+                            variance = np.var(var_norm_flt_centered)
+                            vars_flt.append([var_norm_flt_centered,var_flt_centered])
+                            vars_ffts.append([freq,fftransform,azim_pks,azim_pks_energy,integral,variance])
+                        else:
+                            freq,fftransform,azim_pks,azim_pks_energy,integral,f90,e90,i_sec,int_main,int_sec = fft_spec(azim,var_norm_flt)
+                            variance = np.var(var_norm_flt)
+                            vars_flt.append([var_norm_flt,var_flt])
+                            vars_ffts.append([freq,fftransform,azim_pks,azim_pks_energy,integral,variance])
+                        
+                        lonlat_smth.append([lons_smth,lats_smth])
+                    
+                    [[rshp_norm_flt,rshp_flt],[rmaxwnd_norm_flt,rmaxwnd_flt],[r34_norm_flt,r34_flt],[maxwnd_norm_flt,maxwnd_flt],[yslp_norm_flt_1,yslp_flt_1],\
+                     [yslp_norm_flt_2,yslp_flt_2]] = vars_flt
+                    [[freq,fft_shp,azim_pks_shp,azim_pks_energy_shp,integral_shp,variance_shp],\
+                     [freq,fft_rmw,azim_pks_rmw,azim_pks_energy_rmw,integral_rmw,variance_rmw],\
+                     [freq,fft_r34,azim_pks_r34,azim_pks_energy_r34,integral_r34,variance_r34],\
+                     [freq,fft_mwnd,azim_pks_mwnd,azim_pks_energy_mwnd,integral_mwnd,variance_mwnd],\
+                     [freq,fft_yslp_1,azim_pks_yslp_1,azim_pks_energy_yslp_1,integral_yslp_1,variance_yslp_1],\
+                     [freq,fft_yslp_2,azim_pks_yslp_2,azim_pks_energy_yslp_2,integral_yslp_2,variance_yslp_2]] = vars_ffts
+                    [[lons_shp_smth,lats_shp_smth],[lons_rmw_smth,lats_rmw_smth],[lons_r34_smth,lats_r34_smth],[lons_mw_smth,lats_mw_smth],\
+                     [lons_yslp_1_smth,lats_yslp_smth_1],[lons_yslp_2_smth,lats_yslp_smth_2]] = lonlat_smth
+                    
+                    if len(np.where(r34!=1.)[0])==0:
+                        r34 = r34*np.nan
+                        r34_norm_flt = r34_norm_flt*np.nan
+                        r34_flt = r34.copy()
+                        fft_r34 = fft_r34*np.nan
+                        azim_pks_r34 = azim_pks_r34*np.nan
+                        azim_pks_energy_r34 = azim_pks_energy*np.nan
+                        integral_r34 = integral_r34*np.nan
+                        variance_r34 = variance_r34*np.nan
+                        lons_r34_smth = (np.array(lons_r34_smth)*np.nan).tolist()
+                        lats_r34_smth = (np.array(lats_r34_smth)*np.nan).tolist()
+                    
+                    locs_shp_smth = np.array([lons_shp_smth,lats_shp_smth])
+                    lons_rmw = [lon_eye+rmaxwnd[ii]*np.cos(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))]
+                    lats_rmw = [lat_eye+rmaxwnd[ii]*np.sin(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))]
+                    locs_rmw = np.array([lons_rmw,lats_rmw])
+                    locs_rmw_smth = np.array([lons_rmw_smth,lats_rmw_smth])
+                    lons_r34 = [lon_eye+r34[ii]*np.cos(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))]
+                    lats_r34 = [lat_eye+r34[ii]*np.sin(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))]
+                    locs_r34 = np.array([lons_r34,lats_r34])
+                    locs_r34_smth = np.array([lons_r34_smth,lats_r34_smth])
+                    
+                    freqs = [freq,freq,freq,freq,freq,freq]
+                    ffts = [fft_shp,fft_rmw,fft_r34,fft_mwnd,fft_yslp_1,fft_yslp_2]
+                    azim_pks = [azim_pks_shp,azim_pks_rmw,azim_pks_r34,azim_pks_mwnd,azim_pks_yslp_1,azim_pks_yslp_2]
+                    azim_pks_energy = [azim_pks_energy_shp,azim_pks_energy_rmw,azim_pks_energy_r34,azim_pks_energy_mwnd,azim_pks_energy_yslp_1,azim_pks_energy_yslp_2]
+                    integral = [integral_shp,integral_rmw,integral_r34,integral_mwnd,integral_yslp_1,integral_yslp_2]
+                    variance = [variance_shp,variance_rmw,variance_r34,variance_mwnd,variance_yslp_1,variance_yslp_2]
+                    locs = [locs_shp,locs_rmw,locs_r34]
+                    locs_smth = [locs_shp_smth,locs_rmw_smth,locs_r34_smth]
+                    rmaxwnd,rmaxwnd_m,rshp,r34,wnds,wnds_smth,eye_slp_1,eye_slp_2,eye_slp_smth_1,eye_slp_smth_2,locs,locs_smth,ffts,integrals \
+                            = shape_extractions(radius,azim,lon_eye,lat_eye,dir_trck_wrf,lon_pol, \
+                            lat_pol,windspd_pol,outpath_gen_loc,outdir_name,redo=redos[4],plot=True)
+        rmw_raw = rmaxwnd[wnds.argmax()]
+        rmw_raw_m = rmaxwnd_m[wnds.argmax()]
+        loc_rmw_raw = locs[1][:,wnds.argmax()]
+        rmw_avg = radius[windspd_pol.mean(axis=1).argmax()]
+
+        rmw_avg_m = np.mean(haversine(lon_eye,lat_eye,lon_pol[windspd_pol.mean(axis=1).argmax(),:],lat_pol[windspd_pol.mean(axis=1).argmax(),:]))
+        if rmw_fx[ind]!=[]:
+            rmw_avg_m = rmw_fx[ind][0]
+            rmw_avg = dist_km2deg(lon_eye,lat_eye,rmw_avg_m)
+            
+#            thetas_hwinds = np.array(list(set(np.ma.where((windspd_pol>=maquantile(windspd_pol,0.995)) & (windspd_pol<=maquantile(windspd_pol,0.999)))[1].tolist())))
+        wnds_20max = np.sort(np.array([(ii[0],ii[1]) for ii in np.column_stack((azim,wnds))],dtype=[('azim',float),('wnds',float)]),order='wnds')[::-1][0:20]['azim']
+        azims_hwinds = thetas_hwinds
+        mean_prf_hwinds = windspd_pol[:,thetas_hwinds].mean(axis=1)
+        pos_rmw_hwinds = mean_prf_hwinds.argmax()
+        rmw_hwinds = radius[pos_rmw_hwinds]
+        rmw_hwinds_m = haversine(lon_eye,lat_eye,lon_pol[pos_rmw_hwinds,thetas_hwinds],lat_pol[pos_rmw_hwinds,thetas_hwinds]).mean()
+#        mask_pixels = diffs_msk.mask
+#        mask_columns = msk_test_2
+#        msk_hetero_rad = msk_rad+msk_hetero
+        msk_lwind = windspd.copy()*0
+        msk_lwind[i_lwind,j_lwind]=True
+        msk_hwind = windspd.copy()*0
+        msk_hwind[i_hwind,j_hwind]=True
+        msk_radius_hwnd = spd*0
+        msk_radius_lwnd = spd*0
+        msk_radius_hwnd[np.ma.where(haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1)]=1
+        msk_radius_lwnd[np.ma.where(haversine(lon,lat,lon_eye_hwnd,lat_eye_hwnd)<=dist_search_2)]=1
+        
+        rshp_m = haversine(locs[0][0],locs[0][1],lon_eye,lat_eye)
+        rshp_m
+        rshp_m_smth = haversine(locs_smth[0][0],locs_smth[0][1],lon_eye,lat_eye)
+        rmw_m_smth = haversine(locs_smth[1][0],locs_smth[1][1],lon_eye,lat_eye)
+        rmw_m = haversine(locs[1][0],locs[1][1],lon_eye,lat_eye)
+        r34_m = haversine(locs[2][0],locs[2][1],lon_eye,lat_eye)
+        r34_m_smth = haversine(locs_smth[2][0],locs_smth[2][1],lon_eye,lat_eye)
+        
+        lons_cnt_shp = [[lon_eye+list_rads_shp[j][ii]*np.cos(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))] for j in range(0,len(list_rads_shp))]
+        lats_cnt_shp = [[lat_eye+list_rads_shp[j][ii]*np.sin(dir_trck+azim[ii]*np.pi/180) for ii in range(0,len(azim))] for j in range(0,len(list_rads_shp))]
+        
+        cm_cyc = make_cmap(['dimgrey','dimgrey','silver','bisque','tan','darkgoldenrod','peru','goldenrod','y','olivedrab',\
+                            'darkgreen','seagreen','c','darkcyan','teal','darkslategray','lavender','w'])
+        
+        cm_cyc = make_cmap(['midnightblue','darkblue','darkslategrey','dimgray','steelblue','slategrey','slategray','lightskyblue','darkgrey','darkgray','lightblue','lightgrey','gainsboro','lavender','ghostwhite','ivory','gold','orangered','firebrick'])
+        
+        
+        cm_cyc = make_cmap(['navy','blue','darkslategrey','steelblue','cornflowerblue','darkgrey','lightsteelblue','lightskyblue','lightgrey','lightblue','powderblue','gainsboro','lavender','azure','ghostwhite','ivory','gold','orangered','firebrick'])
+        
+        cm_cyc = make_cmap(['k','darkslategrey','teal','darkturquoise',
+                            'turquoise','paleturquoise','lightcyan','azure','ivory','gold','darkorange','orangered','firebrick','m','magenta'])
+        
+
+#%%
+fig,ax = plt.subplots(figsize=(7,5*float((lat.max()-lat.min())/(lon.max()-lon.min()))))
+
+nrcs_plt=ax.contourf(nrcs.data,cmap='Greys',locator=ticker.LogLocator(),levels = np.linspace(nrcs.min(),nrcs.max(),300))
+ax.contour(nrcs,colors='k',alpha=0.5,linewidths=0.4,levels=np.linspace(nrcs.min(),nrcs.max(),30))
+ax.set_xlabel('Range',fontsize=16)
+ax.set_ylabel('Azimuth',fontsize=16)
+plt.axis('equal')
+
+cbar = make_colorbar(nrcs_plt,ax)
+cbar.ax.set_ylabel('Normalized Radar Cross Section',fontsize=14)
+ticks_cbar = cbar.get_ticks()
+cbar.set_ticklabels(['%.3f' %(tck) for tck in ticks_cbar])
+fig.tight_layout()
+plt.savefig('/home/datawork-cersat-public/project/shoc/plots/plots_articles/nrcs_'+ncfl.split('/')[-1]+'.png',dpi=200)
+plt.close(fig)
+
+fig,ax = plt.subplots(figsize=(5,5))
+map = def_map(lon_eye,lat_eye,1.,1.)
+def_map_objects(map,5,5)
+xx,yy = map(lon,lat)
+xx_eye,yy_eye = map(lon_eye,lat_eye)
+
+ax.set_xlabel('Longitude ($^{\circ}$)',fontsize=10,labelpad=30)
+ax.set_ylabel('Latitude ($^{\circ}$)',fontsize=10,labelpad=45)
+wind_plt=ax.contourf(xx,yy,windspd,cmap=cm_cyc,vmin=0.,vmax=65.,levels=np.linspace(0,65,50))
+ax.contour(xx,yy,windspd,colors='k',linewidths=0.1,levels=np.linspace(0,60,20))
+#center=ax.scatter(xx_eye,yy_eye,s=60,alpha=0.6,marker='X',c='darkred',edgecolors='k')
+#track=plot_track(xx_bt,yy_bt,winds_bt,map)
+#ax.legend((center,track[0]),('extracted center','best-track'))
+cbar = make_colorbar(wind_plt,ax)
+cbar.ax.set_ylabel('Wind Speed (m/s)',fontsize=10)
+fig.tight_layout()
+
+plt.savefig('/home/datawork-cersat-public/project/shoc/plots/plots_articles/wind_field_'+ncfl.split('/')[-1]+'.png',dpi=400)
+plt.close(fig)
+
+fig,ax = plt.subplots(figsize=(7,5*float((lat.max()-lat.min())/(lon.max()-lon.min()))))
+map = def_map(lon,lat,0.5,0.5)
+def_map_objects(map,5,5)
+xx,yy = map(lon,lat)
+xx_eye,yy_eye = map(lon_eye,lat_eye)
+xx_bt,yy_bt = map(lons_bt,lats_bt)
+
+ax.set_xlabel('Longitude ($^{\circ}$)',fontsize=16,labelpad=30)
+ax.set_ylabel('Latitude ($^{\circ}$)',fontsize=16,labelpad=45)
+wind_grd = np.sqrt(np.gradient(windspd_raw,axis=0)**2+np.gradient(windspd_raw,axis=1)**2)
+wind_grd.mask[wind_grd>500]=True
+wind_plt=ax.contourf(xx,yy,wind_grd,cmap='Greys',locator=ticker.LogLocator(),levels=np.linspace(wind_grd.min(),wind_grd.max(),50))
+ax.contour(xx,yy,FB,colors='k',linewidths=0.5,levels=[0.,0.5,1.])
+#center=ax.scatter(xx_eye,yy_eye,s=60,alpha=0.6,marker='X',c='darkred',edgecolors='k')
+#track=plot_track(xx_bt,yy_bt,winds_bt,map)
+#ax.legend((center,track[0]),('extracted center','best-track'))
+cbar = make_colorbar(wind_plt,ax)
+cbar.ax.set_ylabel('Wind Speed Gradient',fontsize=14)
+#ticks_cbar = cbar.get_ticks()
+#cbar.set_ticklabels(['%.3f' %(tck) for tck in ticks_cbar])
+fig.tight_layout()
+
+plt.savefig('/home/datawork-cersat-public/project/shoc/plots/plots_articles/wind_field_raw_'+ncfl.split('/')[-1]+'.png',dpi=400)
+plt.close(fig)
+
+#%%
+fig,ax = plt.subplots(figsize=(10,10))
+
+xlim = 0.3
+#for azim in range(0,360,10):
+azimuth=120
+elev=np.linspace(40,70,36)[azimuth/10]
+elev=65
+plt.axis('off')
+
+axes = fig.gca(projection ='3d')
+axes.pbaspect = [1.,1.,0.3]
+#axes.contour(lon,lat,nanwindspd)
+nanwindspd = np.copy(windspd.data)
+nanwindspd[windspd.mask] = np.nan
+nanwindspd[(lon>lon_eye+xlim)|(lon<lon_eye-xlim)|(lat>lat_eye+xlim)|(lat<lat_eye-xlim)] = np.nan
+nanwindspd_pol = np.copy(windspd_pol.data)
+nanwindspd_pol[windspd_pol.mask] = np.nan
+nanwindspd_pol[(lon_pol>lon_eye+xlim)|(lon_pol<lon_eye-xlim)|(lat_pol>lat_eye+xlim)|(lat_pol<lat_eye-xlim)] = np.nan
+
+area_in_rmw = (haversine(lon_pol,lat_pol,lon_eye,lat_eye)>haversine(locs_smth[1][0],locs_smth[1][1],lon_eye,lat_eye))
+area_in_3rmw = (haversine(lon_pol,lat_pol,lon_eye,lat_eye)<3*haversine(locs_smth[1][0],locs_smth[1][1],lon_eye,lat_eye))
+windspd_pol_in_ew = np.ma.copy(windspd_pol)
+windspd_pol_in_ew.mask[area_in_rmw] = True
+windspd_pol_in_ew.mask[np.ma.indices(windspd_pol_in_ew.shape)[0]<windspd_pol_in_ew.argmin(axis=0)] = True
+windspd_pol_ew = np.ma.copy(windspd_pol_in_ew)
+windspd_pol_ew.mask[np.ma.indices(windspd_pol_in_ew.shape)[0]>np.gradient(np.gradient(windspd_pol_ew,axis=0),axis=0).argmax(axis=0)] = True
+windspd_pol_ew.mask[np.ma.indices(windspd_pol_in_ew.shape)[0]<np.gradient(np.gradient(windspd_pol_ew,axis=0),axis=0).argmin(axis=0)] = True
+windspd_pol_ew[windspd_pol_ew.mask] = np.nan
+windspd_pol_ew = windspd_pol_ew.data
+windspd_pol_ew[(lon_pol>lon_eye+xlim)|(lon_pol<lon_eye-xlim)|(lat_pol>lat_eye+xlim)|(lat_pol<lat_eye-xlim)] = np.nan
+windspd_pol_nc = np.ma.copy(windspd_pol)
+windspd_pol_nc.mask[~area_in_rmw] = True
+windspd_pol_nc.mask[~area_in_3rmw] = True
+windspd_pol_nc[windspd_pol_nc.mask] = np.nan
+windspd_pol_nc = windspd_pol_nc.data
+windspd_pol_nc[(lon_pol>lon_eye+xlim)|(lon_pol<lon_eye-xlim)|(lat_pol>lat_eye+xlim)|(lat_pol<lat_eye-xlim)] = np.nan
+
+#axes.plot_surface(lon, lat, nanwindspd,vmin=windspd.min(),vmax=windspd.max(),cmap=cm_cyc) 
+#axes.set_zlim((windspd.min(),windspd.max()))
+X,Y,Z = lon,lat,nanwindspd
+v_field = axes.contourf(X, Y, Z, 60, zdir='z',cmap=cm_cyc,alpha=0.5,zorder=0.1)
+#ew_field = axes.contour(lon_pol, lat_pol, windspd_pol_ew, 80, zdir='z',colors='y',alpha=1.,zorder=0.2,label='Eyewall Area')
+#nc_field = axes.contourf(lon_pol, lat_pol, windspd_pol_nc, 1, zdir='z',colors='none',hatches='\\',zorder=0.2,label='Near-core area')
+#colors=[(0.5,0,0.5,1)]
+#for i, collection in enumerate(nc_field.collections):
+#    collection.set_edgecolor(colors[i % len(colors)])
+#for collection in nc_field.collections:
+#    collection.set_linewidth(0.)
+#axes.contour(X, Y, Z,15, zdir='z',cmap=cm_cyc,linewidths=1.,zorder=0.1)
+#cset = axes.contourf(X, Y, Z, zdir='z', offset=-1, cmap=cm_cyc)
+#cset = axes.contour(X, Y, Z, zdir='x', offset=-1, cmap=cm_cyc)
+#cset = axes.contour(X, Y, Z, zdir='y', offset=1, cmap=cm_cyc)
+axes.plot(lons_rmw,lats_rmw,maxwnd,zdir='z',lw=2,c='fuchsia',zorder=0.9)
+axes.plot(lons_rmw_smth,lats_rmw_smth,maxwnd_flt,ls='-.',zdir='z',lw=3,c='crimson',label = 'max. wind contour',zorder=0.95)
+axes.plot(lons_shp_smth,lats_shp_smth,np.array([windspd_pol[np.sqrt((lons_shp_smth-lon_pol)**2+\
+        (lats_shp_smth-lat_pol)**2).argmin(axis=0)[ii],ii] for ii in range(0,len(rshp))]),lw=3,ls='-.',c='lime',zorder=0.9)
+axes.plot(lons_shp,lats_shp,np.array([windspd_pol[np.sqrt((lons_shp-lon_pol)**2+\
+        (lats_shp-lat_pol)**2).argmin(axis=0)[ii],ii] for ii in range(0,len(rshp))]),lw=2,c='limegreen',label='eye shape',zorder=0.9)
+axes.plot(lon_pol[:,maxwnd_flt.argmax()],lat_pol[:,maxwnd_flt.argmax()],nanwindspd_pol[:,maxwnd_flt.argmax()],ls='-',\
+                  c='k',lw=3,label='radial profile at \nmax. wind azimuth',zorder=0.95)
+for az in range(0,360,10):
+    if az==0:
+        axes.plot(lon_pol[:,az],lat_pol[:,az],nanwindspd_pol[:,az],ls='--',\
+              c='grey',lw=0.5,zorder=0.8,label='radial profiles')
+    else:    
+        axes.plot(lon_pol[:,az],lat_pol[:,az],nanwindspd_pol[:,az],ls='--',\
+                  c='grey',lw=0.5,zorder=0.8)
+
+#axes.plot(np.concatenate((-radius,radius)),np.concatenate((nanwindspd_pol[:,maxwnd_flt.argmax()],nanwindspd_pol[:,maxwnd_flt.argmax()+180])), zs=0, zdir='y',c='k', label='points in (x,z)')
+
+axes.scatter(lon_pol[0,0],lat_pol[0,0],windspd_pol[0,0],marker='X',edgecolors='k',c='red',s=150,label='TC center',zorder=12)
+#cset = axes.contour(X, Y, Z, zdir='x', cmap=cm_cyc)
+#cset = axes.contour(X, Y, Z, zdir='y', cmap=cm_cyc)
+axes.set_xlim3d((lon_eye-xlim,lon_eye+xlim))
+axes.set_ylim3d((lat_eye-xlim,lat_eye+xlim))
+axes.set_zlim3d((windspd.min(),windspd.max()))
+axes.view_init(elev=elev, azim=azimuth)
+axes.set_xlabel('Longitude ($^{\circ}$)',labelpad=15)
+axes.set_ylabel('Latitude ($^{\circ}$)',labelpad=15)
+axes.set_zlabel('Wind Speed ($m.s^{-1}$)',labelpad=15)
+plt.legend(loc='lower left')
+fig.tight_layout(h_pad=1)
+cbar = make_colorbar(v_field,ax)
+cbar.ax.set_ylabel('Wind Speed (m/s)',fontsize=14)
+plt.tight_layout()
+plt.savefig('/home/datawork-cersat-public/project/shoc/plots/plots_articles/3D_wind_field_'+safes_plot[0]+'azim_'+str(azimuth)+'.png',dpi=400)
+plt.close(fig)
+
+#%%
+
+fig,ax = plt.subplots(figsize=(6,6))
+fs_lab=8
+
+gs = mpl.gridspec.GridSpec(nrows=3,ncols=2)
+plt.axis('off')
+ax1 = fig.add_subplot(gs[0:1,0:1])
+ax1.plot(azim,rshp_m,c='k',lw=0.5)
+ax1.plot(azim,rshp_m_smth,c='limegreen',lw=2.)
+ax1.set_xlabel('Azimuth ($^{\circ}$)',fontsize=fs_lab)
+ax1.set_ylabel('$ES_{AZ}$ (km)',fontsize=fs_lab)
+
+ax2 = fig.add_subplot(gs[1:2,0:1])
+ax2.plot(azim,yslp_1,c='k',lw=0.5)
+ax2.plot(azim,yslp_flt_1,c='darkgreen',lw=2.)
+ax2.set_xlabel('Azimuth ($^{\circ}$)',fontsize=fs_lab)
+ax2.set_ylabel('$dV/dR_{AZ}$ ($m.s^{-1}.km^{-1}$)',fontsize=fs_lab)
+
+ax3 = fig.add_subplot(gs[0:1,1:2])
+ax3.plot(azim,rmw_m,c='k',lw=0.5)
+ax3.plot(azim,rmw_m_smth,c='crimson',lw=2.)
+ax3.set_xlabel('Azimuth ($^{\circ}$)',fontsize=fs_lab)
+ax3.set_ylabel('$RMW_{AZ}$ (km)',fontsize=fs_lab)
+
+ax4 = fig.add_subplot(gs[1:2,1:2])
+ax4.plot(azim,maxwnd,c='k',lw=0.5)
+ax4.plot(azim,maxwnd_flt,c='purple',lw=2.)
+ax4.set_xlabel('Azimuth ($^{\circ}$)',fontsize=fs_lab)
+ax4.set_ylabel('$Vmax_{AZ}$ ($m.s^{-1}$)',fontsize=fs_lab)
+
+ax5 = fig.add_subplot(gs[2:3,0:2])
+
+radial_prof = np.ma.mean(windspd_pol,axis=1)
+radius_km = haversine(lon_eye,lat_eye,lon_eye+radius,lat_eye+radius)
+radius_km_scaled = radius_km/radius_km[radial_prof.argmax()]
+radial_prof_ic = np.ma.copy(radial_prof)
+radial_prof_nc = np.ma.copy(radial_prof)
+radial_prof_ic.mask[radial_prof_ic.argmax()::]=True
+radial_prof_ic.mask[np.gradient(radial_prof_ic)<0]=True
+radial_prof_ic.mask[np.gradient(radial_prof_ic)<np.ma.min(np.gradient(radial_prof_ic))+0.2*(np.ma.max(np.gradient(radial_prof_ic))-np.ma.min(np.gradient(radial_prof_ic)))]=True
+if len(np.where(radial_prof_ic[0:np.gradient(radial_prof_ic).argmax()].mask)[0])>0:
+    radial_prof_ic.mask[0:np.max(np.where(radial_prof_ic[0:np.gradient(radial_prof_ic).argmax()].mask)[0])] = True
+radial_prof_ic.mask[np.isnan(radial_prof_ic)]=True
+radial_prof_ic.mask[radial_prof_ic.argmax()::]=True
+#grad_nc = np.ma.mean(np.gradient(radial_prof_ic)/np.gradient(radius_km_scaled))
+
+radial_prof_nc.mask[0:radial_prof_nc.argmax()]=True
+radial_prof_nc.mask[np.gradient(radial_prof_nc)>0]=True
+radial_prof_nc.mask[radius_km_scaled>3*radius_km_scaled[radial_prof.argmax()]]=True
+radial_prof_nc_msk = radial_prof_nc.mask
+radial_prof_nc_smth = np.ma.array(smth_butter(radial_prof_nc,3,0.1),mask=radial_prof_nc_msk)
+
+ax5.plot(radius_km,radial_prof_ic,c='orange',lw=4.,label='$dV/dR_{EW}$')
+ax5.plot(radius_km,radial_prof_nc,c='b',lw=4.,label='$dV/dR_{NC}$')
+ax5.plot(radius_km,radial_prof,c='k',lw=2.,label='Average wind profile')
+ax5.axvline(x=radius_km[radial_prof.argmax()],c='k',lw=1.,ls='--',label='RMW')
+ax5.set_xlim((0.,radius_km[radial_prof.argmax()]*5.))
+ax5.legend(fontsize=fs_lab-1)
+ax5.set_xlabel('Radius (km)',fontsize=fs_lab)
+ax5.set_ylabel('Wind Speed ($m.s^{-1}$)',fontsize=fs_lab)
+
+plt.tight_layout()
+plt.savefig('/home/datawork-cersat-public/project/shoc/plots/plots_articles/extracted_signals_'+ncfl.split('/')[-1]+'.png',dpi=400)
+plt.close(fig)
+
+#mean_grad_nc_2.append(np.ma.mean((np.gradient(radial_prof_nc_smth)/
+#np.gradient(radius_km_scaled))[0:np.nanargmin(np.abs(radius_km_scaled-2*radius_km_scaled[radial_prof_nc_smth.argmax()]))]))
+

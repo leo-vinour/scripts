@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+#PBS -l walltime=04:00:00
+#PBS -l mem=500m
+#PBS -N generate_param_profiles
+#PBS -m n
+echo "Hello ${1}"
+
+pybin=/home1/datahome/lvinour/conda-env/hwrf/bin/python
+pyexe=/home1/datahome/lvinour/Documents/scripts/OROWSHI/do_param_profiles_sar.py
+
+$pybin $pyexe --input "/home/datawork-cersat-public/cache/public/ftp/project/cyclobs/data/tc_center2/product/s1b-iw-owi-ca-20201020t095807-20201020t095922-000003-02D69A_sw_wp192020_cyclone_polar.nc"  >& profiles_sar.log
+echo end of python script exe
+exit 0

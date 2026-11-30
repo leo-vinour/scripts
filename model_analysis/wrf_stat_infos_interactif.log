@@ -1,0 +1,38 @@
+IMPORT OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/CEBILE/outputs_frc_wrf/wrfout_d03_concat_CEBILE_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/FANI/outputs_frc_wrf/wrfout_d03_concat_FANI_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/IRMA/outputs_frc_wrf/wrfout_d03_concat_IRMA_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/JOANINHA/outputs_frc_wrf/wrfout_d03_concat_JOANINHA_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/LANE/outputs_frc_wrf_test_2_moving_nests_more_procs/wrfout_d03_concat_LANE_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/MANGKHUT/outputs_frc_wrf/wrfout_d03_concat_MANGKHUT_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TRAMI/outputs_frc_wrf/wrfout_d03_concat_TRAMI_all.nc
+1/1205
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/CEBILE/outputs_frc_wrf/wrfout_d03_concat_CEBILE_all.nc
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:584: RuntimeWarning: invalid value encountered in greater_equal
+  i_hwind,j_hwind = np.ma.where((var_no_outl >= np.nanquantile(var_no_outl[haversine(lon,lat,lon_eye_bt,lat_eye_bt)<=dist_search_1],0.9)) & \
+Re-centering eye...
+Converting to polar coordinates...
+Computing RMW ...
+Searching for secondary eyewall...
+Extracting azimuthal shape and properties...
+(314, 361) 83.724075, -13.507042 - -1.3881289
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:1766: RuntimeWarning: All-NaN slice encountered
+  print('\n'+str(len(rshp))+', '+str(np.nanmax(rshp)))
+
+361, nan
+
+361, nan
+Traceback (most recent call last):
+  File "/home/datawork-cersat-public/project/shoc/scripts/model_analysis/extract_wrf_stat_infos.py", line 106, in <module>
+    extract_model_step_info(model_files,time_steps,cycnames,basins,outpath_gen,process_name,redos,do_steps,ii_beg=ii_beg,ii_end='end')
+  File "/home/datawork-cersat-public/project/shoc/scripts/model_analysis/extract_model_info.py", line 122, in extract_model_step_info
+    lat_pol,windspd_pol,outpath_gen_loc,outdir_name,redo=1)
+  File "/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py", line 1771, in shape_extractions
+    rshp_interp = interp.griddata(azim[np.where(np.isnan(rshp)==False)],rshp[np.where(np.isnan(rshp)==False)],azim,'linear')
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/scipy/interpolate/ndgriddata.py", line 215, in griddata
+    fill_value=fill_value)
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/scipy/interpolate/interpolate.py", line 470, in __init__
+    self._y = self._reshape_yi(self.y)
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/scipy/interpolate/polyint.py", line 111, in _reshape_yi
+    return yi.reshape((yi.shape[0], -1))
+ValueError: cannot reshape array of size 0 into shape (0,newaxis)

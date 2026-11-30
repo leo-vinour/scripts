@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/datawork-cersat-public/project/shoc/scripts/model_analysis/extract_wrf_stat_infos.py", line 21, in <module>
+    from data_process_lib import generate_MP4,comp_wrf_to_bt
+  File "/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py", line 33, in <module>
+    from data_plot_lib import plot_colourline, def_map, def_map_objects,make_cmap, plot_track, cmap_trck
+  File "/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_plot_lib.py", line 26, in <module>
+    from basic_functions import *
+  File "/home/datawork-cersat-public/project/shoc/scripts/scripts_python/basic_functions.py", line 16, in <module>
+    from data_plot_lib import def_map
+ImportError: cannot import name def_map

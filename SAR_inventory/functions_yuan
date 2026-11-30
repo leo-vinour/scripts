@@ -1,0 +1,228 @@
+#!/usr/bin/env python2
+# -*- coding: utf-8 -*-
+"""
+Created on Wed Aug  5 16:25:11 2020
+
+@author: lvinour
+"""
+
+import numpy as np
+import netCDF4 as nc4
+import scipy.interpolate as interp
+
+
+def open_SAR_image(slice_SAR):
+    print 'extracting SAR image info for file '+slice_SAR.split('/')[-2]+'...'
+    nc = nc4.Dataset(slice_SAR,'r')
+    lon = nc.variables['owiLon'][:]
+    lat = nc.variables['owiLat'][:]
+    nrcs = nc.variables['owiNrcs'][:]
+    prepro = nc.groups['owiPreProcessing']
+    FB_3 = prepro.variables['FilterBinary_3'][:]
+    FB_2 = prepro.variables['FilterBinary_2'][:]
+    nd = prepro.variables['ND_2'][:]
+    winddir = prepro.variables['estimWindDir_2'][:]
+    winddir[winddir<0] = winddir[winddir<0]+360
+    
+    try:
+        UV = nc.groups['owiInversionTables_UV']
+        if 'owiWindSpeed_Tab_dualpol_2steps' in [i for i in UV.variables]:
+            windspd = UV.variables['owiWindSpeed_Tab_dualpol_2steps'][:]
+        else:
+            windspd = lon*0
+    except:
+        UV = nc.groups['owiInversionTables']
+        if 'owiWindSpeed_Tab_dualpol_2steps' in [i for i in UV.variables]:
+            windspd = UV.variables['owiWindSpeed_Tab_dualpol_2steps'][:]
+        else:
+            windspd = lon*0
+    if len(np.shape(windspd.mask))==0:
+        windspd.mask = np.zeros(np.shape(windspd))
+    nrcs.mask = windspd.mask
+    nd.mask = windspd.mask
+    if len(np.where(np.isnan(lon))[0])>0:
+        windspd.mask[np.where(np.isnan(lon))]=True
+        lon[np.where(np.isnan(lon))] = np.nanmin(lon)
+        lat[np.where(np.isnan(lat))] = np.nanmin(lat)
+    nc.close()
+    nanlon = tonan_outliers(np.gradient(lon,axis=0)**2+np.gradient(lon,axis=1)**2,m=10)
+    if len(np.where(np.isnan(nanlon)==1)[0])>0:
+        lon = interp.griddata((np.indices(np.shape(lon))[0][~np.isnan(nanlon)].ravel(),np.indices(np.shape(lon))[1][~np.isnan(nanlon)].ravel()),lon[~np.isnan(nanlon)].ravel(), \
+                                          (np.indices(np.shape(lon))[0],np.indices(np.shape(lon))[1]),'nearest')
+        lat = interp.griddata((np.indices(np.shape(lat))[0][~np.isnan(nanlon)].ravel(),np.indices(np.shape(lat))[1][~np.isnan(nanlon)].ravel()),lat[~np.isnan(nanlon)].ravel(), \
+                                          (np.indices(np.shape(lat))[0],np.indices(np.shape(lat))[1]),'nearest')
+    return lon,lat,windspd,winddir,nrcs,nd,FB_2,FB_3
+
+
+def haversine(lon1,lat1,lon2,lat2):
+
+    """
+    Calculate the great circle distance between two points 
+    on the earth (specified in decimal degrees)
+    """
+    # convert decimal degrees to radians 
+    [lon1, lat1, lon2, lat2] = [np.radians(lon1), np.radians(lat1), np.radians(lon2), np.radians(lat2)]
+
+    # haversine formula 
+    dlon = lon2 - lon1 
+    dlat = lat2 - lat1 
+    a = np.sin(dlat/2)**2 + np.cos(lat1) * np.cos(lat2) * np.sin(dlon/2)**2
+    c = 2 * np.arcsin(np.sqrt(a)) 
+    r = 6371 # Radius of earth in kilometers. Use 3956 for miles
+
+    return c * r
+
+def mask_outliers(data,**kwargs):
+
+    m = kwargs.get('m',2)
+    
+    data = data.copy()
+    if not isinstance(data,np.ma.MaskedArray):
+        data = np.ma.array(data)
+        data.mask = data*0
+    sliding = kwargs.get('sliding_bool',False)
+    if sliding==False:
+        data.mask[np.isnan(data)]=1
+        difference = np.abs(data - np.ma.median(data))
+        median_difference = np.ma.median(difference)
+        if median_difference == 0:
+            s = 0
+        else:
+            s = difference / float(median_difference)
+        mask = s > m
+        data.mask[mask] = 1
+    else:
+        data.mask[np.isnan(data)]=1
+        for inds in sliding_window(data,**kwargs):
+            
+            data_inds = data[inds]
+            difference = np.abs(data_inds - np.ma.median(data_inds))
+            median_difference = np.ma.median(difference)
+            if median_difference == 0:
+                s = 0
+            else:
+                s = difference / float(median_difference)
+            mask = s > m
+            data.mask[inds[mask]] = 1
+            
+            
+            data_inds = data[inds].copy()
+            difference = np.abs(data_inds - np.nanmedian(data_inds))
+            median_difference = np.nanmedian(difference)
+            if median_difference == 0:
+                s = 0
+            else:
+                s = difference / float(median_difference)
+            mask = s > m
+            data[inds[mask]] = np.nan    
+
+    return data
+
+def tonan_outliers(data,**kwargs):
+    m = kwargs.get('m',2)
+    sliding = kwargs.get('sliding_bool',False)
+    if not isinstance(data,np.ma.MaskedArray) :
+        data = np.ma.array(data,mask=data*0)
+        data.mask = data*0
+    if (data.mask.dtype==np.bool):
+        data = np.ma.array(data,mask=data*0)
+        data.mask = data*0        
+    data.mask[np.isnan(data)] = True
+    if sliding==False:
+        data = data.copy()
+        difference = np.abs(data - np.ma.median(data))
+        median_difference = np.ma.median(difference)
+        if median_difference == 0:
+            s = difference / float(np.ma.mean(difference))
+            mask = s > 1
+        else:
+            median_difference = np.ma.median(difference)
+            s = difference / float(median_difference)
+            mask = s > m
+        data[mask] = np.nan
+    else:
+        data = data.copy()
+        for inds in sliding_window(data,**kwargs):
+            data_inds = data[inds].copy()
+            difference = np.abs(data_inds - np.ma.median(data_inds))
+            median_difference = np.ma.median(difference)
+            if median_difference == 0:
+                s = 0
+            else:
+                s = difference / float(median_difference)
+            mask = s > m
+            data[inds[mask]] = np.nan
+    return data
+
+def sliding_window(x,**kwargs):
+    window_size = kwargs.get('window_size',10)
+    inds = []
+    for i in range(0,len(x)):
+        inds.append((np.arange(max(0,i-np.floor(window_size/2)),min(len(x),i+np.floor(window_size/2)))).astype(int))
+    return inds
+
+def sliding_outlier_detection(data, stepSize, ni=1, nj=1):
+	# slide a window across the image
+    data_window = 0.0
+    for i in range(ni, data.shape[0]-ni, stepSize):
+        for j in range(nj, data.shape[1]-nj, stepSize):
+            data_window = data[i-ni:i+ni+1, j-nj:j+nj+1]
+			# yield the current window
+            yield(i, j, data_window)
+
+def mask_outlier_points(lon,lat,windspd,variables):
+    wspdcop = windspd.copy()
+    grad = np.sqrt((np.gradient(wspdcop)[0]**2+np.gradient(wspdcop)[1]**2))
+    wspdcop.mask = grad.mask
+    diffs = np.ma.zeros(np.shape(wspdcop))
+    diffs.mask = wspdcop.mask.copy()
+    for (i,j,window) in sliding_outlier_detection(wspdcop,1,ni=1,nj=1):
+        center = window[1,1]
+        window_nocenter = window.copy()
+        window_nocenter.mask[np.array([1,0,0,2,2]),np.array([1,0,2,0,2])]=True
+        if ((window.tolist() != 0) & (np.ma.mean(window.mask)<1.)):
+            diffs[i,j]=np.ma.abs(center-np.ma.mean(window_nocenter))
+    diffs_msk = mask_outliers(diffs,m=50)
+    wspdcop.mask = diffs_msk.mask
+#        diff_line = np.ma.diff(wspdcop,axis=0)
+#        diff_line=np.vstack((diff_line,diff_line[-1]))
+#        diff_line.mask = wspdcop.mask
+    diff_col = np.ma.diff(wspdcop,axis=1)
+    diff_col = np.column_stack((diff_col,diff_col[:,-1]))
+    diff_col.mask = wspdcop.mask
+#        lines_out = tonan_outliers(np.ma.mean(diff_line,axis=1),m=10)
+    columns_out = tonan_outliers(np.ma.mean(diff_col,axis=0),m=10)
+    msk_test_2 = wspdcop.mask.copy()*0
+#        msk_test_2[np.where(np.isnan(lines_out))] = True
+    msk_test_2[:,np.where(np.isnan(columns_out))] = True
+#        wspdcop.mask[np.where(np.isnan(lines_out))] = True
+    wspdcop.mask[:,np.where(np.isnan(columns_out))] = True
+    vars_out = [wspdcop]
+    for var in variables:
+        varcop = var.copy()
+        varcop.mask = wspdcop.mask
+        vars_out.append(varcop)
+    return vars_out,wspdcop.mask
+
+
+def mask_hetero(lon,lat,windspd,variables,FB,lon_eye,lat_eye,rad):
+
+    i_near_eye,j_near_eye = np.where(haversine(lon,lat,lon_eye,lat_eye)<=rad)
+    wspdcop = windspd.copy()
+    msk = wspdcop.mask
+    msk_hetero = 1-FB
+    msk_hetero[i_near_eye,j_near_eye]=0
+    msk[msk_hetero==1]=1
+    wspdcop.mask=msk
+    vars_out = [wspdcop]
+    for var in variables:
+        varcop = var.copy()
+        varcop.mask = wspdcop.mask
+        vars_out.append(varcop)
+
+    msk_rad = msk_hetero.copy()*0
+    msk_rad[i_near_eye,j_near_eye]=1
+
+    return vars_out,wspdcop.mask
+
+

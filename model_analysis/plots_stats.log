@@ -1,0 +1,10 @@
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/basic_functions.py:58: RuntimeWarning: invalid value encountered in sqrt
+  c = 2 * np.arcsin(np.sqrt(a))
+Traceback (most recent call last):
+  File "/home/datawork-cersat-public/project/shoc/scripts/model_analysis/statistics_WRF.py", line 54, in <module>
+    = extract_statistical_dataset(file_list_model,path_out_proc,type_data='WRF',fct_smp=10)
+  File "/home/datawork-cersat-public/project/shoc/scripts/scripts_python/extract_statistical_dataset.py", line 208, in extract_statistical_dataset
+    bess_lats[ii,:,0])>3*rmws[ii])==True)[0]) for ii in range(0,len(lons_eye))])
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/ma/core.py", line 3174, in __getitem__
+    dout = self.data[indx]
+IndexError: index 115 is out of bounds for axis 0 with size 115

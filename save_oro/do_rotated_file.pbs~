@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+#PBS -l walltime=00:30:05
+#PBS -l mem=500mb
+#PBS -N RotateSARImage
+#PBS -m n
+echo "Hello ${1}"
+
+pybin=/home1/datawork/amouche/env/conda/cyclobs/bin/python 
+pyexe=/home1/datahome/amouche/CyclObs/rotation/do_rotated_file.py
+
+$pybin $pyexe --input ${1}
+echo end of python script exe
+exit 0

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+#PBS -q omp
+#PBS -l mem=50g
+#PBS -l walltime=17:00:00
+
+cd $PBS_O_WORKDIR
+
+source /home1/datahome/lvinour/softs/anaconda2/etc/profile.d/conda.sh 
+conda activate env_python
+
+python /home/datawork-cersat-public/project/shoc/scripts/model_analysis/extract_wrf_norm_fields.py >& wrf_norm_fields.log
+exit 0
+

@@ -1,0 +1,46 @@
+/home1/datahome/lvinour/Documents/scripts/OROWSHI/fcts_param_models.py:17: RuntimeWarning: divide by zero encountered in divide
+  Vou = Vmin + (alpha * Rmax) * (Rmax ** x) / (r ** x)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/xarray/core/computation.py:771: RuntimeWarning: divide by zero encountered in divide
+  result_data = func(*input_data)
+/home1/datahome/lvinour/Documents/scripts/OROWSHI/fcts_param_models.py:54: RuntimeWarning: divide by zero encountered in divide
+  V =  - fcor*r/2 + np.sqrt( (fcor*r/2)**2 + dP*B/rho * (Rmax/r)**B * np.exp(-(Rmax/r)**B) )
+/home1/datahome/lvinour/Documents/scripts/OROWSHI/fcts_param_models.py:54: RuntimeWarning: invalid value encountered in multiply
+  V =  - fcor*r/2 + np.sqrt( (fcor*r/2)**2 + dP*B/rho * (Rmax/r)**B * np.exp(-(Rmax/r)**B) )
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/xarray/core/computation.py:771: RuntimeWarning: divide by zero encountered in divide
+  result_data = func(*input_data)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/xarray/core/computation.py:771: RuntimeWarning: divide by zero encountered in divide
+  result_data = func(*input_data)
+/home1/datahome/lvinour/Documents/scripts/OROWSHI/fcts_param_models.py:69: RuntimeWarning: divide by zero encountered in divide
+  V = Vmin + (Vmax-Vmin)/Vmax * (- fcor*r/2 + np.sqrt( (fcor*r/2)**2 + dP*B/rho * (Rmax/r)**B * np.exp(-(Rmax/r)**B) ))
+/home1/datahome/lvinour/Documents/scripts/OROWSHI/fcts_param_models.py:69: RuntimeWarning: invalid value encountered in multiply
+  V = Vmin + (Vmax-Vmin)/Vmax * (- fcor*r/2 + np.sqrt( (fcor*r/2)**2 + dP*B/rho * (Rmax/r)**B * np.exp(-(Rmax/r)**B) ))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/xarray/core/computation.py:771: RuntimeWarning: divide by zero encountered in divide
+  result_data = func(*input_data)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/xarray/core/computation.py:771: RuntimeWarning: divide by zero encountered in divide
+  result_data = func(*input_data)
+/home1/datahome/lvinour/Documents/scripts/OROWSHI/fcts_param_models.py:103: RuntimeWarning: divide by zero encountered in divide
+  V_chav = 1/r*(Mm*(2*(r_rm)**2/(2-ck_cd+ck_cd*(r_rm)**2))**(1/(2-ck_cd))-1./2*f*r**2)+Vmin
+/home1/datahome/lvinour/Documents/scripts/OROWSHI/fcts_param_models.py:103: RuntimeWarning: invalid value encountered in multiply
+  V_chav = 1/r*(Mm*(2*(r_rm)**2/(2-ck_cd+ck_cd*(r_rm)**2))**(1/(2-ck_cd))-1./2*f*r**2)+Vmin
+/home1/datahome/lvinour/Documents/scripts/OROWSHI/fcts_param_models.py:132: RuntimeWarning: divide by zero encountered in power
+  Vsup = (Vmax - Vmin) * np.exp((-1.) * ((rkm - Rmaxkm) / X1) * (rkm / Rmaxkm) ** Y1) + Vmin
+Fitting Rankine model...
+Fitting SLOSH, 1973 (mod. exponent) model...
+Fitting Holland, 1980 model...
+Fitting Holland, 1980 with Vmin model...
+Fitting DeMaria et al., 1987 model...
+Fitting Willoughby et al., 2006 model...
+Fitting Wood et al., 2013 model...
+Fitting Emanuel and Rotunno, 2011 model...
+Fitting Loridan et al., 2015 model...
+
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES//2023/07/26/20230726_180000_invest91w_20230726_120000_f006_param_profiles.nc : OK
+..
+
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES//2023/07/08/20230708_060000_invest93e_20230708_000000_f006_param_profiles.nc : OK
+..
+Fitting Emanuel and Rotunno, 2011 model...
+Fitting Loridan et al., 2015 model...
+
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES//2023/06/11/20230611_120000_guchol03w_20230610_180000_f018_param_profiles.nc : OK
+K

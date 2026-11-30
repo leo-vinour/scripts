@@ -1,0 +1,31 @@
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:13: UserWarning: 
+This call to matplotlib.use() has no effect because the backend has already
+been chosen; matplotlib.use() must be called *before* pylab, matplotlib.pyplot,
+or matplotlib.backends is imported for the first time.
+
+The backend was *originally* set to 'Qt5Agg' by the following code:
+  File "plots_article.py", line 17, in <module>
+    import matplotlib.pyplot as plt
+  File "/home/lvinour/anaconda2/lib/python2.7/site-packages/matplotlib/pyplot.py", line 71, in <module>
+    from matplotlib.backends import pylab_setup
+  File "/home/lvinour/anaconda2/lib/python2.7/site-packages/matplotlib/backends/__init__.py", line 16, in <module>
+    line for line in traceback.format_stack()
+
+
+  matplotlib.use('Agg')
+0 : ibtracs
+extracting IBTrACs for usa center
+1 : ibtracs
+extracting IBTrACs for usa center
+2 : ibtracs
+extracting IBTrACs for usa center
+3 : ibtracs
+extracting IBTrACs for wmo center
+4 : ibtracs
+extracting IBTrACs for usa center
+/home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/get_lists_and_bt_infos.py:186: FutureWarning: elementwise comparison failed; returning scalar instead, but in the future will perform elementwise comparison
+  indexes_nobt = np.where(np.array(basins_rs2)=='Unknown')[0]
+Traceback (most recent call last):
+  File "plots_article.py", line 167, in <module>
+    inds_match = [np.where(np.array([st.split('/')[-2] for st in imlist])==ii)[0][0] for ii in safes_plot]
+IndexError: index 0 is out of bounds for axis 0 with size 0

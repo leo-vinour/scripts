@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -q omp
+#PBS -l mem=5g
+#PBS -l walltime=04:00:00
+
+cd $PBS_O_WORKDIR
+
+source /home1/datahome/lvinour/softs/anaconda2/etc/profile.d/conda.sh 
+conda activate env_python
+
+which python
+python /home/datawork-cersat-public/project/shoc/scripts/SAR_inventory/routine_spectres_resol_effective.py >& plot_spectra_resol.log
+exit 0
+

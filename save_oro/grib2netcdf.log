@@ -1,0 +1,22 @@
+Can't create file "['/home/datawork-cersat-public/cache/public/ftp/project/tempo_hwrf_archives/keni19p.2018040906.hwrfprs.core.0p02.f006.grb2'].923a8.idx"
+Traceback (most recent call last):
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py", line 534, in from_indexpath_or_filestream
+    with compat_create_exclusive(indexpath) as new_index_file:
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/contextlib.py", line 135, in __enter__
+    return next(self.gen)
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py", line 500, in compat_create_exclusive
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL)
+FileNotFoundError: [Errno 2] No such file or directory: "['/home/datawork-cersat-public/cache/public/ftp/project/tempo_hwrf_archives/keni19p.2018040906.hwrfprs.core.0p02.f006.grb2'].923a8.idx"
+CaCan't reCan't read index file "['/home/datawork-cersat-public/cache/public/ftp/project/tempo_hwrf_archives/flamboyan21s.2018042900.hwrfprs.core.0p02.f006.grb2'].923a8.idx"
+Traceback (most recent call last):
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py", line 544, in from_indexpath_or_filestream
+    index_mtime = os.path.getmtime(indexpath)
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/genericpath.py", line 55, in getmtime
+    return os.stat(filename).st_mtime
+FileNotFoundError: [Errno 2] No such file or directory: "['/home/datawork-cersat-public/cache/public/ftp/project/tempo_hwrf_archives/flamboyan21s.2018042900.hwrfprs.core.0p02.f006.grProcessing ['/hoProcessing ['/home/datawork-cersat-public/cache/public/ftp/project/tempo_hwrf_archives/flamboyan21s.2018042900.hwrfprs.coTraceback (most receTraceback (most  File "/home1/datah  File "/home1/datahome/lvinour/Documents/scripts/OROWSHI/do_grib2netcdf.p    grib2netcdf(args.input)
+  File "/home1/datahome/lvinour/Documents/scripts/OROWSHI/do_grib2netcdf.py", line 11, in grib2netcdf
+    dsf2D = phwrf.get_2D_fields(str(dsf.filename.data))
+  File "/home1/datahome/lvinour/Documents/scripts/OROWSHI/fcts_hwrf_proc.py", line 243, in get_2D_fields
+    ds_sf = xr.open_dataset(fl,engine='cfgrib',filter_by_keys={'typeOfLevel': 'surface','stepType':'instant'})
+  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/xarray/backends/api.py", line 539, in open_dataset
+    backend_ds = backend.    backend_ds  File "/home1/datahome/l  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/xarray_plugin.py", l    s    store = CfGribDataSt  Fil  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/xarray_plugin.py", line 40, in __in    s    self.ds = opener(filename, **backend_kwa  Fil  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/dataset.py", line 778, in open_    i    index = open_fileindex(stream, indexpath, index_keys, filter_by_keys=filter_by_k  Fil  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/dataset.py", line 757, in open_filei    i    index = messages    index = messages.FileIndex.from_  Fil  File "/home1/datah  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py", line 561, in from    r    return cls.from_    return cls.from_fieldset(filestream, in  Fil  File "/home1/datah  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py", li    r    return cls.from_    return cls.from_fieldset_and_iteritems(fieldset, iteritems, in  Fil  File "/home1/datah  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py", line 391, in fro    f    for field_id, ra    for field_id,  Fil  File "/home1/datah  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py    f    for message in s    for messa  Fil  File "/home1/datah  File "/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/cfgrib/messages.py",    w    with open(self.f    with open(self.filestrFileNFileNotFoundError: [FileNotFoundError: [Errno 2] No such file or directory: "['/home/datawork-cersat-public/cache/public/ftp/project/tempo_hwrf_archives/flamboyan21s.2018042900.hwrfprs.core.0p02.f006.grb2']"

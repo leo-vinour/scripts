@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+#PBS -l walltime=01:00:00
+#PBS -l mem=10g
+#PBS -N HWRF_DB
+#PBS -m n
+echo "Hello ${1}"
+
+pybin=/home1/datahome/lvinour/conda-env/hwrf/bin/python 
+pyexe=/home/datawork-cersat-public/project/shoc/scripts/OROWSHI/do_param_profiles.py
+
+$pybin $pyexe --input ${1} >& do_profs.log
+echo end of python script exe
+exit 0

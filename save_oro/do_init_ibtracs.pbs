@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+#PBS -l walltime=01:00:00
+#PBS -l mem=1g
+#PBS -N HWRF_IBTRACS_MATCH
+#PBS -m n
+echo "Hello ${1}"
+
+pybin=/home1/datahome/lvinour/conda-env/hwrf/bin/python 
+pyexe=/home1/datahome/lvinour/Documents/scripts/OROWSHI/init_ibtracs_proc.py
+
+$pybin $pyexe >& init_ibtracs.log
+echo end of python script exe
+exit 0
+
+### prun --split-max-jobs=1000 --background -e do_ibtracs_match.pbs /home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/listings/list_groups.txt ###

@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -q omp
+#PBS -l mem=50g
+#PBS -l walltime=30:00:00
+
+cd $PBS_O_WORKDIR
+
+source /home1/datahome/lvinour/softs/anaconda2/etc/profile.d/conda.sh 
+conda activate env_python
+
+which python
+python /home/datawork-cersat-public/project/shoc/scripts/model_analysis/harmonize_outputs_size.py >& harmo_out.log
+exit 0
+

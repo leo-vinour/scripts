@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -q omp
+#PBS -l mem=50g
+#PBS -l walltime=17:00:00
+
+cd $PBS_O_WORKDIR
+source /usr/share/Modules/3.2.10/init/bash
+module load nco
+source /home1/datahome/lvinour/softs/anaconda2/etc/profile.d/conda.sh 
+conda activate env_python
+which python
+python /home/datawork-cersat-public/project/shoc/scripts/model_analysis/generate_files_time_evol.py >& time_evol.log
+exit 0
+

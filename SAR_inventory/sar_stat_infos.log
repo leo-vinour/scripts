@@ -1,0 +1,2013 @@
+SURIGAE; 2021-04-24 09:09:25; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210424/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:129: RuntimeWarning: invalid value encountered in divide
+  trspd = ((trspd/np.gradient([i.total_seconds() for i in (time_obj-time_obj[0])]))).tolist()
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+0 : atcf
+SURIGAE; 2021-04-23 09:18:48; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210423/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+1 : atcf
+SURIGAE; 2021-04-22 21:35:24; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210422/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+2 : atcf
+SURIGAE; 2021-04-21 09:33:52; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210421/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+3 : atcf
+SURIGAE; 2021-04-20 09:41:17; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210420/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+4 : atcf
+SURIGAE; 2021-04-19 09:49:35; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210419/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+5 : atcf
+SURIGAE; 2021-04-18 21:22:23; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210418/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+6 : atcf
+SURIGAE; 2021-04-17 21:30:16; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210417/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+7 : atcf
+SURIGAE; 2021-04-17 09:14:24; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210417/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+8 : atcf
+SURIGAE; 2021-04-16 20:49:23; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210416/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/SURIGAE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+9 : atcf
+HABANA; 2021-03-14 13:44:29; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/HABANA/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210314/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/HABANA/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+10 : atcf
+HABANA; 2021-03-10 13:30:58; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/HABANA/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210310/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/HABANA/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+11 : atcf
+IMAN; 2021-03-07 14:44:20; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/IMAN/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210307/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/IMAN/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+12 : atcf
+NIRAN; 2021-03-06 07:27:58; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/NIRAN/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210306/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/NIRAN/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+13 : atcf
+NIRAN; 2021-03-05 18:30:14; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/NIRAN/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210305/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/NIRAN/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+14 : atcf
+GUAMBE; 2021-02-21 02:53:26; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/GUAMBE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210221/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/GUAMBE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+15 : atcf
+GUAMBE; 2021-02-20 03:01:22; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/GUAMBE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20210220/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/GUAMBE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2021/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+16 : atcf
+17 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+18 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+19 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+20 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+21 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+22 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+23 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+24 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+25 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+26 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+27 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+28 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+29 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+30 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+31 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+32 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+33 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+34 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+35 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+36 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+37 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+38 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+39 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+40 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+41 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+42 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+43 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+44 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+45 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+46 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+47 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+48 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+49 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+50 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+51 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+52 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+53 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+54 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+55 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+56 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+57 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+58 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+59 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+60 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+61 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+62 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+63 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+64 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+65 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+66 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+67 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+68 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+69 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+GENIEVE; 2020-08-20 13:13:30; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/GENIEVE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20200820/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/GENIEVE/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2020/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+70 : atcf
+71 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+72 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+73 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+74 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+75 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+76 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+77 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+78 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+79 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+80 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+81 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+82 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+83 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+84 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+85 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+86 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+87 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+88 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+89 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+90 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+91 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+92 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+93 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+94 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+95 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+96 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+97 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+98 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+99 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+100 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+101 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+102 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+103 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+104 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+105 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+106 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+107 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+108 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+109 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+110 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+111 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+112 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+113 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+114 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+[-- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --]
+115 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+116 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+117 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+118 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+119 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+120 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+121 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+122 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+123 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+124 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+125 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+126 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+127 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+128 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+129 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+130 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+131 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+132 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+133 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+134 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+135 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+136 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+137 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+138 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+139 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+140 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+141 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+142 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+143 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+144 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+145 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+146 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+147 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+148 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+149 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+150 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+151 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+152 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+153 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+154 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+155 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+156 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+157 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+158 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+159 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+160 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+161 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+162 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+163 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+164 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+165 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+166 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+167 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+168 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+169 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+170 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+171 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+172 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+173 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+174 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+175 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+176 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+177 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+178 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+179 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+180 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+181 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+182 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+183 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+184 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+185 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+186 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+187 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+188 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+189 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+190 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+191 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+PABUK; 2019-01-04 23:09:55; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/PABUK/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20190104/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.
+bash -c 'comm -12 <(awk "/PABUK/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort) <(awk "/2019/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+: Broken pipe
+sort: write error
+no best track found
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+192 : atcf
+193 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+194 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+195 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+196 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+197 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+198 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+199 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+200 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+201 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+202 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+203 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+204 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+205 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+206 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+207 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+208 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+209 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+210 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+211 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+212 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+213 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+214 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+215 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+216 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+217 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+218 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+219 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+220 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+221 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+222 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+223 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+224 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+225 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+226 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+227 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+228 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+230 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+231 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+232 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+233 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+234 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+235 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+236 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+237 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+238 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+239 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+240 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+241 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+242 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+243 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+244 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+245 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+246 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+247 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+248 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+249 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+250 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+251 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+252 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+253 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+254 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+255 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+256 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+257 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+258 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+259 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+260 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+261 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+262 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+263 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+264 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+265 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+266 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+267 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+268 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+269 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+270 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+271 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+272 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+273 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+274 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+275 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+276 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+277 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+278 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+279 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+280 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+281 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+282 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+283 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+284 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+285 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+[-- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --]
+interp. R343
+286 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+287 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+288 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+289 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+290 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+291 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+292 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+293 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+294 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+295 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+296 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+297 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+298 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+299 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+300 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+301 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+302 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+303 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+304 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+305 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+306 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+307 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+308 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+309 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+310 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+311 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+312 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+313 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+314 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+315 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+316 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+317 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+318 : ibtracs
+extracting IBTrACs for usa center
+interp. R340
+interp. R341
+interp. R342
+interp. R343
+AVA; 2018-01-07 02:11:26; /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/
+bash -c 'comm -12 <(awk "/AVA/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)<(awk "/20180107/{print FILENAME;nextfile}" /home/datawork-cersat-public/archive/provider/noaa/mirrors/ftp.emc.ncep.noaa.gov/wd20vxt/hwrf-init/decks/*.dat |sort)'
+comm: missing operand after ‘/dev/fd/63/dev/fd/62’
+Try 'comm --help' for more information.

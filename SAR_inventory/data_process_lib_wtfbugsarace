@@ -1,0 +1,209 @@
+
+        hull = ConvexHull(np.transpose([lon_pol[windspd_pol.mask==False].ravel(),lat_pol[windspd_pol.mask==False].ravel()]))
+        poly = shp.Polygon(hull.points[hull.vertices])
+        dist_eye_vertices = []
+        for ii in range(0,len(poly.exterior.xy[0])-1):
+            dist_eye_vertices.append(dist_pnt_line(lon_eye,lat_eye,(poly.exterior.xy[0][ii],poly.exterior.xy[1][ii]),(poly.exterior.xy[0][ii+1],poly.exterior.xy[1][ii+1])))
+        
+        dist_eye_border = np.min(dist_eye_vertices)
+        windspd_pol = windspd_pol[radius<dist_eye_border]
+        lon_pol = lon_pol[radius<dist_eye_border]
+        lat_pol = lat_pol[radius<dist_eye_border]
+        radius = radius[radius<dist_eye_border]
+        xx,yy = poly.exterior.xy
+        windspd_pol_cmpnts = []
+        means_by_radii = []
+        windspd_pol_smth_nonan = []
+        powers_rad = []
+        angles_rad = []
+        i_rmaxwnd = np.where(windspd_pol==np.max(windspd_pol))[0][0]
+        plt.pcolormesh(lon_pol,lat_pol,windspd_pol)
+        for r in range(0,len(radius)):
+            windspd_r = windspd_pol[r].data
+            windspd_r[windspd_pol[r].mask==True]=np.nan
+            mean_r = np.nanmean(windspd_r)
+            
+            windspd_r = interp_nan(windspd_r)
+            windspd_r_flt = windspd_r
+            windspd_r_norm_flt = windspd_r - mean_r
+            
+            windspd_pol_smth_nonan.append(windspd_r_flt)
+            freq = scp.fftpack.fftfreq(windspd_r_flt.size, d=(azim[1]-azim[0])/len(azim))
+            ii = freq >= 0
+            freq = freq[ii]
+            fft = np.fft.fft(windspd_r_flt)
+            fft_nomean = np.fft.fft(windspd_r_norm_flt)
+            powers_rad.append(np.abs(fft_nomean[0:len(fft_nomean)/2+1])**2./len(fft_nomean[0:len(fft_nomean)/2+1])**2)
+            angles_rad.append(np.angle(fft[0:len(fft)/2+1],deg=True))
+            windspd_r_components = np.array([fft[j]*np.exp(2*np.pi*1j*j*np.arange(len(fft))/len(windspd_r_flt))/len(windspd_r_flt) for j in range(0,len(fft))])
+            windspd_pol_cmpnts.append(windspd_r_components.transpose())
+            means_by_radii.append(mean_r)
+        
+        powers_rad = np.ma.array(powers_rad)
+        powers_rad.mask = powers_rad*0
+        powers_rad_maskedin = powers_rad.copy()
+        powers_rad_maskedin.mask[radius<radius[i_rmaxwnd]] = 1
+        angles_rad = np.array(angles_rad)
+        windspd_pol_cmpnts = np.transpose(np.array(windspd_pol_cmpnts),(2,0,1))
+        windspd_pol_cmpnts_msk = []
+        windspd_pol_cmpnts_msk_sclrads = []
+        plt.pcolormesh(lon_pol,lat_pol,windspd_pol)
+        for ii in range(0,len(windspd_pol_cmpnts)):
+            windspd_pol_cmpnts_ii = np.ma.array(windspd_pol_cmpnts[ii].copy())
+            windspd_pol_cmpnts_ii.mask = windspd_pol.mask
+            windspd_pol_cmpnts_msk.append(np.real(windspd_pol_cmpnts_ii))
+            windspd_pol_cmpnts_msk_sclrads.append([skprepro.minmax_scale(np.real(windspd_pol_cmpnts_ii)[jj],feature_range=(-1,1)) for jj in range(0,len(windspd_pol_cmpnts_ii))])
+        
+        windspd_pol_cmpnts_msk = np.ma.array(windspd_pol_cmpnts_msk)
+        mpl.rc('xtick', labelsize=10)
+        mpl.rc('ytick', labelsize=10)
+        RAD = haversine(lon_eye,lat_eye,lon_pol,lat_pol)
+        AZ = np.tile(azim,(len(radius),1))
+        rimw = RAD[int(np.mean(np.argmax(windspd_pol_cmpnts_msk[0],axis=0)))]
+        x_ct = RAD/rimw*np.cos(AZ*np.pi/180)
+        y_ct = RAD/rimw*np.sin(AZ*np.pi/180)
+        
+        windmax_r = np.max(windspd_pol[:,np.abs(azim-(dir_trck*180/np.pi-90)).argmin()])
+        windmax_l = np.max(windspd_pol[:,np.abs(azim-(dir_trck*180/np.pi+90)).argmin()])
+        diff_windmax_rl = windmax_r-windmax_l
+        plt.pcolormesh(lon_pol,lat_pol,windspd_pol)
+        plt.pcolormesh(x_ct,y_ct,windspd_pol)
+        rimw
+        plt.pcolormesh(lon_pol,lat_pol,windspd_pol)
+        plt.pcolormesh(lon_pol,lat_pol,windspd_pol_cmpnts_msk[0])
+        rimw = RAD[int(np.mean(np.argmax(windspd_pol_cmpnts_msk[0,1::],axis=0)))]
+        rimw
+        RAD = haversine(lon_eye,lat_eye,lon_pol,lat_pol)
+        AZ = np.tile(azim,(len(radius),1))
+        rimw = RAD[int(np.mean(np.argmax(windspd_pol_cmpnts_msk[0,1::],axis=0)))]
+        x_ct = RAD/rimw*np.cos(AZ*np.pi/180)
+        y_ct = RAD/rimw*np.sin(AZ*np.pi/180)
+        
+        windmax_r = np.max(windspd_pol[:,np.abs(azim-(dir_trck*180/np.pi-90)).argmin()])
+        windmax_l = np.max(windspd_pol[:,np.abs(azim-(dir_trck*180/np.pi+90)).argmin()])
+        diff_windmax_rl = windmax_r-windmax_l
+        lim_rad = 4
+        if len(np.where((x_ct > lim_rad) & (y_ct > lim_rad))[0])>0:
+            r_ext,a_ext = np.where(np.sqrt(x_ct**2+y_ct**2)>lim_rad)
+            windspd_pol.mask[r_ext,a_ext]=True
+            windspd_pol_cmpnts_msk.mask[:,r_ext,a_ext]=True
+        
+        fig, ax = plt.subplots(figsize=(20,10),sharex=True,sharey=True)
+        plt.axis('off')
+        gs = mpl.gridspec.GridSpec(nrows=2, ncols=4)
+        ax0 = fig.add_subplot(gs[0:1,0:1])
+        ax0.set_title('Original Wind Field')
+        wndfield = ax0.contourf(x_ct,y_ct,windspd_pol,int(np.floor((np.max(windspd_pol)-np.min(windspd_pol)))),cmap=cm_cyc,zorder=1)
+        ax0.contour(x_ct,y_ct,windspd_pol,10,colors='dimgrey',linewidths=0.2,zorder=2)
+        ax0.arrow(0,0,2*np.cos(dir_trck),2*np.sin(dir_trck),head_width=0.4,head_length=1.,facecolor='k')
+        circle = mpl.patches.Circle((0,0),1,ls='--',lw=2,color='k',fill=False)
+        ax0.add_patch(circle)
+        for i in range(1,lim_rad):
+            circle = mpl.patches.Circle((0,0),i+1,ls='--',lw=1,color='k',fill=False)
+            ax0.add_patch(circle)
+        
+        ax0.set_xlabel('Radius/RMW')
+        ax0.set_ylabel('Radius/RMW')
+        plt.axis('equal')
+        divider = make_axes_locatable(ax0)
+        cax = divider.append_axes("right", size = "2%", pad=0.1)
+        ticks_cbar = np.linspace(np.min(windspd_pol),np.max(windspd_pol),5)
+        cbar = mpl.colorbar.Colorbar(cax,wndfield,ticks=ticks_cbar)
+        #cbar.set_ticklabels(['%.2f' %(ii) for ii in windvals])
+        cbar.ax.set_ylabel('Wind Speed (m/s)')
+        ax0.set_xlim(left=-lim_rad,right=lim_rad)
+        ax0.set_ylim(bottom=-lim_rad,top=lim_rad)
+        
+        inds_plots = [1,2,3,4,5,6,7]
+        for ii in [0,1,2,3,4,5,6]:
+            ax = fig.add_subplot(gs[inds_plots[ii]])
+            ax.set_title('Wave Number '+'%1d' %(ii))
+            pcol = ax.pcolormesh(x_ct,y_ct,windspd_pol_cmpnts_msk[ii],cmap=cm_cyc,zorder=0)
+            ax.contour(x_ct,y_ct,windspd_pol_cmpnts_msk[ii],10,colors='k',linewidths=0.2,zorder=2)
+            if ii>0:
+                ax.contour(x_ct,y_ct,windspd_pol_cmpnts_msk_sclrads[ii],levels=[0.],colors='k',linewidths=1,zorder=3)
+            ax.annotate('Mean percentage of \nexplained variance \nfor r>RMW : '+'%.2f' \
+                        %(np.ma.mean([powers_rad_maskedin[jj,ii]/np.ma.sum(powers_rad_maskedin[jj])*100 for jj in range(0,len(powers_rad_maskedin))])),xy=(0.96, 0.96), \
+                        xycoords='axes fraction',ha='right',va='top',bbox=dict(fc='white',alpha=0.8))
+            ax.arrow(0,0,2*np.cos(dir_trck),2*np.sin(dir_trck),head_width=0.4,head_length=1.,facecolor='k')
+            circle = mpl.patches.Circle((0,0),1,ls='--',lw=2,color='k',fill=False)
+            ax.add_patch(circle)
+            for i in range(1,lim_rad):
+                circle = mpl.patches.Circle((0,0),i+1,ls='--',lw=1,color='k',fill=False)
+                ax.add_patch(circle)
+            ax.set_xlabel('Radius/RMW')
+            ax.set_ylabel('Radius/RMW')
+            plt.axis('equal')
+            divider = make_axes_locatable(ax)
+            cax = divider.append_axes("right", size = "2%", pad=0.1)
+            ticks_cbar = np.linspace(np.min(windspd_pol_cmpnts_msk[ii]),np.max(windspd_pol_cmpnts_msk[ii]),5)
+            cbar = mpl.colorbar.Colorbar(cax, pcol, ticks = ticks_cbar)
+            #cbar.set_ticklabels(['%.2f' %(ii) for ii in windvals])
+            cbar.ax.set_ylabel('Amplitude (m/s)')
+            ax.set_xlim(left=-lim_rad,right=lim_rad)
+            ax.set_ylim(bottom=-lim_rad,top=lim_rad)
+                    
+            plt.tight_layout()
+            plt.savefig(outpath+'plots/'+ncfl.split('/')[-1]+'/2D_field_decomp_wn_percent_'+safe+'.png')
+            plt.close(fig)
+            fig,ax = plt.subplots(figsize=(10,4))
+            nb_cmp = 6
+            for ii in range(0,nb_cmp):
+                #ax = fig.add_subplot(gs[ii])                
+                ax.plot(radius/radius[i_rmaxwnd],harmonize_orientation(angles_rad[:,ii+1],mode='previous'),lw = 3,c='k')#,alpha=1/float(ii+1),zorder=nb_cmp-i)
+                ax.plot(radius/radius[i_rmaxwnd],harmonize_orientation(angles_rad[:,ii+1],mode='previous'),lw = 2.25, label = 'WN '+str(ii+1))#,alpha=1/float(ii+1),zorder=nb_cmp-i)
+#                ax.plot(radius/radius[i_rmaxwnd],harmonize_orientation(angles_rad[:,ii+1],mode='previous'),lw = 1.,c='w',ls='--')
+            ax.set_xlim(right=lim_rad)
+            ax.set_title('Phase radial evolution for WNs 1-5')
+            ax.set_xlabel('R/RMW')
+            ax.set_ylabel('Phase (degrees)')
+            plt.legend()
+            plt.grid(True)
+            plt.tight_layout()
+            plt.savefig(outpath+'plots/'+ncfl.split('/')[-1]+'/2D_field_decomp_wn_angle_'+safe+'.png')
+            plt.close(fig)
+            
+            fig,ax = plt.subplots(figsize=(10,4))
+            for ii in range(0,nb_cmp):
+                #ax = fig.add_subplot(gs[ii])                
+                ax.plot(radius/radius[i_rmaxwnd],powers_rad[:,ii+1],lw = 3,c='k')
+                ax.plot(radius/radius[i_rmaxwnd],powers_rad[:,ii+1],lw = 2.25, label = 'WN '+str(ii+1))
+#                ax.plot(radius/radius[i_rmaxwnd],harmonize_orientation(angles_rad[:,ii+1],mode='previous'),lw = 1.,c='w',ls='--')
+            ax.set_xlim(right=lim_rad)
+            ax.set_title('Energy radial evolution for WNs 1-5')
+            ax.set_xlabel('R/RMW')
+            ax.set_ylabel('Energy ((m/s)^2)')
+            plt.legend()
+            plt.grid(True)
+            plt.tight_layout()
+            plt.savefig(outpath+'plots/'+ncfl.split('/')[-1]+'/2D_field_decomp_wn_energy_'+safe+'.png')
+            plt.close(fig)
+        
+        if os.path.isfile(outpath+'data/'+safe+'/2D_asym_fields_'+safe+'.nc'):
+            os.system('rm '+outpath+'data/'+safe+'/2D_asym_fields_'+safe+'.nc')
+        dataset = nc4.Dataset(outpath+'data/'+safe+'/2D_asym_fields_'+safe+'.nc','w',format='NETCDF4')
+        dataset.createDimension('rad',np.shape(radius)[0])
+        dataset.createDimension('az',np.shape(azim)[0])
+        dataset.createDimension('freq_comp',np.shape(windspd_pol_cmpnts)[2])
+        dataset.createDimension('freq_real',np.shape(powers_rad)[1])
+        dataset.createDimension('val',1)
+        
+        radius_nc = dataset.createVariable('radius',np.float32,('rad'))
+        azim_nc = dataset.createVariable('azimuth',np.float32,('az'))
+        lon_pol_nc = dataset.createVariable('lon_pol',np.float32,('rad','az'))
+        lat_pol_nc = dataset.createVariable('lat_pol',np.float32,('rad','az'))
+        windspd_pol_nc = dataset.createVariable('windspd_pol',np.float32,('rad','az'))
+        windspd_pol_cmpnts_nc = dataset.createVariable('windspd_pol_cmpnts',np.float32,('freq_comp','rad','az'))
+        powers_rad_nc = dataset.createVariable('powers_rad',np.float32,('rad','freq_real'))
+        angles_rad_nc = dataset.createVariable('angles_rad',np.float32,('rad','freq_real'))
+        diff_maxwind_rl_nc = dataset.createVariable('diff_maxwind_dirtrck',np.float32,('val'))
+        radius_nc[:] = radius
+        azim_nc[:] = azim
+        lon_pol_nc[:] = lon_pol
+        lat_pol_nc[:] = lat_pol
+        windspd_pol_nc[:] = windspd_pol
+        windspd_pol_cmpnts_nc[:] = windspd_pol_cmpnts_msk
+        powers_rad_nc[:] = powers_rad
+        angles_rad_nc[:] = angles_rad
+        diff_maxwind_rl_nc[:] = diff_windmax_rl
+        dataset.close()

@@ -1,0 +1,15 @@
+#!/bin/bash
+#PBS -q omp
+#PBS -l mem=5g
+#PBS -l walltime=10:00:00
+
+cd $PBS_O_WORKDIR
+
+. /appli/anaconda/latest/etc/profile.d/conda.sh
+
+conda activate hwrf
+
+which python
+python /home/datawork-cersat-public/project/shoc/scripts/OROWSHI/grib2netcdf_4.py >& log_gribnetcdf_4.txt
+exit 0
+

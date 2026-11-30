@@ -1,0 +1,58 @@
+IMPORT OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/CEBILE/outputs_frc_wrf/wrfout_d03_concat_CEBILE_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/FANI/outputs_frc_wrf/wrfout_d03_concat_FANI_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/IRMA/outputs_frc_wrf/wrfout_d03_concat_IRMA_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/JOANINHA/outputs_frc_wrf/wrfout_d03_concat_JOANINHA_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/LANE/outputs_frc_wrf_test_2_moving_nests_more_procs/wrfout_d03_concat_LANE_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/MANGKHUT/outputs_frc_wrf/wrfout_d03_concat_MANGKHUT_all.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TRAMI/outputs_frc_wrf/wrfout_d03_concat_TRAMI_all.nc
+1/1205
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/CEBILE/outputs_frc_wrf/wrfout_d03_concat_CEBILE_all.nc
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:584: RuntimeWarning: invalid value encountered in greater_equal
+  i_hwind,j_hwind = np.ma.where((var_no_outl >= np.nanquantile(var_no_outl[haversine(lon,lat,lon_eye_bt,lat_eye_bt)<=dist_search_1],0.9)) & \
+Re-centering eye...
+3.8525192044219194
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:898: RuntimeWarning: invalid value encountered in less_equal
+  if np.size(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=1.))>1:
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:899: RuntimeWarning: invalid value encountered in less_equal
+  if not (windspd_azim_interp.mask[np.where(r_vect_refine==np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=1.))]))][0]):
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:900: RuntimeWarning: invalid value encountered in less_equal
+  val_rad = np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=1.))])
+Converting to polar coordinates...
+Computing RMW ...
+Searching for secondary eyewall...
+Extracting azimuthal shape and properties...
+(313, 361) 83.7225400152, -13.5109664821 - -1.3881289
+18.096322131400207
+
+361, 0.3936131204373479
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:1770: UserWarning: Warning: converting a masked element to nan.
+  locs_shp = np.array([lons_shp,lats_shp])
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/basic_functions.py:195: RuntimeWarning: invalid value encountered in greater
+  mask = s > m
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: Invalid value encountered in median
+  r = func(a, **kwargs)
+/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py:1882: UserWarning: Warning: converting a masked element to nan.
+  locs_rmw = np.array([lons_rmw,lats_rmw])
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/pyproj/__init__.py:661: UserWarning: Warning: converting a masked element to nan.
+  inx = array('d',x)
+/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/numpy/core/numeric.py:591: UserWarning: Warning: converting a masked element to nan.
+  return array(a, dtype, copy=False, order=order, subok=True)
+Evaluating asymmetry...
+Computing eye properties...
+Computing radial mean profile...
+Extracting asymmetric 2D fields...
+Traceback (most recent call last):
+  File "/home/datawork-cersat-public/project/shoc/scripts/model_analysis/extract_wrf_stat_infos.py", line 106, in <module>
+    extract_model_step_info(model_files,time_steps,cycnames,basins,outpath_gen,process_name,redos,do_steps,ii_beg=ii_beg,ii_end='end')
+  File "/home/datawork-cersat-public/project/shoc/scripts/model_analysis/extract_model_info.py", line 148, in extract_model_step_info
+    outdir_name,redo=redos[6],plot=False)
+  File "/home/datawork-cersat-public/project/shoc/scripts/scripts_python/data_process_lib.py", line 2512, in extract_waveN_fields
+    windspd_pol_cmpnts_nomsk_sclrads.append([skprepro.minmax_scale(np.real(windspd_pol_cmpnts_ii)[jj],feature_range=(-1,1)) for jj in range(0,len(windspd_pol_cmpnts_ii))])
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/sklearn/preprocessing/data.py", line 478, in minmax_scale
+    dtype=FLOAT_DTYPES, force_all_finite='allow-nan')
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/sklearn/utils/validation.py", line 575, in check_array
+    shape_repr = _shape_repr(array.shape)
+  File "/home1/datahome/lvinour/softs/anaconda2/envs/env_python/lib/python2.7/site-packages/sklearn/utils/validation.py", line 180, in _shape_repr
+    joined = ", ".join("%d" % e for e in shape)
+KeyboardInterrupt

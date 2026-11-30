@@ -1,0 +1,421 @@
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:328: RuntimeWarning: invalid value encountered in sqrt
+  U = np.sqrt(U10**2+V10**2)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:394: RuntimeWarning: invalid value encountered in greater_equal
+  i_hwind,j_hwind = np.ma.where((var_no_outl >= np.nanquantile(var_no_outl[haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1],0.9)) & \
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_plot.py:108: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,windspd_pol_cmpnts_nomsk[ii],cmap=cm_cyc,zorder=0)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_plot.py:113: RuntimeWarning: invalid value encountered in float_scalars
+  %(np.ma.mean([powers_rad[jj,ii]/np.ma.sum(powers_rad[jj])*100 for jj in range(0,len(powers_rad))])),xy=(0.96, 0.96), \
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py:2787: UserWarning: Warning: converting a masked element to nan.
+  _data = np.array(data, dtype=dtype, copy=copy,
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:240: RuntimeWarning: invalid value encountered in less
+  windspd_azim_interp.mask[np.gradient(windspd_azim_interp)<0.] = True
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:242: RuntimeWarning: invalid value encountered in less_equal
+  if np.size(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))>1:
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:243: RuntimeWarning: invalid value encountered in less_equal
+  if not (windspd_azim_interp.mask[np.where(r_vect_refine==np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))]))][0]):
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:244: RuntimeWarning: invalid value encountered in less_equal
+  val_rad = np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))])
+inflow_from_bessel-wrf-loop.py:150: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,
+inflow_from_bessel-wrf-loop.py:157: RuntimeWarning: invalid value encountered in float_scalars
+  %(np.ma.mean([powers_rad[jj,wns].sum()/np.ma.sum(powers_rad[jj])*100 for jj in range(0,len(powers_rad))])),\
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py:2787: UserWarning: Warning: converting a masked element to nan.
+  _data = np.array(data, dtype=dtype, copy=copy,
+inflow_from_bessel-wrf-loop.py:182: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:212: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:217: RuntimeWarning: invalid value encountered in float_scalars
+  '%.2f' %(np.ma.mean([powers_rad[jj,wns].sum()/np.ma.sum(powers_rad[jj])*100 for jj in range(0,len(powers_rad))])),
+inflow_from_bessel-wrf-loop.py:241: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:244: UserWarning: No contour levels were found within the data range.
+  ax.contour(AZ,RAD,var_plt,levels=[0.],colors='k',linewidths=0.2,zorder=3)
+inflow_from_bessel-wrf-loop.py:307: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  ax.pcolormesh(AZ,RAD,var_binary,cmap='Greys')
+inflow_from_bessel-wrf-loop.py:324: RuntimeWarning: invalid value encountered in multiply
+  clmps_sparse = np.empty(np.shape(windspd_pol))*np.nan
+inflow_from_bessel-wrf-loop.py:331: RuntimeWarning: divide by zero encountered in true_divide
+  dirs = np.arctan(np.gradient(smth_sig_expvar_pct(rs_d,per_bool=False,expvar_frac=frac_smth))\
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in greater
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in less
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in greater
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in less
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:354: RuntimeWarning: invalid value encountered in less
+  dirs_for_uv[dirs_for_uv<0]+=np.pi
+inflow_from_bessel-wrf-loop.py:364: RuntimeWarning: invalid value encountered in greater
+  u_theta[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:365: RuntimeWarning: invalid value encountered in greater
+  u_r[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:366: RuntimeWarning: invalid value encountered in greater
+  dirs[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:422: RuntimeWarning: Mean of empty slice
+  meandirs = np.nanmean(dirs,axis=1)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+inflow_from_bessel-wrf-loop.py:468: RuntimeWarning: Mean of empty slice
+  dirs_av = np.column_stack([np.nanmean(dirs,axis=1) for k in range(0,len(azim))])
+inflow_from_bessel-wrf-loop.py:482: RuntimeWarning: invalid value encountered in less
+  dirs_crt_norm[dirs_crt_norm<0.] = 0.
+inflow_from_bessel-wrf-loop.py:493: RuntimeWarning: invalid value encountered in less
+  dirs_avc_norm[dirs_avc_norm<20] = 20
+inflow_from_bessel-wrf-loop.py:494: RuntimeWarning: invalid value encountered in greater
+  dirs_avc_norm[dirs_avc_norm>40] = 40
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:328: RuntimeWarning: invalid value encountered in sqrt
+  U = np.sqrt(U10**2+V10**2)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:394: RuntimeWarning: invalid value encountered in greater_equal
+  i_hwind,j_hwind = np.ma.where((var_no_outl >= np.nanquantile(var_no_outl[haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1],0.9)) & \
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:320: RuntimeWarning: Mean of empty slice
+  mean_r = np.nanmean(windspd_r)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_plot.py:108: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,windspd_pol_cmpnts_nomsk[ii],cmap=cm_cyc,zorder=0)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_plot.py:113: RuntimeWarning: invalid value encountered in double_scalars
+  %(np.ma.mean([powers_rad[jj,ii]/np.ma.sum(powers_rad[jj])*100 for jj in range(0,len(powers_rad))])),xy=(0.96, 0.96), \
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py:2787: UserWarning: Warning: converting a masked element to nan.
+  _data = np.array(data, dtype=dtype, copy=copy,
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:240: RuntimeWarning: invalid value encountered in less
+  windspd_azim_interp.mask[np.gradient(windspd_azim_interp)<0.] = True
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:242: RuntimeWarning: invalid value encountered in less_equal
+  if np.size(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))>1:
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:243: RuntimeWarning: invalid value encountered in less_equal
+  if not (windspd_azim_interp.mask[np.where(r_vect_refine==np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))]))][0]):
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:244: RuntimeWarning: invalid value encountered in less_equal
+  val_rad = np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))])
+inflow_from_bessel-wrf-loop.py:150: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,
+inflow_from_bessel-wrf-loop.py:157: RuntimeWarning: invalid value encountered in double_scalars
+  %(np.ma.mean([powers_rad[jj,wns].sum()/np.ma.sum(powers_rad[jj])*100 for jj in range(0,len(powers_rad))])),\
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py:2787: UserWarning: Warning: converting a masked element to nan.
+  _data = np.array(data, dtype=dtype, copy=copy,
+inflow_from_bessel-wrf-loop.py:182: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:212: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:217: RuntimeWarning: invalid value encountered in double_scalars
+  '%.2f' %(np.ma.mean([powers_rad[jj,wns].sum()/np.ma.sum(powers_rad[jj])*100 for jj in range(0,len(powers_rad))])),
+inflow_from_bessel-wrf-loop.py:241: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:244: UserWarning: No contour levels were found within the data range.
+  ax.contour(AZ,RAD,var_plt,levels=[0.],colors='k',linewidths=0.2,zorder=3)
+inflow_from_bessel-wrf-loop.py:307: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  ax.pcolormesh(AZ,RAD,var_binary,cmap='Greys')
+inflow_from_bessel-wrf-loop.py:331: RuntimeWarning: divide by zero encountered in true_divide
+  dirs = np.arctan(np.gradient(smth_sig_expvar_pct(rs_d,per_bool=False,expvar_frac=frac_smth))\
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in greater
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in less
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in greater
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in less
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:354: RuntimeWarning: invalid value encountered in less
+  dirs_for_uv[dirs_for_uv<0]+=np.pi
+inflow_from_bessel-wrf-loop.py:364: RuntimeWarning: invalid value encountered in greater
+  u_theta[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:365: RuntimeWarning: invalid value encountered in greater
+  u_r[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:366: RuntimeWarning: invalid value encountered in greater
+  dirs[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:422: RuntimeWarning: Mean of empty slice
+  meandirs = np.nanmean(dirs,axis=1)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+inflow_from_bessel-wrf-loop.py:468: RuntimeWarning: Mean of empty slice
+  dirs_av = np.column_stack([np.nanmean(dirs,axis=1) for k in range(0,len(azim))])
+inflow_from_bessel-wrf-loop.py:482: RuntimeWarning: invalid value encountered in less
+  dirs_crt_norm[dirs_crt_norm<0.] = 0.
+inflow_from_bessel-wrf-loop.py:493: RuntimeWarning: invalid value encountered in less
+  dirs_avc_norm[dirs_avc_norm<20] = 20
+inflow_from_bessel-wrf-loop.py:494: RuntimeWarning: invalid value encountered in greater
+  dirs_avc_norm[dirs_avc_norm>40] = 40
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:328: RuntimeWarning: invalid value encountered in sqrt
+  U = np.sqrt(U10**2+V10**2)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:394: RuntimeWarning: invalid value encountered in greater_equal
+  i_hwind,j_hwind = np.ma.where((var_no_outl >= np.nanquantile(var_no_outl[haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1],0.9)) & \
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:320: RuntimeWarning: Mean of empty slice
+  mean_r = np.nanmean(windspd_r)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_plot.py:108: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,windspd_pol_cmpnts_nomsk[ii],cmap=cm_cyc,zorder=0)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py:2787: UserWarning: Warning: converting a masked element to nan.
+  _data = np.array(data, dtype=dtype, copy=copy,
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:240: RuntimeWarning: invalid value encountered in less
+  windspd_azim_interp.mask[np.gradient(windspd_azim_interp)<0.] = True
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:242: RuntimeWarning: invalid value encountered in less_equal
+  if np.size(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))>1:
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:243: RuntimeWarning: invalid value encountered in less_equal
+  if not (windspd_azim_interp.mask[np.where(r_vect_refine==np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))]))][0]):
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:244: RuntimeWarning: invalid value encountered in less_equal
+  val_rad = np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))])
+inflow_from_bessel-wrf-loop.py:150: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py:2787: UserWarning: Warning: converting a masked element to nan.
+  _data = np.array(data, dtype=dtype, copy=copy,
+inflow_from_bessel-wrf-loop.py:182: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:212: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:241: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:244: UserWarning: No contour levels were found within the data range.
+  ax.contour(AZ,RAD,var_plt,levels=[0.],colors='k',linewidths=0.2,zorder=3)
+inflow_from_bessel-wrf-loop.py:307: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  ax.pcolormesh(AZ,RAD,var_binary,cmap='Greys')
+inflow_from_bessel-wrf-loop.py:331: RuntimeWarning: divide by zero encountered in true_divide
+  dirs = np.arctan(np.gradient(smth_sig_expvar_pct(rs_d,per_bool=False,expvar_frac=frac_smth))\
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in greater
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in less
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in greater
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in less
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:354: RuntimeWarning: invalid value encountered in less
+  dirs_for_uv[dirs_for_uv<0]+=np.pi
+inflow_from_bessel-wrf-loop.py:364: RuntimeWarning: invalid value encountered in greater
+  u_theta[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:365: RuntimeWarning: invalid value encountered in greater
+  u_r[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:366: RuntimeWarning: invalid value encountered in greater
+  dirs[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:422: RuntimeWarning: Mean of empty slice
+  meandirs = np.nanmean(dirs,axis=1)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+inflow_from_bessel-wrf-loop.py:468: RuntimeWarning: Mean of empty slice
+  dirs_av = np.column_stack([np.nanmean(dirs,axis=1) for k in range(0,len(azim))])
+inflow_from_bessel-wrf-loop.py:482: RuntimeWarning: invalid value encountered in less
+  dirs_crt_norm[dirs_crt_norm<0.] = 0.
+inflow_from_bessel-wrf-loop.py:493: RuntimeWarning: invalid value encountered in less
+  dirs_avc_norm[dirs_avc_norm<20] = 20
+inflow_from_bessel-wrf-loop.py:494: RuntimeWarning: invalid value encountered in greater
+  dirs_avc_norm[dirs_avc_norm>40] = 40
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:328: RuntimeWarning: invalid value encountered in sqrt
+  U = np.sqrt(U10**2+V10**2)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:394: RuntimeWarning: invalid value encountered in greater_equal
+  i_hwind,j_hwind = np.ma.where((var_no_outl >= np.nanquantile(var_no_outl[haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1],0.9)) & \
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:320: RuntimeWarning: Mean of empty slice
+  mean_r = np.nanmean(windspd_r)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_plot.py:108: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,windspd_pol_cmpnts_nomsk[ii],cmap=cm_cyc,zorder=0)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py:2787: UserWarning: Warning: converting a masked element to nan.
+  _data = np.array(data, dtype=dtype, copy=copy,
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:240: RuntimeWarning: invalid value encountered in less
+  windspd_azim_interp.mask[np.gradient(windspd_azim_interp)<0.] = True
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:242: RuntimeWarning: invalid value encountered in less_equal
+  if np.size(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))>1:
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:243: RuntimeWarning: invalid value encountered in less_equal
+  if not (windspd_azim_interp.mask[np.where(r_vect_refine==np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))]))][0]):
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:244: RuntimeWarning: invalid value encountered in less_equal
+  val_rad = np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))])
+inflow_from_bessel-wrf-loop.py:150: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py:2787: UserWarning: Warning: converting a masked element to nan.
+  _data = np.array(data, dtype=dtype, copy=copy,
+inflow_from_bessel-wrf-loop.py:182: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:212: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:241: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:244: UserWarning: No contour levels were found within the data range.
+  ax.contour(AZ,RAD,var_plt,levels=[0.],colors='k',linewidths=0.2,zorder=3)
+inflow_from_bessel-wrf-loop.py:307: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  ax.pcolormesh(AZ,RAD,var_binary,cmap='Greys')
+inflow_from_bessel-wrf-loop.py:331: RuntimeWarning: divide by zero encountered in true_divide
+  dirs = np.arctan(np.gradient(smth_sig_expvar_pct(rs_d,per_bool=False,expvar_frac=frac_smth))\
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in greater
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in less
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in greater
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in less
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:354: RuntimeWarning: invalid value encountered in less
+  dirs_for_uv[dirs_for_uv<0]+=np.pi
+inflow_from_bessel-wrf-loop.py:364: RuntimeWarning: invalid value encountered in greater
+  u_theta[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:365: RuntimeWarning: invalid value encountered in greater
+  u_r[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:366: RuntimeWarning: invalid value encountered in greater
+  dirs[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:422: RuntimeWarning: Mean of empty slice
+  meandirs = np.nanmean(dirs,axis=1)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+inflow_from_bessel-wrf-loop.py:468: RuntimeWarning: Mean of empty slice
+  dirs_av = np.column_stack([np.nanmean(dirs,axis=1) for k in range(0,len(azim))])
+inflow_from_bessel-wrf-loop.py:482: RuntimeWarning: invalid value encountered in less
+  dirs_crt_norm[dirs_crt_norm<0.] = 0.
+inflow_from_bessel-wrf-loop.py:493: RuntimeWarning: invalid value encountered in less
+  dirs_avc_norm[dirs_avc_norm<20] = 20
+inflow_from_bessel-wrf-loop.py:494: RuntimeWarning: invalid value encountered in greater
+  dirs_avc_norm[dirs_avc_norm>40] = 40
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:328: RuntimeWarning: invalid value encountered in sqrt
+  U = np.sqrt(U10**2+V10**2)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:394: RuntimeWarning: invalid value encountered in greater_equal
+  i_hwind,j_hwind = np.ma.where((var_no_outl >= np.nanquantile(var_no_outl[haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1],0.9)) & \
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_plot.py:108: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,windspd_pol_cmpnts_nomsk[ii],cmap=cm_cyc,zorder=0)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_plot.py:113: RuntimeWarning: invalid value encountered in double_scalars
+  %(np.ma.mean([powers_rad[jj,ii]/np.ma.sum(powers_rad[jj])*100 for jj in range(0,len(powers_rad))])),xy=(0.96, 0.96), \
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:240: RuntimeWarning: invalid value encountered in less
+  windspd_azim_interp.mask[np.gradient(windspd_azim_interp)<0.] = True
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:242: RuntimeWarning: invalid value encountered in less_equal
+  if np.size(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))>1:
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:243: RuntimeWarning: invalid value encountered in less_equal
+  if not (windspd_azim_interp.mask[np.where(r_vect_refine==np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))]))][0]):
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:244: RuntimeWarning: invalid value encountered in less_equal
+  val_rad = np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))])
+inflow_from_bessel-wrf-loop.py:150: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,
+inflow_from_bessel-wrf-loop.py:157: RuntimeWarning: invalid value encountered in double_scalars
+  %(np.ma.mean([powers_rad[jj,wns].sum()/np.ma.sum(powers_rad[jj])*100 for jj in range(0,len(powers_rad))])),\
+inflow_from_bessel-wrf-loop.py:182: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:212: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:217: RuntimeWarning: invalid value encountered in double_scalars
+  '%.2f' %(np.ma.mean([powers_rad[jj,wns].sum()/np.ma.sum(powers_rad[jj])*100 for jj in range(0,len(powers_rad))])),
+inflow_from_bessel-wrf-loop.py:241: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:244: UserWarning: No contour levels were found within the data range.
+  ax.contour(AZ,RAD,var_plt,levels=[0.],colors='k',linewidths=0.2,zorder=3)
+inflow_from_bessel-wrf-loop.py:307: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  ax.pcolormesh(AZ,RAD,var_binary,cmap='Greys')
+inflow_from_bessel-wrf-loop.py:331: RuntimeWarning: divide by zero encountered in true_divide
+  dirs = np.arctan(np.gradient(smth_sig_expvar_pct(rs_d,per_bool=False,expvar_frac=frac_smth))\
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in greater
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in less
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in greater
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in less
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:354: RuntimeWarning: invalid value encountered in less
+  dirs_for_uv[dirs_for_uv<0]+=np.pi
+inflow_from_bessel-wrf-loop.py:364: RuntimeWarning: invalid value encountered in greater
+  u_theta[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:365: RuntimeWarning: invalid value encountered in greater
+  u_r[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:366: RuntimeWarning: invalid value encountered in greater
+  dirs[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:422: RuntimeWarning: Mean of empty slice
+  meandirs = np.nanmean(dirs,axis=1)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+inflow_from_bessel-wrf-loop.py:468: RuntimeWarning: Mean of empty slice
+  dirs_av = np.column_stack([np.nanmean(dirs,axis=1) for k in range(0,len(azim))])
+inflow_from_bessel-wrf-loop.py:482: RuntimeWarning: invalid value encountered in less
+  dirs_crt_norm[dirs_crt_norm<0.] = 0.
+inflow_from_bessel-wrf-loop.py:493: RuntimeWarning: invalid value encountered in less
+  dirs_avc_norm[dirs_avc_norm<20] = 20
+inflow_from_bessel-wrf-loop.py:494: RuntimeWarning: invalid value encountered in greater
+  dirs_avc_norm[dirs_avc_norm>40] = 40
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:328: RuntimeWarning: invalid value encountered in sqrt
+  U = np.sqrt(U10**2+V10**2)
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py:394: RuntimeWarning: invalid value encountered in greater_equal
+  i_hwind,j_hwind = np.ma.where((var_no_outl >= np.nanquantile(var_no_outl[haversine(lon,lat,lon_eye_fg,lat_eye_fg)<=dist_search_1],0.9)) & \
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_plot.py:108: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,windspd_pol_cmpnts_nomsk[ii],cmap=cm_cyc,zorder=0)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py:2787: UserWarning: Warning: converting a masked element to nan.
+  _data = np.array(data, dtype=dtype, copy=copy,
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:240: RuntimeWarning: invalid value encountered in less
+  windspd_azim_interp.mask[np.gradient(windspd_azim_interp)<0.] = True
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:242: RuntimeWarning: invalid value encountered in less_equal
+  if np.size(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))>1:
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:243: RuntimeWarning: invalid value encountered in less_equal
+  if not (windspd_azim_interp.mask[np.where(r_vect_refine==np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))]))][0]):
+/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_image_proc.py:244: RuntimeWarning: invalid value encountered in less_equal
+  val_rad = np.min(r_vect_refine[(np.ma.where(np.ma.abs(np.ma.array(windspd_azim_interp-(windval)))<=windspd_pol.std()/10.))])
+inflow_from_bessel-wrf-loop.py:150: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py:2787: UserWarning: Warning: converting a masked element to nan.
+  _data = np.array(data, dtype=dtype, copy=copy,
+inflow_from_bessel-wrf-loop.py:182: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(x_ct,y_ct,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:212: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:241: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  pcol = ax.pcolormesh(AZ,RAD,var_plt,vmin = var_plt.min(),vmax = var_plt.max(),cmap=cm_cyc,zorder=0)
+inflow_from_bessel-wrf-loop.py:244: UserWarning: No contour levels were found within the data range.
+  ax.contour(AZ,RAD,var_plt,levels=[0.],colors='k',linewidths=0.2,zorder=3)
+inflow_from_bessel-wrf-loop.py:307: MatplotlibDeprecationWarning: shading='flat' when X and Y have the same dimensions as C is deprecated since 3.3.  Either specify the corners of the quadrilaterals with X and Y, or pass shading='auto', 'nearest' or 'gouraud', or set rcParams['pcolor.shading'].  This will become an error two minor releases later.
+  ax.pcolormesh(AZ,RAD,var_binary,cmap='Greys')
+inflow_from_bessel-wrf-loop.py:331: RuntimeWarning: divide by zero encountered in true_divide
+  dirs = np.arctan(np.gradient(smth_sig_expvar_pct(rs_d,per_bool=False,expvar_frac=frac_smth))\
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in greater
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:344: RuntimeWarning: invalid value encountered in less
+  clmps_sparse[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in greater
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:345: RuntimeWarning: invalid value encountered in less
+  dirs_corr_sp[((np.abs(dirs_corr_sp)*180./np.pi>50.)|(-np.sign(np.mean(LAT))*dirs_corr_sp<0.))&(RAD>np.abs(RAD_SHP).argmin(axis=0))] = np.nan
+inflow_from_bessel-wrf-loop.py:354: RuntimeWarning: invalid value encountered in less
+  dirs_for_uv[dirs_for_uv<0]+=np.pi
+inflow_from_bessel-wrf-loop.py:364: RuntimeWarning: invalid value encountered in greater
+  u_theta[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:365: RuntimeWarning: invalid value encountered in greater
+  u_r[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:366: RuntimeWarning: invalid value encountered in greater
+  dirs[(AZ<2)|(AZ>358)|(np.abs(dirs*180./np.pi)>50.)] = np.nan
+inflow_from_bessel-wrf-loop.py:422: RuntimeWarning: Mean of empty slice
+  meandirs = np.nanmean(dirs,axis=1)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/lib/function_base.py:3405: RuntimeWarning: All-NaN slice encountered
+  r = func(a, **kwargs)
+inflow_from_bessel-wrf-loop.py:468: RuntimeWarning: Mean of empty slice
+  dirs_av = np.column_stack([np.nanmean(dirs,axis=1) for k in range(0,len(azim))])
+inflow_from_bessel-wrf-loop.py:482: RuntimeWarning: invalid value encountered in less
+  dirs_crt_norm[dirs_crt_norm<0.] = 0.
+inflow_from_bessel-wrf-loop.py:493: RuntimeWarning: invalid value encountered in less
+  dirs_avc_norm[dirs_avc_norm<20] = 20
+inflow_from_bessel-wrf-loop.py:494: RuntimeWarning: invalid value encountered in greater
+  dirs_avc_norm[dirs_avc_norm>40] = 40
+65
+OK, check fig : /home/datawork-cersat-public/project/shoc/data/inflow_from_bessel/wrf/180819t110000/wind_streaks_comp.png
+66
+OK, check fig : /home/datawork-cersat-public/project/shoc/data/inflow_from_bessel/wrf/180819t120000/wind_streaks_comp.png
+67
+OK, check fig : /home/datawork-cersat-public/project/shoc/data/inflow_from_bessel/wrf/180819t130000/wind_streaks_comp.png
+68
+OK, check fig : /home/datawork-cersat-public/project/shoc/data/inflow_from_bessel/wrf/180819t140000/wind_streaks_comp.png
+69
+OK, check fig : /home/datawork-cersat-public/project/shoc/data/inflow_from_bessel/wrf/180819t150000/wind_streaks_comp.png
+70
+OK, check fig : /home/datawork-cersat-public/project/shoc/data/inflow_from_bessel/wrf/180819t160000/wind_streaks_comp.png
+71
+Traceback (most recent call last):
+  File "inflow_from_bessel-wrf-loop.py", line 63, in <module>
+    t_vect,lon_vect_p,lat_vect_p,lon_vect_v,lat_vect_v,spd_vect,psfc_vect = cmp_WRF_evolution(fl_wrf,[])
+  File "/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py", line 330, in cmp_WRF_evolution
+    vort,div = vort_div_wrf(lon,lat,U10,V10)
+  File "/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_wrf_proc.py", line 88, in vort_div_wrf
+    dvdy = (v[1::,:]-v[0:-1:,:])/(1000*haversine(lon[1::,:],lat[1::,:],lon[0:-1:,:],lat[0:-1:,:]))
+  File "/home/datawork-cersat-public/project/shoc/scripts/sar_procs/fcts/fcts_sig_proc.py", line 242, in haversine
+    a = np.sin(dlat/2)**2 + np.cos(lat1) * np.cos(lat2) * np.sin(dlon/2)**2
+  File "/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py", line 4157, in __pow__
+    return power(self, other)
+  File "/home/lvinour/anaconda3/envs/mypython3/lib/python3.8/site-packages/numpy/ma/core.py", line 6666, in power
+    result = np.where(m, fa, umath.power(fa, fb)).view(basetype)
+KeyboardInterrupt

@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+#PBS -l walltime=01:00:00
+#PBS -l mem=1g
+#PBS -N HWRF_IBTRACS_MATCH
+#PBS -m n
+echo "Hello ${1}"
+
+pybin=/home1/datahome/lvinour/conda-env/hwrf/bin/python 
+pyexe=/home1/datahome/lvinour/Documents/scripts/OROWSHI/do_ibtracs_match.py
+
+$pybin $pyexe --input "/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2022/10/19/20221019_060000_haitang24w_20221019_060000_f000_hwrf_pol_surface_cnt.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2022/10/19/20221019_000000_haitang24w_20221018_180000_f006_hwrf_pol_surface_cnt.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2022/10/19/20221019_120000_haitang24w_20221019_060000_f006_hwrf_pol_surface_cnt.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2022/10/19/20221019_090000_haitang24w_20221019_060000_f003_hwrf_pol_surface_cnt.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2022/10/18/20221018_210000_haitang24w_20221018_180000_f003_hwrf_pol_surface_cnt.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2022/10/18/20221018_120000_haitang24w_20221018_120000_f000_hwrf_pol_surface_cnt.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2022/10/18/20221018_150000_haitang24w_20221018_120000_f003_hwrf_pol_surface_cnt.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2022/10/18/20221018_180000_haitang24w_20221018_180000_f000_hwrf_pol_surface_cnt.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2022/10/18/20221018_180000_haitang24w_20221018_120000_f006_hwrf_pol_surface_cnt.nc
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2023/01/08/20230108_060000_hale07p_20230108_060000_f000_hwrf_pol_surface_cnt.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2023/01/08/20230108_090000_hale07p_20230108_060000_f003_hwrf_pol_surface_cnt.nc,/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/SURFACE_POLAR_CNT/2023/01/08/20230108_120000_hale07p_20230108_060000_f006_hwrf_pol_surface_cnt.nc" >& ibtracs_match.log
+echo end of python script exe
+exit 0

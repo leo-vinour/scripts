@@ -1,0 +1,1130 @@
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/xarray/core/computation.py:771: RuntimeWarning: invalid value encountered in sqrt
+  result_data = func(*input_data)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/xarray/core/computation.py:771: RuntimeWarning: invalid value encountered in sqrt
+  result_data = func(*input_data)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/xarray/core/computation.py:771: RuntimeWarning: invalid value encountered in sqrt
+  result_data = func(*input_data)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/xarray/core/computation.py:771: RuntimeWarning: invalid value encountered in sqrt
+  result_data = func(*input_data)
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170903t102458-20170903t102552-000003-01E9AD_sw_wp182017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20161008t102403-20161008t102520-00003-E08D0_sw_al152016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160826t211505-20160826t211809-000003-01420D_sw_al072016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180818t083657-20180818t084001-000003-016B1D_sw_wp222018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20190328t005221-20190328t005444-00003-AB1C7_sw_sh222019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20201002t022254-20201002t022409-00003-3268A_sw_ep182020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170729t083209-20170729t083300-00003-0240A_sw_wp072017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220204t014121-20220204t014345-00003-88E2B_sw_sh082022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180907t041406-20180907t041610-000003-017415_sw_ep162018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20191026t080555-20191026t080712-000003-035FAD_sw_al182019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220906t203052-20220906t203311-000003-055C9D_sw_al052022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190914t231126-20190914t231306-000003-034AF8_sw_al092019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210311t002612-20210311t002728-00003-F7A2B_sw_sh242021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190831t105329-20190831t105448-000003-03439C_sw_al052019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190330t135323-20190330t135509-000003-01D369_sw_sh222019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20160917t100019-20160917t100224-000003-014C55_sw_wp182016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190321t201403-20190321t201625-000003-01CF41_sw_sh202019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190425t234054-20190425t234228-000003-03087C_sw_sh252019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160924t102535-20160924t102839-000003-014FC1_sw_al122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160923t221151-20160923t221415-00003-26FB4_sw_al122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210908t100621-20210908t100801-000003-04ADF7_sw_wp182021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20181004t093407-20181004t093712-000003-018034_sw_wp302018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180908t151005-20180908t151121-00003-2B6FE_sw_ep172018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180117t144402-20180117t144733-00003-79305_sw_sh062018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210929t220202-20210929t220436-000003-037380_sw_al182021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20191012t084028-20191012t084212-000003-022BD1_sw_wp202019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180201t002120-20180201t002425-000003-010EF2_sw_sh072018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20191207t022100-20191207t022324-00003-5DA4E_sw_sh022020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220201t143621-20220201t143926-000003-04F6DD_sw_sh082022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160827t092124-20160827t092414-000003-014249_sw_al072016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190309t141317-20190309t141622-000003-01C976_sw_sh172019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20220924t101435-20220924t101604-000003-05653E_sw_al072022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20230125t024334-20230125t024630-000003-05A0FA_sw_sh082023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210419t212838-20210419t212954-00003-F7A22_sw_wp022021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220730t015650-20220730t015805-00003-7DB3F_sw_ep072022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160708t024536-20160708t024652-00003-E08D0_sw_ep032016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20201006t204525-20201006t204640-000003-02D075_sw_wp162020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210418t093003-20210418t093118-00003-F7A20_sw_wp022021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181009t142906-20181009t143110-000003-02A122_sw_ep212018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200803t100117-20200803t100257-000003-03E924_sw_wp032020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20151001t225145-20151001t225425-00003-BDC25_sw_al112015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220908t091428-20220908t091544-00003-7DB5E_sw_wp142022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200902t235812-20200902t235927-000003-03F8BD_sw_al162020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20201005t233309-20201005t233449-000003-0409B0_sw_al262020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180106t021641-20180106t022046-000003-010298_sw_sh032018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220112t065152-20220112t065415-00003-78B1E_sw_sh052022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20220309t022620-20220309t022739-000003-0508C0_sw_sh192022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20230214t134626-20230214t134830-000003-05AAE6_sw_sh132023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180727t202558-20180727t202902-000003-016188_sw_wp152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20201003t141913-20201003t142136-00003-3268A_sw_ep182020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20161009t223946-20161009t224047-000003-0041D0_sw_al142016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220323t221849-20220323t222113-00003-AA300_sw_sh212022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20200904t210200-20200904t210504-000003-03F9A9_sw_wp112020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160905t103205-20160905t103509-000003-0146B3_sw_al092016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20160904t163028-20160904t163208-000003-014658_sw_ep132016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180831t140403-20180831t140607-000003-028EBB_sw_ep162018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150906t185705-20150906t185821-00003-E0C03_sw_cp032015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210907t092755-20210907t093019-00003-1F5B6_sw_al122021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210823t161535-20210823t161654-000003-04A612_sw_ep122021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220323t111355-20220323t111619-00003-A9D9B_sw_sh212022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20170909t110113-20170909t110318-000003-00CE68_sw_al112017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150805t211206-20150805t211322-00003-E0BF1_sw_wp132015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220130t004632-20220130t004856-00003-84FCF_sw_sh082022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160830t144512-20160830t144658-000003-0143DB_sw_ep132016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190208t015957-20190208t020219-000003-01BB5C_sw_sh132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20191025t081225-20191025t081426-000003-023199_sw_al182019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150803t202943-20150803t203347-00003-BDBFE_sw_wp132015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20181013t093946-20181013t094154-000003-01843A_sw_al142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150515t083749-20150515t083905-00003-E0BD9_sw_wp072015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180808t082357-20180808t082552-000003-016699_sw_wp172018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180829t150350-20180829t150506-00003-2B6FE_sw_ep152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160827t205158-20160827t205454-000003-014285_sw_wp122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200901t213245-20200901t213508-00003-1BD2E_sw_wp102020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170730t080121-20170730t080401-00003-BDC5F_sw_wp072017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180910t155203-20180910t155319-00003-2B6FE_sw_ep172018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20221229t004058-20221229t004303-000003-0593A7_sw_sh052023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180809t013708-20180809t013908-000003-02842F_sw_ep122018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20130929t224119-20130929t224235-00003-28A04_sw_wp202013_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170727t201017-20170727t201126-00003-0240B_sw_wp072017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20201026t235804-20201026t235944-000003-02D99A_sw_al282020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20230106t192011-20230106t192105-000003-0597F6_sw_sh072023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20201112t232103-20201112t232243-000003-041CD6_sw_al292020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20201103t103118-20201103t103249-000003-041800_sw_wp222020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210926t090903-20210926t091107-000003-0371EC_sw_al182021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20201007t113512-20201007t113652-000003-02D0BA_sw_al262020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160904t223153-20160904t223504-000003-01467A_sw_al092016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181005t100006-20181005t100311-000003-029F41_sw_al132018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20210307t144420-20210307t144624-000003-0456E5_sw_sh252021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150516t203538-20150516t203654-00003-BDBFF_sw_wp072015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190830t224548-20190830t224705-000003-03435D_sw_al052019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160712t022824-20160712t022940-00003-2B711_sw_ep042016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180820t091156-20180820t091400-000003-02898A_sw_wp222018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190428t122321-20190428t122602-000003-01E172_sw_sh252019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190326t012823-20190326t013113-000003-02F7FA_sw_sh222019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20200728t171208-20200728t171335-000003-02B09D_sw_ep082020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170902t133647-20170902t133827-000003-01E94D_sw_ep142017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20180912t042127-20180912t042314-000003-017649_sw_ep172018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190320t124952-20190320t125126-000003-02F50E_sw_sh192019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160925t092440-20160925t092703-00003-28142_sw_wp202016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210927t090902-20210927t091207-000003-03725C_sw_wp202021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20221001t011932-20221001t012048-00003-7DB5F_sw_ep162022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160926t093348-20160926t093714-000003-01509C_sw_wp202016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20210920t095734-20210920t095828-000003-036F42_sw_al162021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20190905t214131-20190905t214336-000003-021B40_sw_wp152019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190330t005718-20190330t010032-000003-02FA24_sw_sh222019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180616t004702-20180616t004817-000003-026C31_sw_ep042018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180901t151418-20180901t151534-00003-2B6FE_sw_ep152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20171015t184330-20171015t184511-000003-00DD96_sw_al172017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20201030t211604-20201030t211719-00003-5CB2D_sw_wp222020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190612t011725-20190612t011929-000003-01F595_sw_io022019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180202t131243-20180202t131637-000003-010FAF_sw_sh072018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200821t133153-20200821t133416-00003-1C85F_sw_ep122020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180925t211906-20180925t212211-000003-029AA3_sw_wp282018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20180703t014325-20180703t014404-000003-015679_sw_ep072018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190311t024310-20190311t024514-000003-02F003_sw_sh182019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20190922t013117-20190922t013211-000003-0222A9_sw_ep152019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20201001t133839-20201001t133955-00003-3268A_sw_ep182020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190301t062053-20190301t062258-000003-02EAC0_sw_sh162019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20191119t095826-20191119t095943-000003-023D71_sw_wp272019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190906t224121-20190906t224301-000003-0346EC_sw_al052019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210314t134429-20210314t134639-000003-031A80_sw_sh242021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180818t150300-20180818t150604-000003-0288C3_sw_ep142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20141019t044431-20141019t044547-00003-E0949_sw_cp022014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180907t213205-20180907t213409-000003-029225_sw_al062018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20191023t083016-20191023t083348-00003-3E0AE_sw_wp222019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220731t135319-20220731t135632-00003-7DB3C_sw_ep072022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200825t213536-20200825t213810-00003-15E0D_sw_wp092020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200214t021047-20200214t021202-000003-0397D1_sw_sh132020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180727t082106-20180727t082414-000003-016145_sw_wp152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180316t204737-20180316t204852-000003-024251_sw_sh152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20141101t123041-20141101t123157-00003-E41DD_sw_ep212014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200918t183534-20200918t183649-000003-0400C8_sw_al242020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20140803t143514-20140803t143630-00003-E41BC_sw_ep092014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190209t015221-20190209t015452-000003-02E046_sw_sh132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181002t211106-20181002t211310-000003-029DF5_sw_wp302018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200921t100325-20200921t100548-00003-5CB16_sw_al202020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150905t033940-20150905t034345-00003-F99C1_sw_ep132015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190207t020834-20190207t021051-000003-02DF33_sw_sh132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180303t020023-20180303t020327-000003-023BFA_sw_sh112018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150514t195522-20150514t195638-00003-E0BD7_sw_wp072015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180818t204359-20180818t204703-000003-016B56_sw_wp222018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20230308t154255-20230308t154359-000003-05B5DE_sw_sh112023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150902t201620-20150902t201736-00003-E0BF3_sw_al062015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150801t072303-20150801t072419-00003-E0BEB_sw_wp132015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20181222t002236-20181222t002440-000003-01A498_sw_sh062019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180904t210504-20180904t210809-000003-0290B5_sw_al062018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20191106t194803-20191106t195007-000003-02377F_sw_wp242019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190920t130548-20190920t130734-000003-034DBE_sw_ep152019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210829t125731-20210829t125905-000003-036572_sw_ep142021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220222t020130-20220222t020435-000003-050156_sw_sh132022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150830t154150-20150830t154305-00003-E0BF3_sw_ep122015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200825t113334-20200825t113556-00003-1C85F_sw_al132020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170906t211519-20170906t211921-00003-68AA5_sw_al122017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160901t202925-20160901t203108-000003-0144F0_sw_al072016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20140703t111356-20140703t111450-00003-E41BB_sw_al012014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160712t131319-20160712t131723-00003-63D6C_sw_ep052016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220926t111003-20220926t111119-00003-7DB11_sw_al092022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160920t201434-20160920t201738-000003-014DFA_sw_al132016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20210902t104027-20210902t104142-000003-036731_sw_al092021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220922t223442-20220922t223705-00003-7DB11_sw_al072022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20140807t155748-20140807t155950-00003-E41BB_sw_ep092014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180927t012700-20180927t012925-000003-017CFC_sw_ep202018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210928t091808-20210928t092031-00003-2E28D_sw_al182021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20141020t163921-20141020t164037-00003-E0949_sw_cp022014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20141003t131421-20141003t131537-00003-E41DD_sw_ep192014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220130t010458-20220130t010632-000003-04F596_sw_sh082022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20160829t083147-20160829t083331-000003-014340_sw_wp122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20151017t095736-20151017t095941-000003-00B83E_sw_wp242015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210828t124315-20210828t124431-00003-21860_sw_ep142021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20201030t092540-20201030t092711-000003-0415F8_sw_wp222020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180806t011151-20180806t011245-000003-0282CD_sw_ep122018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20140914t090541-20140914t090657-00003-E41D8_sw_al062014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20201009t090404-20201009t090628-00003-3520D_sw_wp162020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210905t213342-20210905t213606-00003-1E37F_sw_al122021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160920t215441-20160920t215724-000003-014E08_sw_al122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170918t095058-20170918t095152-000003-01F075_sw_al152017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210912t094420-20210912t094644-00003-22E6D_sw_wp192021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160912t212718-20160912t213122-00003-BDC5F_sw_wp162016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180823t093905-20180823t093959-000003-028AED_sw_wp222018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180904t083405-20180904t083710-000003-029075_sw_al062018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220907t082911-20220907t083115-000003-055CD9_sw_al052022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20230223t025236-20230223t025434-000003-05AF37_sw_sh112023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180905t020104-20180905t020308-000003-0290CC_sw_ep172018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20170805t092828-20170805t092919-000003-00BF85_sw_wp072017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20201008t115043-20201008t115306-00003-5CB28_sw_al262020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160807t031052-20160807t031208-00003-E08E4_sw_ep102016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190216t072052-20190216t072256-000003-02E3FF_sw_sh152019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160829t203410-20160829t203614-000003-01437E_sw_wp122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210909t130625-20210909t130746-000003-04AE83_sw_ep152021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20201110t233727-20201110t233842-00003-5CB30_sw_al292020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200916t092622-20200916t092738-000003-03FF8D_sw_al172020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20220916t221920-20220916t222035-000003-056188_sw_al072022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181007t023405-20181007t023610-000003-029FF5_sw_ep212018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20141103t131130-20141103t131246-00003-E41DD_sw_ep212014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20191107t193942-20191107t194146-000003-036628_sw_wp242019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20211026t203818-20211026t204047-000003-04C656_sw_wp252021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20190930t083654-20190930t083917-00003-2E351_sw_al132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190308t142434-20190308t142620-000003-02EEA4_sw_sh172019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20170923t104349-20170923t104554-000003-00D45F_sw_al152017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210821t002115-20210821t002339-00003-130C3_sw_al072021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20210806t215140-20210806t215226-000003-035B26_sw_wp132021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210422t213524-20210422t213729-000003-032CBB_sw_wp022021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160910t204800-20160910t204916-00003-562F5_sw_wp162016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20200316t020118-20200316t020322-000003-03A788_sw_sh222020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20160926t214317-20160926t214526-000003-0150DC_sw_wp202016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210904t085102-20210904t085352-000003-036818_sw_al122021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200902t084047-20200902t084419-00003-1B372_sw_wp112020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170907t230052-20170907t230301-000003-01EBB6_sw_al112017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210627t011207-20210627t011351-000003-048BAA_sw_ep052021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180913t221855-20180913t222010-000003-0294F7_sw_al092018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180614t131412-20180614t131527-000003-026B91_sw_ep032018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20191207t023226-20191207t023357-000003-0374DF_sw_sh022020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220113t173154-20220113t173418-00003-79A03_sw_sh052022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20181003t053409-20181003t053714-000003-017FB4_sw_cp012018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181006t140456-20181006t140700-000003-029FBE_sw_ep212018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150829t034258-20150829t034658-00003-68AC9_sw_ep122015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20201103t234046-20201103t234226-000003-04184A_sw_al292020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180725t204505-20180725t204810-000003-016099_sw_wp152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150715t144252-20150715t144408-00003-E0BE7_sw_ep062015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190427t123324-20190427t123528-000003-03095B_sw_sh252019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170918t220558-20170918t221002-00003-32A96_sw_al152017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180902t022508-20180902t022712-000003-0171D9_sw_ep162018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210820t224430-20210820t224546-00003-21860_sw_al082021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20200918t081938-20200918t082143-000003-02C801_sw_al172020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180120t020305-20180120t020607-000003-01093D_sw_sh062018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180707t090716-20180707t090831-00003-2B6FE_sw_al022018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181025t203134-20181025t203308-000003-02A8D5_sw_wp312018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160724t140547-20160724t140702-00003-E08D0_sw_ep082016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220213t143725-20220213t143926-000003-04FCF7_sw_sh122022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170831t080618-20170831t081021-00003-68AA5_sw_al112017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20141017t102553-20141017t102955-000003-0033E8_sw_al082014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180822t210038-20180822t210213-000003-028AA9_sw_wp232018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20210220t030122-20210220t030237-000003-030FCF_sw_sh212021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180908t161305-20180908t161509-000003-029283_sw_ep162018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20171014t193841-20171014t194046-000003-00DD36_sw_al172017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210302t231916-20210302t232032-00003-F7A2A_sw_sh222021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20170207t015253-20170207t015558-000003-018D33_sw_sh042017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210913t213638-20210913t213901-00003-23E09_sw_wp192021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150903t044155-20150903t044311-00003-E0C03_sw_ep122015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20130802t223244-20130802t223400-00003-822F0_sw_wp092013_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20191007t202139-20191007t202254-00003-2B713_sw_wp202019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190802t042011-20190802t042203-000003-020B9A_sw_ep062019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160830t094412-20160830t094716-000003-0143C4_sw_al072016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190223t202348-20190223t202552-000003-01C2E0_sw_wp022019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20201008t091245-20201008t091425-000003-040AD1_sw_wp162020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170908t220217-20170908t220421-000003-01EC26_sw_al122017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20191231t144416-20191231t144620-000003-03813D_sw_sh052020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20141101t205327-20141101t205443-00003-E41DB_sw_wp202014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160826t133953-20160826t134056-000003-0141F0_sw_ep132016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210418t212223-20210418t212342-000003-046C42_sw_wp022021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160829t022730-20160829t023009-00003-82CF2_sw_ep132016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20191010t085239-20191010t085526-000003-022AE7_sw_wp202019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180912t091024-20180912t091140-00003-202A6_sw_wp262018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190221t195241-20190221t195445-000003-02E6EA_sw_wp022019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170504t071401-20170504t071505-000003-01B35C_sw_sh182017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200803t231311-20200803t231426-000003-03E964_sw_al092020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180905t034104-20180905t034309-000003-0290D7_sw_ep162018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180807t154302-20180807t154506-000003-028386_sw_ep102018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210908t091631-20210908t091835-000003-0369DA_sw_wp192021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20190927t082744-20190927t083007-00003-2B888_sw_al132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210629t130556-20210629t130711-000003-048CB1_sw_ep052021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20181005t215009-20181005t215213-000003-0180E1_sw_al132018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20190801t143241-20190801t143612-00003-0370B_sw_ep072019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20180806t123350-20180806t123432-000003-0165C4_sw_ep112018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220219t013628-20220219t013902-000003-04FFB8_sw_sh132022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20191101t080344-20191101t080524-000003-0234E0_sw_al192019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180930t015309-20180930t015513-000003-017E57_sw_ep202018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180911t204751-20180911t204937-000003-017624_sw_wp262018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220705t004424-20220705t004648-00003-7DB3C_sw_ep042022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190227t204007-20190227t204132-000003-02EA0C_sw_wp022019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170804t211741-20170804t211857-00003-0B25E_sw_wp072017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20190829t102127-20190829t102221-000003-0217F3_sw_al052019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210930t095823-20210930t095939-00003-2F7F0_sw_al182021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180810t165606-20180810t165822-000003-0167B7_sw_ep102018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220918t092524-20220918t092747-00003-7DB5E_sw_wp162022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190503t001255-20190503t001459-000003-01E3AE_sw_io012019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180908t040704-20180908t040908-000003-029243_sw_ep162018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20120814t013918-20120814t014034-00003-52C09_sw_ep082012_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170215t161335-20170215t161522-000003-019126_sw_sh052017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20191024t202109-20191024t202332-00003-3EAE7_sw_wp222019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20181011t142009-20181011t142213-000003-018371_sw_io052018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20171028t092802-20171028t092921-000003-00E2ED_sw_wp272017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20160809t012220-20160809t012314-000003-013960_sw_ep112016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180902t143708-20180902t143912-000003-01720F_sw_ep162018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150903t152310-20150903t152714-00003-F9957_sw_ep132015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220706t130750-20220706t130915-000003-053FF6_sw_ep042022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190306t135326-20190306t135533-000003-01C808_sw_sh172019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210306t072758-20210306t072942-000003-04562A_sw_sh232021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20171021t092057-20171021t092213-00003-BDC95_sw_wp252017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20230213t172916-20230213t173031-000003-05AA87_sw_sh122023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20161006t223232-20161006t223348-00003-E08E4_sw_al152016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210718t142039-20210718t142154-00003-21860_sw_ep062021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20191022t201438-20191022t201648-000003-035DF5_sw_wp222019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190214t182852-20190214t182957-000003-02E348_sw_sh152019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190303t133123-20190303t133257-000003-01C6A0_sw_sh172019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210717t022156-20210717t022312-00003-2185F_sw_ep062021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190329t140231-20190329t140436-000003-02F9EC_sw_sh222019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210927t090605-20210927t090829-00003-2D791_sw_wp202021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150904t181517-20150904t181633-00003-E0C03_sw_cp032015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190319t234935-20190319t235109-000003-01CE62_sw_sh192019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180808t041303-20180808t041507-000003-0283BF_sw_ep102018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220129t134018-20220129t134242-00003-84A70_sw_sh082022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170802t185532-20170802t185648-00003-0B25E_sw_wp132017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170922t104537-20170922t104653-00003-BDC95_sw_al152017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20210904t102144-20210904t102324-000003-03681F_sw_al092021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20200915t235233-20200915t235417-000003-02C6F9_sw_al192020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20140717t102721-20140717t102909-00003-350CF_sw_wp092014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20181002t013418-20181002t013558-000003-017F30_sw_ep212018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20201029t205631-20201029t205758-000003-0415BC_sw_wp222020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20191201t212303-20191201t212357-000003-037255_sw_wp292019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20160930t225814-20160930t225903-000003-003E59_sw_al142016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200821t221932-20200821t222047-000003-03F28D_sw_al132020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180103t145358-20180103t145513-000003-0220D9_sw_sh032018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180822t042043-20180822t042200-00003-117D9_sw_ep142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190920t221952-20190920t222132-000003-034DF5_sw_al102019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210907t214630-20210907t215005-000003-0369AB_sw_al122021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180726t203604-20180726t203909-000003-027E26_sw_wp152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200831t094052-20200831t094316-00003-1BD2E_sw_wp102020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180825t163219-20180825t163334-000003-028C00_sw_ep142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20210927t212900-20210927t213119-000003-04B7A8_sw_al182021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20210924t210331-20210924t210556-000003-04B621_sw_al182021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160709t144141-20160709t144257-00003-E08D0_sw_ep032016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160825t210916-20160825t211126-000003-014199_sw_wp122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150509t232412-20150509t232525-00003-E0BD7_sw_al012015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180913t105836-20180913t110059-00003-212E5_sw_al062018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181013t071546-20181013t071851-000003-02A2E9_sw_al132018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20191011t205230-20191011t205434-000003-03587A_sw_wp202019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190902t231101-20190902t231306-000003-0344E3_sw_al052019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210208t125630-20210208t125746-00003-FA23D_sw_sh192021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220830t211026-20220830t211206-000003-055937_sw_wp122022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20200919t081237-20200919t081514-000003-040117_sw_al172020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20151003t104333-20151003t104734-00003-BDC2F_sw_al112015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220902t213553-20220902t213720-000003-055AAC_sw_wp122022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20201109t111723-20201109t111839-00003-5CB30_sw_al292020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20201004t142803-20201004t143007-000003-02CF68_sw_ep182020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180901t032311-20180901t032613-000003-01715C_sw_ep152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150827t170957-20150827t171231-00003-68AD9_sw_cp032015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20140814t014651-20140814t014807-00003-E41D5_sw_ep112014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20221222t234915-20221222t235128-000003-0590A7_sw_sh052023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180819t032959-20180819t033303-000003-0288F7_sw_ep142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160829t214021-20160829t214342-000003-01438B_sw_al072016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20200906t213202-20200906t213312-000003-02C2BE_sw_wp112020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180908t093806-20180908t094010-000003-029263_sw_al062018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20181005t015910-20181005t020215-000003-018087_sw_ep212018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190614t133247-20190614t133442-000003-01F6A9_sw_io022019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20190901t110302-20190901t110526-00003-193BB_sw_al052019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20200920t080530-20200920t080636-000003-02C8E1_sw_al172020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20121016t132633-20121016t132749-00003-52C09_sw_ep162012_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190224t085010-20190224t085218-000003-01C31C_sw_wp022019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170910t232726-20170910t232906-000003-01ED26_sw_al112017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180803t142144-20180803t142259-00003-0444B_sw_ep102018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20201028t120710-20201028t120825-00003-5CB2D_sw_al282020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20211028t201947-20211028t202249-000003-04C757_sw_wp252021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20210911t215142-20210911t215228-000003-036B86_sw_wp192021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180929t020104-20180929t020308-000003-029C16_sw_ep202018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190928t084309-20190928t084413-000003-0351A9_sw_al132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180815t104101-20180815t104220-000003-02872E_sw_wp202018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190324t103803-20190324t103949-000003-02F72C_sw_sh212019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150602t135643-20150602t135759-00003-2B6FE_sw_ep012015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20191105t195730-20191105t195916-000003-03651B_sw_wp242019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210724t095328-20210724t095512-000003-049797_sw_wp092021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20230217t002232-20230217t002412-000003-05AC30_sw_sh112023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180831t082803-20180831t083108-000003-028EA1_sw_wp252018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220324t132353-20220324t132628-000003-05105F_sw_sh222022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180831t203802-20180831t204009-000003-028EDA_sw_wp252018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20140907t014846-20140907t015037-00003-E41D5_sw_ep142014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160902t035139-20160902t035544-00003-82CFF_sw_ep132016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180707t214952-20180707t215107-00003-5CB16_sw_al022018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181222t132215-20181222t132419-000003-02C6B3_sw_sh062019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20161105t201351-20161105t201507-00003-E08E1_sw_wp262016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220326t004133-20220326t004249-00003-ABA7D_sw_sh222022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20210122t025113-20210122t025228-000003-030207_sw_sh122021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160721t153232-20160721t153512-00003-63D78_sw_ep052016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20201026t221102-20201026t221307-000003-041438_sw_wp212020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20141004t210600-20141004t210715-00003-BDBE0_sw_wp182014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180805t150354-20180805t150510-00003-05A2E_sw_ep102018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210517t010128-20210517t010351-00003-F7A2D_sw_io012021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160904t092033-20160904t092333-000003-014632_sw_wp152016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180829t075408-20180829t075612-000003-017011_sw_wp252018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190903t111721-20190903t111901-000003-03451E_sw_al052019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170819t140047-20170819t140203-00003-2B711_sw_ep132017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180308t012234-20180308t012539-000003-011FE5_sw_sh112018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150821t214623-20150821t214717-00003-E0BF1_sw_wp162015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20130701t104119-20130701t104235-00003-79BFE_sw_wp062013_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220707t013653-20220707t013827-000003-054032_sw_ep042022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20151021t152606-20151021t152722-00003-2B6FE_sw_ep192015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180912t081831-20180912t082017-000003-01765A_sw_al082018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180829t151005-20180829t151216-000003-01703D_sw_ep152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190706t030714-20190706t030900-000003-03292B_sw_ep022019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190218t184446-20190218t184711-000003-01C08C_sw_sh152019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210928t210026-20210928t210249-00003-2E67B_sw_wp202021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20200124t144415-20200124t144720-000003-038D72_sw_sh102020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180208t001501-20180208t001905-000003-011249_sw_sh072018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20220902t132305-20220902t132357-000003-055A84_sw_ep112022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190906t141103-20190906t141249-000003-021B95_sw_ep112019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20190314t160552-20190314t160801-000003-01CBEE_sw_sh182019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181110t020115-20181110t020319-000003-02B0A7_sw_sh032019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150906t045900-20150906t050016-00003-E0C03_sw_ep122015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180724t205502-20180724t205706-000003-027D46_sw_wp152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20141013t100142-20141013t100258-00003-5CB16_sw_al082014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20221014t002357-20221014t002537-000003-056EC6_sw_al142022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190613t011023-20190613t011209-000003-031F10_sw_io022019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220131t142221-20220131t142445-00003-8613F_sw_sh082022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20190906t094312-20190906t094536-00003-1CBF4_sw_wp152019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20201102t220236-20201102t220406-000003-0417BC_sw_wp222020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190827t095110-20190827t095204-000003-03418D_sw_al052019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20210221t025326-20210221t025554-000003-044F8D_sw_sh212021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160919t212027-20160919t212358-00003-242F6_sw_wp182016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20191018t002429-20191018t002544-000003-035B80_sw_al162019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180203t130526-20180203t130830-000003-022F35_sw_sh072018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190704t023228-20190704t023438-000003-01FF1E_sw_ep022019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180807t083104-20180807t083409-000003-028367_sw_wp172018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220618t130803-20220618t130918-00003-7DB2C_sw_ep022022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200827t000908-20200827t001138-000003-03F518_sw_al132020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20171008t204743-20171008t204859-00003-2B6FE_sw_al172017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200726t161050-20200726t161314-00003-009C8_sw_ep082020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150510t215025-20150510t215141-00003-BDBE0_sw_wp062015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20191109t121137-20191109t121321-000003-0366F3_sw_wp232019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190809t100111-20190809t100316-000003-033873_sw_wp102019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180928t093504-20180928t093708-000003-029BC7_sw_wp282018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220204t150030-20220204t150335-000003-04F859_sw_sh082022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220220t143954-20220220t144218-00003-94272_sw_sh132022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180315t020105-20180315t020310-000003-024186_sw_sh142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20220925t233346-20220925t233501-000003-056602_sw_al092022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20141004t211657-20141004t211829-000003-002FF5_sw_wp182014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180117t143557-20180117t143902-000003-022745_sw_sh062018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220916t210335-20220916t210558-00003-7DB53_sw_wp162022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180930t140209-20180930t140413-000003-017E8D_sw_ep202018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200921t075828-20200921t075920-000003-04022D_sw_al172020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150803t152928-20150803t153044-00003-E0BF0_sw_ep092015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180831t033103-20180831t033408-000003-028E87_sw_ep152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220415t083410-20220415t083634-00003-7DB2D_sw_wp022022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20140717t225349-20140717t225504-00003-BDBE0_sw_wp092014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160902t082858-20160902t083120-000003-014532_sw_al072016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170921t224421-20170921t224626-000003-01F204_sw_al152017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20170918t082654-20170918t082747-000003-00D23F_sw_wp202017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20200725t034755-20200725t035002-000003-03E50E_sw_ep082020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20170825t095721-20170825t095901-000003-00C80B_sw_wp162017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180303t150001-20180303t150306-000003-011DA1_sw_sh112018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180818t080233-20180818t080350-00003-0EA59_sw_wp222018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180831t140405-20180831t140521-00003-1807E_sw_ep162018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210307t130816-20210307t130931-00003-F7A2A_sw_sh242021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180107t021126-20180107t021241-000003-022264_sw_sh032018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190904t133932-20190904t134121-000003-0345B8_sw_ep112019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20210906t092329-20210906t092604-000003-04ACFC_sw_al122021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220714t151857-20220714t152046-000003-05438A_sw_ep052022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210625t203111-20210625t203227-00003-F7A21_sw_wp062021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20201020t095807-20201020t095922-000003-02D69A_sw_wp192020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210721t213527-20210721t213718-000003-049689_sw_wp092021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20200906t092820-20200906t092940-000003-02C288_sw_wp112020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200930t064859-20200930t065230-00003-2EED6_sw_wp152020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20201003t022600-20201003t022817-000003-04082E_sw_ep182020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20210925t204659-20210925t204934-000003-04B69E_sw_wp202021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20191002t080415-20191002t080555-000003-0353A1_sw_al132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181026t090105-20181026t090239-000003-02A914_sw_wp312018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20201008t000702-20201008t000846-000003-02D0FE_sw_al262020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190926t203852-20190926t204117-000003-0224BA_sw_al132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20220919t224452-20220919t224657-000003-056306_sw_al072022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160825t093033-20160825t093136-00003-E08D6_sw_wp122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20230215t004148-20230215t004408-000003-05AB21_sw_sh132023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180812t172848-20180812t173053-000003-0285E5_sw_ep102018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20150926t155947-20150926t160044-000003-00B015_sw_cp062015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210421t094352-20210421t094508-00003-F7A21_sw_wp022021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20200728t050249-20200728t050456-000003-02B05B_sw_ep082020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20220907t133107-20220907t133151-000003-055CF5_sw_ep122022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20181006t095207-20181006t095411-000003-01811B_sw_al132018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190222t081638-20190222t081928-000003-02E72E_sw_wp022019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20201225t014342-20201225t014552-000003-02F4F5_sw_sh072021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210424t090925-20210424t091159-000003-032D63_sw_wp022021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20161015t202838-20161015t202954-00003-562F5_sw_wp252016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220325t133717-20220325t133833-00003-AB530_sw_sh222022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220923t220719-20220923t220943-00003-7DB11_sw_al072022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190803t032245-20190803t032443-000003-020C12_sw_ep072019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20200802t231913-20200802t232034-000003-02B2DB_sw_al092020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20220215t021005-20220215t021149-000003-04FDBB_sw_sh122022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220720t014938-20220720t015054-00003-7DB3F_sw_ep062022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180823t043704-20180823t043913-000003-028AD1_sw_ep142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20181008t235029-20181008t235233-000003-01824C_sw_al142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20120928t095127-20120928t095327-00003-BDBE0_sw_wp182012_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180811t052613-20180811t052854-000003-0167F5_sw_ep102018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160825t093014-20160825t093130-00003-BDC5F_sw_wp122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20191008t203040-20191008t203250-000003-0356ED_sw_wp202019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180724t205425-20180724t205648-00003-FD6AC_sw_wp152018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200903t203531-20200903t203902-00003-1C2FC_sw_wp112020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20190904t110754-20190904t110934-000003-021A9D_sw_al052019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181010t114907-20181010t115212-000003-02A192_sw_al142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20150509t094925-20150509t095006-000003-007850_sw_wp062015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190322t214643-20190322t214850-000003-02F65C_sw_sh212019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20211027t222538-20211027t222653-000003-04C6E8_sw_al212021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170907t102951-20170907t103127-000003-01EB76_sw_al112017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181003t134006-20181003t134210-000003-029E52_sw_ep212018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160923t222132-20160923t222431-000003-014F7C_sw_al122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20210725t214953-20210725t215108-000003-0355E9_sw_wp092021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20201229t025114-20201229t025257-000003-02F6D8_sw_sh072021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210913t002506-20210913t002621-000003-04B04F_sw_al142021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20220205t015324-20220205t015629-000003-04F895_sw_sh082022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181004t020906-20181004t021111-000003-029E91_sw_ep212018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20210310t133058-20210310t133232-000003-045873_sw_sh242021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20211026t204501-20211026t204724-00003-42150_sw_wp252021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20140805t093342-20140805t093535-00003-E41BC_sw_wp112014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20181009t234305-20181009t234610-000003-02A153_sw_al142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180206t131732-20180206t132210-00003-873F3_sw_sh072018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20191121t220435-20191121t220530-000003-036D35_sw_al202019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20200921t194728-20200921t194822-000003-02C997_sw_al172020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20211027t202821-20211027t203105-000003-03800D_sw_wp252021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180914t095035-20180914t095221-000003-029526_sw_wp262018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20190827t221901-20190827t222016-000003-0341DA_sw_al052019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20210419t094935-20210419t095129-000003-046C7F_sw_wp022021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20201027t103902-20201027t104036-000003-04147D_sw_wp212020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200406t071235-20200406t071509-000003-03B25D_sw_sh252020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20170730t202309-20170730t202548-00003-BDC95_sw_wp072017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200916t091217-20200916t091548-00003-250A5_sw_al202020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190323t104523-20190323t104727-000003-01D003_sw_sh212019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210220t030329-20210220t030445-00003-F7A21_sw_sh212021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20181027t210308-20181027t210442-000003-018AC3_sw_wp312018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190307t004754-20190307t005102-000003-01C845_sw_sh172019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190930t210003-20190930t210142-000003-0352F9_sw_al132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180907t023408-20180907t023613-000003-01740E_sw_ep172018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220904t093255-20220904t093518-00003-7DB53_sw_wp122022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160920t092323-20160920t092627-000003-014DC9_sw_al122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20220510t002224-20220510t002319-000003-052704_sw_io022022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20141102t011207-20141102t011322-00003-E41DB_sw_ep212014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20210929t210033-20210929t210307-000003-03737C_sw_wp202021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180820t153400-20180820t153717-000003-016C38_sw_ep142018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190213t132857-20190213t133043-000003-02E2A0_sw_sh132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20200917t212905-20200917t213236-00003-2602F_sw_al202020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20180807t203457-20180807t203609-000003-02839F_sw_wp172018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20151023t124550-20151023t124825-00003-2D9AB_sw_ep202015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20200922t101602-20200922t101906-000003-0402C5_sw_al202020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20200920t000909-20200920t001024-000003-040179_sw_al222020_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210925t204847-20210925t205110-00003-2C57B_sw_wp202021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210314t003920-20210314t004036-00003-F7A2C_sw_sh242021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20190731t034721-20190731t034910-000003-033442_sw_ep062019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20180201t132219-20180201t132527-000003-022E2F_sw_sh072018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220414t090200-20220414t090423-00003-7DB3B_sw_wp022022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20141105t203222-20141105t203338-00003-E41DA_sw_wp202014_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220920t104420-20220920t104536-00003-7DB11_sw_al072022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20160831t031520-20160831t031712-000003-014425_sw_ep132016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20210118t144525-20210118t144726-000003-043E8B_sw_sh122021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20201225t144526-20201225t144819-000003-04324A_sw_sh072021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220201t012801-20220201t013025-00003-86C4C_sw_sh082022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20220927t232735-20220927t232958-00003-7DB2E_sw_al092022_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20170829t002530-20170829t002710-000003-01E74D_sw_al092017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160718t025234-20160718t025513-00003-63D6C_sw_ep052016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150621t104002-20150621t104109-00003-2081D_sw_wp082015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20160920t215512-20160920t215843-00003-24DE3_sw_al122016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20160901t234439-20160901t234559-000003-01450E_sw_al092016_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20190323t213833-20190323t214017-000003-01D040_sw_sh212019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-ew-owi-ca-20170304t144459-20170304t144700-000003-0198B5_sw_sh092017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20210208t235939-20210209t000055-00003-F7A20_sw_sh192021_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20180807t154512-20180807t154628-00003-07134_sw_ep102018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150801t194958-20150801t195113-00003-562DD_sw_wp132015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190929t210610-20190929t210814-000003-02261A_sw_al132019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20170920t102114-20170920t102319-000003-00D31F_sw_al152017_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-iw-owi-ca-20180929t092736-20180929t092916-000003-017E09_sw_wp282018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20150601t015945-20150601t020101-00003-BDBF8_sw_ep012015_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_rs2--owi-ca-20191114t201229-20191114t201344-00003-2B713_sw_wp262019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20191030t015123-20191030t015337-000003-0233DE_sw_io042019_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20180207t131831-20180207t132131-000003-01120C_sw_sh072018_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1a-iw-owi-ca-20230303t072159-20230303t072256-000003-05B333_sw_sh162023_cyclone_polar.nc
+
+Generating output /home/datawork-cersat-public/project/shoc/parametric_models/SAR/nofit/param_profiles_s1b-ew-owi-ca-20190331t004928-20190331t005133-000003-01D3A6_sw_sh222019_cyclone_polar.nc

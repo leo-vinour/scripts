@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/datawork-cersat-public/project/shoc/scripts/model_analysis/classification_WRF.py", line 16, in <module>
+    from stats_functions import remove_nan_samples,make_classif
+  File "/home/datawork-cersat-public/project/shoc/scripts/scripts_python/stats_functions.py", line 307
+    for ii in range(0,len(inds_vars_classif)):
+                                             ^
+SyntaxError: invalid syntax

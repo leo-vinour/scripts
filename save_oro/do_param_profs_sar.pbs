@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+#PBS -l walltime=04:00:00
+#PBS -l mem=500m
+#PBS -N generate_param_profiles
+#PBS -m n
+echo "Hello ${1}"
+
+pybin=/home1/datahome/lvinour/conda-env/hwrf/bin/python
+pyexe=/home1/datahome/lvinour/Documents/scripts/OROWSHI/do_param_profiles_sar.py
+
+$pybin $pyexe --input ${1} >& profiles_sar.log
+echo end of python script exe
+exit 0
+
+### prun --split-max-jobs=1000 --background -e do_param_profs_sar.pbs /home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/listings/list_sar_polar.txt ###

@@ -1,0 +1,430 @@
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1239: RuntimeWarning: divide by zero encountered in divide
+  a = -(dx2)/(dx1 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1239: RuntimeWarning: invalid value encountered in divide
+  a = -(dx2)/(dx1 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1240: RuntimeWarning: divide by zero encountered in divide
+  b = (dx2 - dx1) / (dx1 * dx2)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1240: RuntimeWarning: invalid value encountered in divide
+  b = (dx2 - dx1) / (dx1 * dx2)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1241: RuntimeWarning: divide by zero encountered in divide
+  c = dx1 / (dx2 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1241: RuntimeWarning: invalid value encountered in divide
+  c = dx1 / (dx2 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1247: RuntimeWarning: invalid value encountered in add
+  out[tuple(slice1)] = a * f[tuple(slice2)] + b * f[tuple(slice3)] + c * f[tuple(slice4)]
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1239: RuntimeWarning: divide by zero encountered in divide
+  a = -(dx2)/(dx1 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1239: RuntimeWarning: invalid value encountered in divide
+  a = -(dx2)/(dx1 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1240: RuntimeWarning: divide by zero encountered in divide
+  b = (dx2 - dx1) / (dx1 * dx2)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1240: RuntimeWarning: invalid value encountered in divide
+  b = (dx2 - dx1) / (dx1 * dx2)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1241: RuntimeWarning: divide by zero encountered in divide
+  c = dx1 / (dx2 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1241: RuntimeWarning: invalid value encountered in divide
+  c = dx1 / (dx2 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1247: RuntimeWarning: invalid value encountered in add
+  out[tuple(slice1)] = a * f[tuple(slice2)] + b * f[tuple(slice3)] + c * f[tuple(slice4)]
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1239: RuntimeWarning: divide by zero encountered in divide
+  a = -(dx2)/(dx1 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1239: RuntimeWarning: invalid value encountered in divide
+  a = -(dx2)/(dx1 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1240: RuntimeWarning: divide by zero encountered in divide
+  b = (dx2 - dx1) / (dx1 * dx2)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1240: RuntimeWarning: invalid value encountered in divide
+  b = (dx2 - dx1) / (dx1 * dx2)
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1241: RuntimeWarning: divide by zero encountered in divide
+  c = dx1 / (dx2 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1241: RuntimeWarning: invalid value encountered in divide
+  c = dx1 / (dx2 * (dx1 + dx2))
+/home1/datahome/lvinour/conda-env/hwrf/lib/python3.10/site-packages/numpy/lib/function_base.py:1247: RuntimeWarning: invalid value encountered in add
+  out[tuple(slice1)] = a * f[tuple(slice2)] + b * f[tuple(slice3)] + c * f[tuple(slice4)]
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_150000_dorian05l_20190827_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_060000_dorian05l_20190827_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_180000_dorian05l_20190827_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_060000_dorian05l_20190826_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_180000_dorian05l_20190827_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_210000_dorian05l_20190827_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_000000_dorian05l_20190827_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_060000_dorian05l_20190826_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_210000_dorian05l_20190827_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_030000_dorian05l_20190826_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_090000_dorian05l_20190827_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_060000_dorian05l_20190827_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_090000_dorian05l_20190827_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_000000_dorian05l_20190826_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_120000_dorian05l_20190827_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_030000_dorian05l_20190826_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_210000_dorian05l_20190827_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_120000_dorian05l_20190826_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_180000_dorian05l_20190827_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_000000_dorian05l_20190826_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_030000_dorian05l_20190827_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_000000_dorian05l_20190826_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_180000_dorian05l_20190827_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_150000_dorian05l_20190827_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_120000_dorian05l_20190827_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_150000_dorian05l_20190827_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_090000_dorian05l_20190826_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/27/20190827_120000_dorian05l_20190827_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_210000_dorian05l_20190831_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_180000_dorian05l_20190831_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_150000_dorian05l_20190831_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_180000_dorian05l_20190831_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_030000_dorian05l_20190831_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_090000_dorian05l_20190830_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_060000_dorian05l_20190830_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_120000_dorian05l_20190830_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_120000_dorian05l_20190831_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_000000_dorian05l_20190830_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_000000_dorian05l_20190831_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_090000_dorian05l_20190831_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_210000_dorian05l_20190831_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_120000_dorian05l_20190831_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_180000_dorian05l_20190831_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_060000_dorian05l_20190831_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_030000_dorian05l_20190830_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_150000_dorian05l_20190831_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_120000_dorian05l_20190831_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_030000_dorian05l_20190830_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_210000_dorian05l_20190831_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_180000_dorian05l_20190831_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_090000_dorian05l_20190831_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_060000_dorian05l_20190830_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_000000_dorian05l_20190830_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_150000_dorian05l_20190831_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_000000_dorian05l_20190830_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/31/20190831_060000_dorian05l_20190831_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/01/20190901_060000_dorian05l_20190831_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/01/20190901_030000_dorian05l_20190831_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/01/20190901_000000_dorian05l_20190831_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/01/20190901_120000_dorian05l_20190831_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/01/20190901_000000_dorian05l_20190831_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/01/20190901_090000_dorian05l_20190831_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/01/20190901_060000_dorian05l_20190831_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/01/20190901_030000_dorian05l_20190831_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/01/20190901_000000_dorian05l_20190831_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_150000_dorian05l_20190826_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_000000_dorian05l_20190826_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_060000_dorian05l_20190825_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_210000_dorian05l_20190826_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_060000_dorian05l_20190826_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_180000_dorian05l_20190826_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_000000_dorian05l_20190825_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_060000_dorian05l_20190825_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_180000_dorian05l_20190826_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_210000_dorian05l_20190826_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_180000_dorian05l_20190826_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_120000_dorian05l_20190826_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_180000_dorian05l_20190826_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_210000_dorian05l_20190826_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_030000_dorian05l_20190826_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_030000_dorian05l_20190825_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_120000_dorian05l_20190826_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_000000_dorian05l_20190825_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_120000_dorian05l_20190826_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_000000_dorian05l_20190825_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_120000_dorian05l_20190825_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_090000_dorian05l_20190825_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_150000_dorian05l_20190826_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_030000_dorian05l_20190825_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_060000_dorian05l_20190826_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_150000_dorian05l_20190826_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_090000_dorian05l_20190826_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/26/20190826_090000_dorian05l_20190826_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_150000_dorian05l_20190829_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_090000_dorian05l_20190829_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_210000_dorian05l_20190829_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_030000_dorian05l_20190829_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_090000_dorian05l_20190829_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_030000_dorian05l_20190828_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_210000_dorian05l_20190829_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_180000_dorian05l_20190829_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_060000_dorian05l_20190828_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_120000_dorian05l_20190829_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_030000_dorian05l_20190828_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_180000_dorian05l_20190829_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_120000_dorian05l_20190829_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_000000_dorian05l_20190828_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_000000_dorian05l_20190829_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_000000_dorian05l_20190828_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_060000_dorian05l_20190829_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_060000_dorian05l_20190829_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_060000_dorian05l_20190828_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_120000_dorian05l_20190828_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_120000_dorian05l_20190829_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_000000_dorian05l_20190828_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_180000_dorian05l_20190829_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_150000_dorian05l_20190829_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_210000_dorian05l_20190829_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_090000_dorian05l_20190828_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_180000_dorian05l_20190829_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/29/20190829_150000_dorian05l_20190829_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_120000_dorian05l_20190829_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_060000_dorian05l_20190830_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_030000_dorian05l_20190829_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_180000_dorian05l_20190830_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_180000_dorian05l_20190830_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_060000_dorian05l_20190829_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_210000_dorian05l_20190830_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_000000_dorian05l_20190829_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_030000_dorian05l_20190830_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_210000_dorian05l_20190830_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_120000_dorian05l_20190830_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_090000_dorian05l_20190830_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_180000_dorian05l_20190830_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_000000_dorian05l_20190829_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_210000_dorian05l_20190830_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_150000_dorian05l_20190830_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_000000_dorian05l_20190830_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_030000_dorian05l_20190829_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_060000_dorian05l_20190830_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_060000_dorian05l_20190829_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_090000_dorian05l_20190829_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_150000_dorian05l_20190830_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_090000_dorian05l_20190830_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_000000_dorian05l_20190829_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_150000_dorian05l_20190830_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_120000_dorian05l_20190830_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_120000_dorian05l_20190830_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/30/20190830_180000_dorian05l_20190830_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_180000_dorian05l_20190825_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_060000_dorian05l_20190825_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_060000_dorian05l_20190825_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_150000_dorian05l_20190825_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_150000_dorian05l_20190825_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_120000_dorian05l_20190825_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_180000_dorian05l_20190825_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_150000_dorian05l_20190825_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_120000_dorian05l_20190825_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_210000_dorian05l_20190825_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_180000_dorian05l_20190825_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_210000_dorian05l_20190825_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_180000_dorian05l_20190825_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_090000_dorian05l_20190825_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_000000_dorian05l_20190825_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_030000_dorian05l_20190825_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_120000_dorian05l_20190825_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_090000_dorian05l_20190825_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/25/20190825_210000_dorian05l_20190825_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_180000_dorian05l_20190828_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_000000_dorian05l_20190827_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_120000_dorian05l_20190827_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_180000_dorian05l_20190828_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_060000_dorian05l_20190828_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_090000_dorian05l_20190828_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_180000_dorian05l_20190828_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_120000_dorian05l_20190828_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_210000_dorian05l_20190828_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_210000_dorian05l_20190828_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_180000_dorian05l_20190828_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_090000_dorian05l_20190828_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_210000_dorian05l_20190828_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_150000_dorian05l_20190828_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_060000_dorian05l_20190827_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_060000_dorian05l_20190827_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_000000_dorian05l_20190827_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_150000_dorian05l_20190828_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_090000_dorian05l_20190827_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_060000_dorian05l_20190828_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_030000_dorian05l_20190827_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_000000_dorian05l_20190828_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_000000_dorian05l_20190827_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_150000_dorian05l_20190828_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_030000_dorian05l_20190827_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_030000_dorian05l_20190828_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_120000_dorian05l_20190828_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/08/28/20190828_120000_dorian05l_20190828_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_120000_dorian05l_20190902_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_060000_dorian05l_20190902_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_090000_dorian05l_20190902_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_000000_dorian05l_20190901_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_150000_dorian05l_20190902_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_090000_dorian05l_20190901_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_210000_dorian05l_20190902_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_120000_dorian05l_20190902_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_150000_dorian05l_20190902_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_000000_dorian05l_20190902_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_210000_dorian05l_20190902_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_030000_dorian05l_20190901_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_120000_dorian05l_20190901_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_060000_dorian05l_20190901_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_030000_dorian05l_20190902_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_120000_dorian05l_20190902_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_150000_dorian05l_20190902_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_180000_dorian05l_20190902_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_180000_dorian05l_20190902_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_210000_dorian05l_20190902_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_000000_dorian05l_20190901_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_180000_dorian05l_20190902_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_180000_dorian05l_20190902_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_000000_dorian05l_20190901_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_030000_dorian05l_20190901_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_090000_dorian05l_20190902_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_060000_dorian05l_20190902_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/02/20190902_060000_dorian05l_20190901_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_180000_dorian05l_20190905_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_210000_dorian05l_20190905_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_000000_dorian05l_20190904_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_090000_dorian05l_20190905_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_090000_dorian05l_20190904_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_150000_dorian05l_20190905_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_060000_dorian05l_20190905_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_060000_dorian05l_20190904_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_120000_dorian05l_20190905_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_180000_dorian05l_20190905_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_030000_dorian05l_20190904_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_150000_dorian05l_20190905_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_000000_dorian05l_20190904_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_000000_dorian05l_20190905_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_120000_dorian05l_20190905_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_180000_dorian05l_20190905_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_120000_dorian05l_20190904_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_120000_dorian05l_20190905_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_210000_dorian05l_20190905_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_150000_dorian05l_20190905_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_030000_dorian05l_20190904_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_180000_dorian05l_20190905_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_060000_dorian05l_20190904_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_090000_dorian05l_20190905_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_210000_dorian05l_20190905_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_000000_dorian05l_20190904_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_060000_dorian05l_20190905_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/05/20190905_030000_dorian05l_20190905_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/08/20190908_000000_dorian05l_20190907_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/08/20190908_120000_dorian05l_20190907_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/08/20190908_000000_dorian05l_20190907_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/08/20190908_060000_dorian05l_20190907_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/08/20190908_060000_dorian05l_20190907_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/08/20190908_030000_dorian05l_20190907_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/08/20190908_000000_dorian05l_20190907_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/08/20190908_030000_dorian05l_20190907_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/08/20190908_090000_dorian05l_20190907_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_150000_dorian05l_20190901_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_060000_dorian05l_20190901_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_210000_dorian05l_20190901_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_180000_dorian05l_20190901_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_120000_dorian05l_20190901_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_150000_dorian05l_20190901_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_030000_dorian05l_20190901_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_120000_dorian05l_20190901_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_180000_dorian05l_20190901_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_000000_dorian05l_20190901_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_180000_dorian05l_20190901_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_210000_dorian05l_20190901_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_180000_dorian05l_20190901_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_210000_dorian05l_20190901_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_120000_dorian05l_20190901_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_060000_dorian05l_20190901_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_150000_dorian05l_20190901_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_090000_dorian05l_20190901_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/01/20190901_090000_dorian05l_20190901_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_180000_dorian05l_20190904_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_120000_dorian05l_20190904_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_180000_dorian05l_20190904_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_150000_dorian05l_20190904_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_060000_dorian05l_20190903_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_180000_dorian05l_20190904_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_150000_dorian05l_20190904_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_210000_dorian05l_20190904_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_030000_dorian05l_20190903_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_060000_dorian05l_20190904_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_060000_dorian05l_20190903_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_000000_dorian05l_20190903_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_120000_dorian05l_20190904_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_210000_dorian05l_20190904_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_030000_dorian05l_20190904_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_030000_dorian05l_20190903_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_120000_dorian05l_20190903_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_060000_dorian05l_20190904_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_090000_dorian05l_20190904_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_120000_dorian05l_20190904_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_150000_dorian05l_20190904_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_000000_dorian05l_20190903_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_090000_dorian05l_20190904_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_180000_dorian05l_20190904_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_000000_dorian05l_20190904_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_090000_dorian05l_20190903_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_210000_dorian05l_20190904_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/04/20190904_000000_dorian05l_20190903_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_150000_dorian05l_20190907_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_150000_dorian05l_20190907_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_120000_dorian05l_20190907_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_090000_dorian05l_20190907_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_000000_dorian05l_20190906_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_090000_dorian05l_20190906_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_030000_dorian05l_20190906_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_000000_dorian05l_20190907_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_060000_dorian05l_20190907_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_030000_dorian05l_20190907_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_090000_dorian05l_20190907_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_120000_dorian05l_20190907_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_180000_dorian05l_20190907_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_210000_dorian05l_20190907_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_060000_dorian05l_20190907_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_210000_dorian05l_20190907_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_000000_dorian05l_20190906_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_180000_dorian05l_20190907_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_060000_dorian05l_20190906_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_120000_dorian05l_20190906_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_180000_dorian05l_20190907_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_210000_dorian05l_20190907_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_030000_dorian05l_20190906_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_150000_dorian05l_20190907_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_180000_dorian05l_20190907_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_000000_dorian05l_20190906_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_120000_dorian05l_20190907_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/07/20190907_060000_dorian05l_20190906_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_090000_dorian05l_20190903_000000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_090000_dorian05l_20190903_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_210000_dorian05l_20190903_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_030000_dorian05l_20190902_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_090000_dorian05l_20190902_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_120000_dorian05l_20190903_060000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_210000_dorian05l_20190903_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_210000_dorian05l_20190903_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_060000_dorian05l_20190903_000000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_060000_dorian05l_20190902_180000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_000000_dorian05l_20190902_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_150000_dorian05l_20190903_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_120000_dorian05l_20190903_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_060000_dorian05l_20190903_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_120000_dorian05l_20190902_180000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_030000_dorian05l_20190902_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_000000_dorian05l_20190903_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_120000_dorian05l_20190903_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_000000_dorian05l_20190902_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_180000_dorian05l_20190903_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_180000_dorian05l_20190903_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_150000_dorian05l_20190903_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_180000_dorian05l_20190903_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_150000_dorian05l_20190903_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_030000_dorian05l_20190903_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_180000_dorian05l_20190903_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_060000_dorian05l_20190902_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/03/20190903_000000_dorian05l_20190902_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_150000_dorian05l_20190906_000000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_150000_dorian05l_20190906_120000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_030000_dorian05l_20190905_180000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_090000_dorian05l_20190905_180000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_180000_dorian05l_20190906_000000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_000000_dorian05l_20190905_060000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_000000_dorian05l_20190905_180000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_150000_dorian05l_20190906_060000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_000000_dorian05l_20190905_120000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_210000_dorian05l_20190906_180000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_030000_dorian05l_20190906_000000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_210000_dorian05l_20190906_060000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_060000_dorian05l_20190905_120000_f018_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_030000_dorian05l_20190905_120000_f015_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_120000_dorian05l_20190906_000000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_180000_dorian05l_20190906_120000_f006_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_180000_dorian05l_20190906_060000_f012_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_180000_dorian05l_20190906_180000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_000000_dorian05l_20190906_000000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_090000_dorian05l_20190906_060000_f003_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_120000_dorian05l_20190906_120000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_060000_dorian05l_20190906_060000_f000_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_210000_dorian05l_20190906_120000_f009_hwrf_pol_surface_cntbt.nc : OK
+/home/datawork-lops-siam-moawi/PROJECTS/CTROVAGUES/TC_1KM_WRF_MN/outputs/HWRF/PARAM_PROFILES_BTREF//2019/09/06/20190906_120000_dorian05l_20190906_060000_f006_hwrf_pol_surface_cntbt.nc : OK

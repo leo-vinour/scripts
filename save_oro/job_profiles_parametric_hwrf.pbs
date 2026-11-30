@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -q omp
+#PBS -l mem=5g
+#PBS -l walltime=04:00:00
+
+cd $PBS_O_WORKDIR
+
+##source /home1/datahome/lvinour/softs/anaconda2/etc/profile.d/conda.sh 
+##conda activate hwrf
+
+/home1/datahome/lvinour/conda-env/hwrf/bin/python /home1/datahome/lvinour/Documents/scripts/OROWSHI/do_param_profiles_wrf.py >& profs_param_hwrf.log
+exit 0
+

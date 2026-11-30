@@ -1,0 +1,49 @@
+def get_2D_fields(fl,zsel=0):
+    
+    """ This function extracts the 2D HWRF variables at the chosen level or altitude zsel (integer=level, float=altitude in m) from a 3D grib file, returning an xarray dataset """
+    print('Processing '+fl)
+    vlist = ['u','v','w','absv','gh']
+    ds_sf = xr.open_dataset(fl,engine='cfgrib',filter_by_keys={'typeOfLevel': 'surface','stepType':'instant'})
+    ds_3D = xr.open_dataset(fl,engine='cfgrib',filter_by_keys={'typeOfLevel': 'isobaricInhPa'})[vlist]
+
+    z3D = ds_3D.variables['gh'].values/9.81
+    zvect = z3D.mean(axis=1).mean(axis=1)
+
+    ds_3D_surf = subsamp_d3D(ds_3D,z=zsel)
+    if 'prate' in np.array(list(ds_sf.keys())):
+        vlist_s = ['sp','prate','sr','elon','nlat','lsm']
+        ds_surf = ds_sf[vlist_s]
+    else:
+        vlist_s = ['sp','sr','elon','nlat','lsm']
+        ds_surf = ds_sf[vlist_s]
+        ds_surf['prate'] = (['longitude','latitude'], ds_surf['sp'].values*np.NaN)
+
+    ds_all = xr.merge([ds_3D_surf,ds_surf])
+
+    x = np.arange(0,ds_surf.dims['longitude'])
+    y = np.arange(0,ds_surf.dims['latitude'])
+    if ds_all.longitude.argmax()==0:
+        x = x[::-1]
+    if ds_all.latitude.argmax()==0:
+        y = y[::-1]
+
+    #ds_all = ds_all.reset_index(('longitude', 'latitude'))
+    #ds_all = ds_all.rename({'longitude': 'x', 'latitude': 'y'})
+    ds_all = ds_all.assign_coords({'longitude':ds_all.longitude,'latitude':ds_all.latitude,'x': x, 'y': y})
+    for ky in list(ds_all.keys()):
+        if not (ky in ['lsm','elon','nlat']):
+            ds_all[ky].values=np.ma.array(ds_all[ky].values,mask=ds_all['lsm'].values)
+
+    ds_new = xr.Dataset()
+
+    keys = list(ds_all.keys())
+    newkeys = ["U","V","W","VORT","HGEO","PSFC","PRECIP_RATE","Z0","LON","LAT","LANDMASK"]
+    attrskeys = ["name","shortname","long_name","units"]
+    attrskeysgrb = ["standard_name","GRIB_shortName","long_name","units"]
+
+    for k in range(0,len(newkeys)):
+        ds_new[newkeys[k]] = (('y','x'),ds_all[keys[k]].data,dict(zip(attrskeys,[ds_all[keys[k]].attrs[ak] for ak in attrskeysgrb])))
+
+    ds_new = ds_new.assign_coords({'x':x,'y':y})
+    
+    return ds_new
